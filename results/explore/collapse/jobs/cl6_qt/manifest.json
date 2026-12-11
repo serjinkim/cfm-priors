@@ -1,0 +1,33 @@
+{
+ "script": "scripts/explore_collapse_probe.py",
+ "ids": [
+  "CL6",
+  "CL8"
+ ],
+ "command": "tasks",
+ "args": {
+  "cmd": "tasks",
+  "runs": "$CPFN_DATA/runs/b1",
+  "evalsets": "$CPFN_DATA/evalsets",
+  "gate": "$CPFN_DATA/runs/run0_k1_strong_L8",
+  "collapse": "results/collapse/b1.json",
+  "out": "$CPFN_DATA/explore/cl6_qt",
+  "allow_dirty": false
+ },
+ "git": {
+  "commit": "e2e6337fceb80f6ca4417406873a98f7be224625",
+  "dirty": false,
+  "allow_dirty": false
+ },
+ "caption_prefix": "[descriptive, exploratory]",
+ "outputs": [
+  {
+   "path": "task_stats.csv.gz",
+   "size": 1942815,
+   "sha256": "cce67b52a2894bfc30e6b62964324a83595746034df999d24f6dcf21ae9afb39"
+  }
+ ],
+ "n_rows": 34848,
+ "max_abs_R_net_diff": 0.0,
+ "small": 0.1
+}

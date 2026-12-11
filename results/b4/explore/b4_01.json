@@ -1,0 +1,422 @@
+{
+ "id": "B4-01",
+ "question": "Within each architecture, is the cost of adding j (E_j/R(f_j) on Q_j) above 0?",
+ "family": "F-B4",
+ "estimand": "E_j in R units per (arch, pair) at budget S, seed-t on 2 df",
+ "r_units": true,
+ "main": null,
+ "b": null,
+ "diff": null,
+ "strength": {
+  "B4-01/L2_w128/W+S": "strong",
+  "B4-01/L2_w128/M+S": "strong",
+  "B4-01/L4_w128/W+S": "strong",
+  "B4-01/L4_w128/M+S": "weak",
+  "B4-01/L4_w256/W+S": "strong",
+  "B4-01/L4_w256/M+S": "strong"
+ },
+ "checks": null,
+ "excluded_runs": [],
+ "added_after_results": false,
+ "seen_before_plan": true,
+ "label": "[descriptive, exploratory]",
+ "note": "(b) drops collapsed and unstable runs; B4's only one is an lr-sweep run outside these cells (lr/L4_w256_lr0.003/seed0), so (b) = main here",
+ "cells": [
+  {
+   "id": "B4-01",
+   "measure": "E_j",
+   "question": "Within each architecture, is the cost of adding j (E_j/R(f_j) on Q_j) above 0?",
+   "cell": "B4-01/L2_w128/W+S",
+   "arch": "L2_w128",
+   "pair": "W+S",
+   "main": {
+    "n": 3,
+    "values": [
+     5.187663485347952,
+     5.248498501875327,
+     5.024828450596247
+    ],
+    "null": 0.0,
+    "estimate": 5.153663479273175,
+    "effect": 5.153663479273175,
+    "median": 5.187663485347952,
+    "df": 2,
+    "interval": {
+     "lo": 4.866382073699242,
+     "hi": 5.440944884847108,
+     "kind": "t",
+     "level": 0.95
+    },
+    "p": 0.0001678034960758239,
+    "se": 0.06676843882556636,
+    "t": 77.18711969194314,
+    "q": 0.0015908791957547732,
+    "q_BY": 0.006007093309028158
+   },
+   "b": {
+    "n": 3,
+    "values": [
+     5.187663485347952,
+     5.248498501875327,
+     5.024828450596247
+    ],
+    "null": 0.0,
+    "estimate": 5.153663479273175,
+    "effect": 5.153663479273175,
+    "median": 5.187663485347952,
+    "df": 2,
+    "interval": {
+     "lo": 4.866382073699242,
+     "hi": 5.440944884847108,
+     "kind": "t",
+     "level": 0.95
+    },
+    "p": 0.0001678034960758239,
+    "se": 0.06676843882556636,
+    "t": 77.18711969194314,
+    "q": 0.0015908791957547732,
+    "q_BY": 0.006007093309028158
+   },
+   "r_units": true,
+   "strength": "strong",
+   "checks": {
+    "n_clusters": 3,
+    "cap_fewer_than_4": true,
+    "all_clusters_same_sign": true,
+    "b_same_sign": true,
+    "b_interval_excludes_null": true,
+    "b_q_below_0_05": true
+   }
+  },
+  {
+   "id": "B4-01",
+   "measure": "E_j",
+   "question": "Within each architecture, is the cost of adding j (E_j/R(f_j) on Q_j) above 0?",
+   "cell": "B4-01/L2_w128/M+S",
+   "arch": "L2_w128",
+   "pair": "M+S",
+   "main": {
+    "n": 3,
+    "values": [
+     4.755320704388454,
+     4.9326554325163245,
+     4.711788688921474
+    ],
+    "null": 0.0,
+    "estimate": 4.799921608608751,
+    "effect": 4.799921608608751,
+    "median": 4.755320704388454,
+    "df": 2,
+    "interval": {
+     "lo": 4.509293844336062,
+     "hi": 5.090549372881441,
+     "kind": "t",
+     "level": 0.95
+    },
+    "p": 0.00019797225955312013,
+    "se": 0.06754618197820772,
+    "t": 71.06133119644483,
+    "q": 0.0015908791957547732,
+    "q_BY": 0.006007093309028158
+   },
+   "b": {
+    "n": 3,
+    "values": [
+     4.755320704388454,
+     4.9326554325163245,
+     4.711788688921474
+    ],
+    "null": 0.0,
+    "estimate": 4.799921608608751,
+    "effect": 4.799921608608751,
+    "median": 4.755320704388454,
+    "df": 2,
+    "interval": {
+     "lo": 4.509293844336062,
+     "hi": 5.090549372881441,
+     "kind": "t",
+     "level": 0.95
+    },
+    "p": 0.00019797225955312013,
+    "se": 0.06754618197820772,
+    "t": 71.06133119644483,
+    "q": 0.0015908791957547732,
+    "q_BY": 0.006007093309028158
+   },
+   "r_units": true,
+   "strength": "strong",
+   "checks": {
+    "n_clusters": 3,
+    "cap_fewer_than_4": true,
+    "all_clusters_same_sign": true,
+    "b_same_sign": true,
+    "b_interval_excludes_null": true,
+    "b_q_below_0_05": true
+   }
+  },
+  {
+   "id": "B4-01",
+   "measure": "E_j",
+   "question": "Within each architecture, is the cost of adding j (E_j/R(f_j) on Q_j) above 0?",
+   "cell": "B4-01/L4_w128/W+S",
+   "arch": "L4_w128",
+   "pair": "W+S",
+   "main": {
+    "n": 3,
+    "values": [
+     0.3378765123281453,
+     0.3229104924395397,
+     0.3358332256762347
+    ],
+    "null": 0.0,
+    "estimate": 0.3322067434813065,
+    "effect": 0.3322067434813065,
+    "median": 0.3358332256762347,
+    "df": 2,
+    "interval": {
+     "lo": 0.3120470870074379,
+     "hi": 0.35236639995517516,
+     "kind": "t",
+     "level": 0.95
+    },
+    "p": 0.00019885989946934665,
+    "se": 0.004685401713803308,
+    "t": 70.90251034454897,
+    "q": 0.0015908791957547732,
+    "q_BY": 0.006007093309028158
+   },
+   "b": {
+    "n": 3,
+    "values": [
+     0.3378765123281453,
+     0.3229104924395397,
+     0.3358332256762347
+    ],
+    "null": 0.0,
+    "estimate": 0.3322067434813065,
+    "effect": 0.3322067434813065,
+    "median": 0.3358332256762347,
+    "df": 2,
+    "interval": {
+     "lo": 0.3120470870074379,
+     "hi": 0.35236639995517516,
+     "kind": "t",
+     "level": 0.95
+    },
+    "p": 0.00019885989946934665,
+    "se": 0.004685401713803308,
+    "t": 70.90251034454897,
+    "q": 0.0015908791957547732,
+    "q_BY": 0.006007093309028158
+   },
+   "r_units": true,
+   "strength": "strong",
+   "checks": {
+    "n_clusters": 3,
+    "cap_fewer_than_4": true,
+    "all_clusters_same_sign": true,
+    "b_same_sign": true,
+    "b_interval_excludes_null": true,
+    "b_q_below_0_05": true
+   }
+  },
+  {
+   "id": "B4-01",
+   "measure": "E_j",
+   "question": "Within each architecture, is the cost of adding j (E_j/R(f_j) on Q_j) above 0?",
+   "cell": "B4-01/L4_w128/M+S",
+   "arch": "L4_w128",
+   "pair": "M+S",
+   "main": {
+    "n": 3,
+    "values": [
+     0.29972154528059314,
+     0.5887948967093611,
+     0.3034483998685699
+    ],
+    "null": 0.0,
+    "estimate": 0.39732161395284143,
+    "effect": 0.39732161395284143,
+    "median": 0.3034483998685699,
+    "df": 2,
+    "interval": {
+     "lo": -0.01462591607482644,
+     "hi": 0.8092691439805093,
+     "kind": "t",
+     "level": 0.95
+    },
+    "p": 0.05345347821130788,
+    "se": 0.09574268617575722,
+    "t": 4.149889979308376,
+    "q": 0.08669694733081541,
+    "q_BY": 0.3273640472600575
+   },
+   "b": {
+    "n": 3,
+    "values": [
+     0.29972154528059314,
+     0.5887948967093611,
+     0.3034483998685699
+    ],
+    "null": 0.0,
+    "estimate": 0.39732161395284143,
+    "effect": 0.39732161395284143,
+    "median": 0.3034483998685699,
+    "df": 2,
+    "interval": {
+     "lo": -0.01462591607482644,
+     "hi": 0.8092691439805093,
+     "kind": "t",
+     "level": 0.95
+    },
+    "p": 0.05345347821130788,
+    "se": 0.09574268617575722,
+    "t": 4.149889979308376,
+    "q": 0.08669694733081541,
+    "q_BY": 0.3273640472600575
+   },
+   "r_units": true,
+   "strength": "weak",
+   "checks": {
+    "n_clusters": 3,
+    "cap_fewer_than_4": true,
+    "all_clusters_same_sign": true,
+    "b_same_sign": true,
+    "b_interval_excludes_null": false,
+    "b_q_below_0_05": false
+   }
+  },
+  {
+   "id": "B4-01",
+   "measure": "E_j",
+   "question": "Within each architecture, is the cost of adding j (E_j/R(f_j) on Q_j) above 0?",
+   "cell": "B4-01/L4_w256/W+S",
+   "arch": "L4_w256",
+   "pair": "W+S",
+   "main": {
+    "n": 3,
+    "values": [
+     0.3205411758013189,
+     0.26499077147503597,
+     0.339383218130789
+    ],
+    "null": 0.0,
+    "estimate": 0.30830505513571466,
+    "effect": 0.30830505513571466,
+    "median": 0.3205411758013189,
+    "df": 2,
+    "interval": {
+     "lo": 0.2122279656301478,
+     "hi": 0.4043821446412815,
+     "kind": "t",
+     "level": 0.95
+    },
+    "p": 0.0052048094194896526,
+    "se": 0.022329733664366934,
+    "t": 13.806929351230815,
+    "q": 0.02081923767795861,
+    "q_BY": 0.07861257076468174
+   },
+   "b": {
+    "n": 3,
+    "values": [
+     0.3205411758013189,
+     0.26499077147503597,
+     0.339383218130789
+    ],
+    "null": 0.0,
+    "estimate": 0.30830505513571466,
+    "effect": 0.30830505513571466,
+    "median": 0.3205411758013189,
+    "df": 2,
+    "interval": {
+     "lo": 0.2122279656301478,
+     "hi": 0.4043821446412815,
+     "kind": "t",
+     "level": 0.95
+    },
+    "p": 0.0052048094194896526,
+    "se": 0.022329733664366934,
+    "t": 13.806929351230815,
+    "q": 0.02081923767795861,
+    "q_BY": 0.07861257076468174
+   },
+   "r_units": true,
+   "strength": "strong",
+   "checks": {
+    "n_clusters": 3,
+    "cap_fewer_than_4": true,
+    "all_clusters_same_sign": true,
+    "b_same_sign": true,
+    "b_interval_excludes_null": true,
+    "b_q_below_0_05": true
+   }
+  },
+  {
+   "id": "B4-01",
+   "measure": "E_j",
+   "question": "Within each architecture, is the cost of adding j (E_j/R(f_j) on Q_j) above 0?",
+   "cell": "B4-01/L4_w256/M+S",
+   "arch": "L4_w256",
+   "pair": "M+S",
+   "main": {
+    "n": 3,
+    "values": [
+     0.2975564848587043,
+     0.2589933699515898,
+     0.2701080372999474
+    ],
+    "null": 0.0,
+    "estimate": 0.2755526307034138,
+    "effect": 0.2755526307034138,
+    "median": 0.2701080372999474,
+    "df": 2,
+    "interval": {
+     "lo": 0.22624320696595787,
+     "hi": 0.3248620544408697,
+     "kind": "t",
+     "level": 0.95
+    },
+    "p": 0.001725254247904581,
+    "se": 0.011460237865937915,
+    "t": 24.044233106400917,
+    "q": 0.010351525487427486,
+    "q_BY": 0.03908692731647567
+   },
+   "b": {
+    "n": 3,
+    "values": [
+     0.2975564848587043,
+     0.2589933699515898,
+     0.2701080372999474
+    ],
+    "null": 0.0,
+    "estimate": 0.2755526307034138,
+    "effect": 0.2755526307034138,
+    "median": 0.2701080372999474,
+    "df": 2,
+    "interval": {
+     "lo": 0.22624320696595787,
+     "hi": 0.3248620544408697,
+     "kind": "t",
+     "level": 0.95
+    },
+    "p": 0.001725254247904581,
+    "se": 0.011460237865937915,
+    "t": 24.044233106400917,
+    "q": 0.010351525487427486,
+    "q_BY": 0.03908692731647567
+   },
+   "r_units": true,
+   "strength": "strong",
+   "checks": {
+    "n_clusters": 3,
+    "cap_fewer_than_4": true,
+    "all_clusters_same_sign": true,
+    "b_same_sign": true,
+    "b_interval_excludes_null": true,
+    "b_q_below_0_05": true
+   }
+  }
+ ]
+}

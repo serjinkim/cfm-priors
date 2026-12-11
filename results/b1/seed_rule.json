@@ -1,0 +1,22 @@
+{
+ "f12": "$CPFN_DATA/patches/f12_seed_corr.json",
+ "seed_mode": "independent",
+ "ci": "corrected",
+ "median_diff": 0.02707047149586439,
+ "threshold": 0.05,
+ "n_cells": 9,
+ "diffs": {
+  "conf_s00.1_mix/L1": 0.025183380533127853,
+  "conf_s00.1_mix/L4": -0.030357463155015613,
+  "conf_s00.1_mix/L8": 0.19178850986148405,
+  "conf_s00.1_strong/L1": 0.02014660498749965,
+  "conf_s00.1_strong/L4": -0.06457031915518438,
+  "conf_s00.1_strong/L8": 0.0466211230450196,
+  "conf_s00.1_weak/L1": 0.02707047149586439,
+  "conf_s00.1_weak/L4": 0.03784135576897957,
+  "conf_s00.1_weak/L8": 0.4414863862840639
+ },
+ "rule": "seed_mode shared (ci corrected) if median over the seed-correlation check's cells of same_seed - different_seed >= threshold, else independent (ci corrected)",
+ "label": "an operationalization of 'near zero vs positive' (the 0.05 threshold)",
+ "coverage": "synthetic coverage of the nominal 95% interval at three seeds, one draw per prior, corrected: 0.88 to 0.91"
+}

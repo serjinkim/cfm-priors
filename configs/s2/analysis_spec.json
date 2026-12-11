@@ -1,0 +1,34 @@
+{
+ "study": "s2",
+ "ci": "corrected",
+ "seed_mode": "independent",
+ "network_outcome": {
+  "kind": "tail3",
+  "final_on_curve": true
+ },
+ "h2": {
+  "measures": [
+   "Pp",
+   "Qj",
+   "S"
+  ],
+  "margin": 0.1,
+  "combine": "iut",
+  "confirmatory": true
+ },
+ "h3": {
+  "outcome": "Qj.G_Pp_over_unit",
+  "covariates": [
+   "K",
+   "log_novelty",
+   "d_rel",
+   "spread_k2",
+   "in_range_k2",
+   "spread_x_in_k2"
+  ],
+  "coefficient": "K",
+  "side": "greater",
+  "family_term": "singleton"
+ },
+ "inference": "seed_t"
+}

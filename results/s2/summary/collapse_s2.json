@@ -1,0 +1,178 @@
+{
+ "git": {
+  "commit": "d4ca8ed5ecfc872c36297760d62e6d9990767078",
+  "dirty": false,
+  "allow_dirty": false
+ },
+ "runs_root": "$CPFN_DATA/s2/registered_root/s2_main",
+ "rule": "a collapsed point is a curve row at step >= 27,500 on one of the run's own family sets with |R_net - R0| <= 0.01 R0, R0 = mean(tau^2) over the set's tasks (the risk of the constant predictor tau_hat = 0); the stratified row and out-of-prior sets are not used; a collapsed run has at least one collapsed point; the diagnostic is reported for every run and never drops a run from the registered analysis; the sensitivity analyses rerun the registered analysis (a) without the collapsed runs and (b) without the union of rule 1.4's unstable runs and the collapsed runs, by the mechanics of rule 1.4's sensitivity analysis; no confirmatory reading changes",
+ "reference": {
+  "path": "results/b1/collapse_ref.json",
+  "sha256": "59c7b674a28a81653f196aeebb1ffb6c3135ed17b5b4a9eb6336d746723b6591"
+ },
+ "band": 0.01,
+ "first_step": 27500,
+ "n_runs": 384,
+ "n_collapsed": 0,
+ "runs": [],
+ "by_prior_size": {
+  "1": {
+   "runs": 120,
+   "collapsed": 0
+  },
+  "2": {
+   "runs": 48,
+   "collapsed": 0
+  },
+  "3": {
+   "runs": 48,
+   "collapsed": 0
+  },
+  "4": {
+   "runs": 48,
+   "collapsed": 0
+  },
+  "5": {
+   "runs": 48,
+   "collapsed": 0
+  },
+  "6": {
+   "runs": 48,
+   "collapsed": 0
+  },
+  "7": {
+   "runs": 24,
+   "collapsed": 0
+  }
+ },
+ "by_seed": {
+  "10": {
+   "runs": 48,
+   "collapsed": 0
+  },
+  "11": {
+   "runs": 48,
+   "collapsed": 0
+  },
+  "12": {
+   "runs": 48,
+   "collapsed": 0
+  },
+  "13": {
+   "runs": 48,
+   "collapsed": 0
+  },
+  "14": {
+   "runs": 48,
+   "collapsed": 0
+  },
+  "15": {
+   "runs": 48,
+   "collapsed": 0
+  },
+  "16": {
+   "runs": 48,
+   "collapsed": 0
+  },
+  "17": {
+   "runs": 48,
+   "collapsed": 0
+  }
+ },
+ "sets_used": {
+  "fam_D1_0.05": {
+   "sha256": "a3fae5118dec3bf395350739b6dc4fd7717f57fa6ba612b495081004fa80e542",
+   "n_tasks": 20000,
+   "R0": 1.005737806932894
+  },
+  "fam_D1_0.2": {
+   "sha256": "a393addaab55d36f9ae88f0a6d70f0b43f687a758b2149a0cc37de414bbd5b34",
+   "n_tasks": 20000,
+   "R0": 0.9924772685281478
+  },
+  "fam_D2_0.05": {
+   "sha256": "7fefbe51617a4454d005aeafb1b79c725a512c4a322a7f85621422c99a5dd457",
+   "n_tasks": 20000,
+   "R0": 1.0178428898009024
+  },
+  "fam_D3_0.05": {
+   "sha256": "bc909b92bd4fcaed8f57dab3577a64626950827ab370a9972785b7c0d4dd51bc",
+   "n_tasks": 20000,
+   "R0": 0.9954723785958433
+  },
+  "fam_D3_0.2": {
+   "sha256": "faefd2ad04ed5bd075085e6b6bf1152cc5d7c7ff2aaa36307ec06b0897b40766",
+   "n_tasks": 20000,
+   "R0": 0.9808121950703229
+  },
+  "fam_I0.237": {
+   "sha256": "6b0868f6d828be61321665a0d0d6332a948affae059b14bd29081dfb1aacef8a",
+   "n_tasks": 20000,
+   "R0": 0.9795604822694457
+  },
+  "fam_I0.316": {
+   "sha256": "35f94a49948928eff651b6860ae49bf6eef9b118025ce9c96a0343b3b06b1be3",
+   "n_tasks": 20000,
+   "R0": 0.9972048624216899
+  },
+  "fam_I0.75": {
+   "sha256": "d1f410736f7189ea8a5dbf8a837f97327c2201894a820f7901e3ff45e8f28126",
+   "n_tasks": 20000,
+   "R0": 1.004140165787933
+  },
+  "fam_I1.33": {
+   "sha256": "bb4ec0fb0f2473874000b11928168a50104fcca2a6bc2a6c7c590297211e3861",
+   "n_tasks": 20000,
+   "R0": 1.0020187572964416
+  },
+  "fam_I1.78": {
+   "sha256": "d63aabd44465434c373df5b3c93abf4a19bed6de0056cb92b1637d3ebdaf3cda",
+   "n_tasks": 20000,
+   "R0": 1.004541127287428
+  },
+  "fam_I2.37": {
+   "sha256": "7d2a4245461f95e4c00435325369be7b9eaf9239164df9a485807ce4bf2c7d6d",
+   "n_tasks": 20000,
+   "R0": 1.0108446336181331
+  },
+  "fam_M": {
+   "sha256": "08cb7b6864c87fccada56e84ada2c356efa3be1b04a75d04c07fe385290d0e68",
+   "n_tasks": 20000,
+   "R0": 1.0044249908097094
+  },
+  "fam_S": {
+   "sha256": "6ce01c6e0f34905ccbeee74f23a15062121ed08a3fcf005e1a9a283bd5eeb45e",
+   "n_tasks": 20000,
+   "R0": 0.9978801967657757
+  },
+  "fam_V1e0.4": {
+   "sha256": "007f9fa032cfcac546ca21c33235e85b5fa2decb73e2b25697ccd2edbeef100e",
+   "n_tasks": 20000,
+   "R0": 0.9973633339874414
+  },
+  "fam_V1e0.8": {
+   "sha256": "676f088196621e1c9802ded437968bc926d7a38d8e1988e13d5b98b2a63e222d",
+   "n_tasks": 20000,
+   "R0": 0.9957706300183807
+  },
+  "fam_V4e0.8": {
+   "sha256": "16543229c5054e94e20c0f3335cfeb723df2b1738669ce9c37526e74c840ef29",
+   "n_tasks": 20000,
+   "R0": 0.9892104998518143
+  },
+  "fam_V4e1.6": {
+   "sha256": "943933c74aeee524b0531f3a2cb9bbd3e4959385383e3b36872efa2430e64e0d",
+   "n_tasks": 20000,
+   "R0": 1.0099929633753557
+  },
+  "fam_W": {
+   "sha256": "fe3d8caeda949d1d80f81b7119abb1c6ec6d3f5b358007b9757a6fff87b2f206",
+   "n_tasks": 20000,
+   "R0": 1.0105842467849142
+  }
+ },
+ "interpretation": [
+  "If the collapsed runs concentrate in some K, sensitivity analyses (a) and (b) remove pairs selectively by K and can bias H3 (and H2's near set), so they are read beside the main analysis, not in place of it.",
+  "The collapse rate across priors is itself a result: a training instability that depends on the prior."
+ ]
+}

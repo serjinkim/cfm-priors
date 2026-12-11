@@ -1,0 +1,130 @@
+{
+ "what": "Report tables and figures",
+ "command": [
+  "python",
+  "analysis/make_report.py",
+  "--b0-b",
+  "$CPFN_DATA/runs/b0/stage_b/table.csv.gz",
+  "--b0-b-summary",
+  "$CPFN_DATA/runs/b0/stage_b/descriptive_p23_p25.json",
+  "--out",
+  "$CPFN_DATA/runs/b0/stage_b/report"
+ ],
+ "git": {
+  "commit": "27e468ba6a9f146d78ec4c59936372d308b03eb7",
+  "dirty": false
+ },
+ "versions": {
+  "python": "3.11.17",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "torch": "2.14.1+cu126",
+  "transformers": "5.20.2",
+  "cpfn": "0.0.1",
+  "matplotlib": "3.11.2",
+  "fontTools": "4.67.0"
+ },
+ "status": "complete",
+ "stale": [],
+ "inputs": {
+  "b0_b_summary": {
+   "path": "$CPFN_DATA/runs/b0/stage_b/descriptive_p23_p25.json",
+   "sha256": "46f8139ae2ce1c19ee7b1688eadd7112093cc5240d5b2c6b0821d3688b0b049f"
+  },
+  "b0_b": {
+   "path": "$CPFN_DATA/runs/b0/stage_b/table.csv.gz",
+   "sha256": "99cfa31c16b4084b4097f770388fb866d4c585cbd2f5d3108bedc673ed1065ec"
+  }
+ },
+ "skipped": [
+  {
+   "block": "b0_a",
+   "reason": "input not given"
+  },
+  {
+   "block": "b1",
+   "reason": "input not given"
+  },
+  {
+   "block": "b2",
+   "reason": "input not given"
+  },
+  {
+   "block": "power",
+   "reason": "input not given"
+  },
+  {
+   "block": "seed_rule",
+   "reason": "input not given"
+  },
+  {
+   "block": "pilot",
+   "reason": "input not given"
+  },
+  {
+   "block": "gate",
+   "reason": "input not given"
+  }
+ ],
+ "not_formatted": [],
+ "warnings": [],
+ "cleared": [],
+ "outputs": [
+  {
+   "path": "b0_stage_b.pdf",
+   "kind": "figure",
+   "role": "descriptive",
+   "source": "table.csv.gz",
+   "caption": "B0 stage b: Delta_B on P' against novelty, by K",
+   "sha256": "4e5836e3bd7de2387574c55855c65cfd4cbc96b351926189e1d3dd19a4732f20"
+  },
+  {
+   "path": "b0_stage_b_counts.csv",
+   "kind": "table",
+   "role": "descriptive",
+   "source": "table.csv.gz",
+   "caption": "B0 stage b: pairs and measurable pairs per K",
+   "sha256": "f34b75bb8d63cf734f0a965c99bf0ad09851fd82402558df65746f609136ac52"
+  },
+  {
+   "path": "b0_stage_b_counts.tex",
+   "kind": "table",
+   "role": "descriptive",
+   "source": "table.csv.gz",
+   "caption": "B0 stage b: pairs and measurable pairs per K",
+   "sha256": "88c900395c1786b58043b06d37f477cff4f6d31b1911f32c103953d24303a72a"
+  },
+  {
+   "path": "b0_stage_b_fit.csv",
+   "kind": "table",
+   "role": "descriptive",
+   "source": "descriptive_p23_p25.json",
+   "caption": "B0 stage b: the descriptive least-squares fits",
+   "sha256": "a54c0d39b93c3acb47450c322b2e3a00061c1463027994db10c5c1bf168c36cb"
+  },
+  {
+   "path": "b0_stage_b_fit.tex",
+   "kind": "table",
+   "role": "descriptive",
+   "source": "descriptive_p23_p25.json",
+   "caption": "B0 stage b: the descriptive least-squares fits",
+   "sha256": "aed4526ae9ee3a5ff08e60974cca40005a98d669e514f44bcf6c6f8fbb4efd51"
+  },
+  {
+   "path": "b0_p23_p25.csv",
+   "kind": "table",
+   "role": "descriptive",
+   "source": "descriptive_p23_p25.json",
+   "caption": "B0 stage b: the descriptive readings P23 to P25",
+   "sha256": "7fb3d13879a304499f77661be6d21f6a5649cfb4749aee15d0a62af3ccc95617"
+  },
+  {
+   "path": "b0_p23_p25.tex",
+   "kind": "table",
+   "role": "descriptive",
+   "source": "descriptive_p23_p25.json",
+   "caption": "B0 stage b: the descriptive readings P23 to P25",
+   "sha256": "85fbc1ada87239823d391fe9cd6ae22e237bd81f26b4bfb4406b5b67ce2a8db8"
+  }
+ ]
+}

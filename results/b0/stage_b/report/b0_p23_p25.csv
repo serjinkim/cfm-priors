@@ -1,0 +1,17 @@
+reading,outcome,quantity,value,n
+P23,log_gain_k1,spread_slope_out,-0.03367424023531388,
+P23,log_gain_k1,spread_slope_in,0.22127719527102527,
+P23,log_U_j,spread_slope_out,-0.06317165266476135,
+P23,log_U_j,spread_slope_in,0.14083615748171807,
+P23,,pairs inside the range,408706,
+P23,,pairs outside the range,466814,
+P24,log_gain_k1,K,-0.030861701730695607,
+P24,log_gain_k1,log_novelty,0.760181820122048,
+P24,gain_k1,"Spearman(novelty, gain), K = 1",0.7292083042617129,380
+P24,gain_k1,"Spearman(novelty, gain), K = 2",0.7587420342066464,3420
+P24,gain_k1,"Spearman(novelty, gain), K = 3",0.7817476850968431,19380
+P24,gain_k1,"Spearman(novelty, gain), K = 4",0.7955066162012748,77520
+P24,gain_k1,"Spearman(novelty, gain), K = 5",0.8025929744598709,232560
+P24,gain_k1,"Spearman(novelty, gain), K = 6",0.8062560514696525,542640
+P24,,rows left out of the log fits,0,
+P25,log_gain_k1,d_rel,0.9463475355689928,

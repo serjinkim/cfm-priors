@@ -1,0 +1,318 @@
+{
+ "bank": [
+  "W",
+  "I0.237",
+  "I0.316",
+  "M",
+  "I0.75",
+  "S",
+  "I1.33",
+  "I1.78",
+  "I2.37",
+  "V1e0.4",
+  "V1e0.8",
+  "V1e1.6",
+  "V4e0.8",
+  "V4e1.6",
+  "D1_0.2",
+  "D2_0.2",
+  "D3_0.2",
+  "D1_0.05",
+  "D2_0.05",
+  "D3_0.05"
+ ],
+ "kmax": 6,
+ "features": [
+  "log_novelty",
+  "d_rel",
+  "spread (K >= 2)"
+ ],
+ "difficulty_axis": "d_rel",
+ "study": "s2b",
+ "label": "pre-specified exploratory (plan dated before data), not registered",
+ "n_priors": 15,
+ "n_priors_realised": 15,
+ "analysis_pairs": [
+  {
+   "S": [
+    "W",
+    "I0.237"
+   ],
+   "j": "I2.37",
+   "K": 2
+  },
+  {
+   "S": [
+    "I0.237",
+    "I0.316",
+    "M"
+   ],
+   "j": "I2.37",
+   "K": 3
+  },
+  {
+   "S": [
+    "I0.237",
+    "I0.316",
+    "D2_0.05",
+    "D3_0.05"
+   ],
+   "j": "I1.78",
+   "K": 4
+  },
+  {
+   "S": [
+    "W",
+    "D1_0.05",
+    "D2_0.05"
+   ],
+   "j": "I1.78",
+   "K": 3
+  },
+  {
+   "S": [
+    "I0.316",
+    "V1e1.6"
+   ],
+   "j": "V4e1.6",
+   "K": 2
+  },
+  {
+   "S": [
+    "W",
+    "I1.78",
+    "I2.37"
+   ],
+   "j": "D2_0.05",
+   "K": 3
+  },
+  {
+   "S": [
+    "W",
+    "V1e1.6"
+   ],
+   "j": "I2.37",
+   "K": 2
+  }
+ ],
+ "priors": [
+  [
+   "W",
+   "I0.237"
+  ],
+  [
+   "W",
+   "I0.237",
+   "I2.37"
+  ],
+  [
+   "I2.37"
+  ],
+  [
+   "I0.237",
+   "I0.316",
+   "M"
+  ],
+  [
+   "I0.237",
+   "I0.316",
+   "M",
+   "I2.37"
+  ],
+  [
+   "I0.237",
+   "I0.316",
+   "D2_0.05",
+   "D3_0.05"
+  ],
+  [
+   "I0.237",
+   "I0.316",
+   "I1.78",
+   "D2_0.05",
+   "D3_0.05"
+  ],
+  [
+   "W",
+   "D1_0.05",
+   "D2_0.05"
+  ],
+  [
+   "W",
+   "I1.78",
+   "D1_0.05",
+   "D2_0.05"
+  ],
+  [
+   "I0.316",
+   "V1e1.6"
+  ],
+  [
+   "I0.316",
+   "V1e1.6",
+   "V4e1.6"
+  ],
+  [
+   "W",
+   "I1.78",
+   "I2.37"
+  ],
+  [
+   "W",
+   "I1.78",
+   "I2.37",
+   "D2_0.05"
+  ],
+  [
+   "W",
+   "V1e1.6"
+  ],
+  [
+   "W",
+   "I2.37",
+   "V1e1.6"
+  ]
+ ],
+ "reused": [
+  {
+   "prior": "I1.78",
+   "run_name": "s2_main/I1.78"
+  },
+  {
+   "prior": "V4e1.6",
+   "run_name": "s2_main/V4e1.6"
+  },
+  {
+   "prior": "D2_0.05",
+   "run_name": "s2_main/D2_0.05"
+  }
+ ],
+ "rule": {
+  "text": "Every analysis pair of the design with K >= 2 that is not near, in the design's order. The registered near definition: B0's upper CI end of dB(P') below 0.1 R_P'(f_P').",
+  "kmin": 2,
+  "near_margin": 0.1
+ },
+ "sources": {
+  "b1_design": {
+   "path": "configs/b1/design.json",
+   "sha256": "9f0d3ad4990642f5e18dfd3c8bd9de5a47a35bf8a878bc4d2772f702a60216a4"
+  },
+  "b0_ci": {
+   "path": "results/b0/stage_b/ci.csv",
+   "sha256": "57c7d4e25667d48ee38f7bde4edb6a30cf6273e54515053ae21c1820a7f3f4a2"
+  },
+  "s2_design": {
+   "path": "configs/s2/main/design.json",
+   "sha256": "78e2232772134bc7b00fac1bc97832192c39237ee1f47dae83ec134683773ae1"
+  }
+ },
+ "choice": {
+  "path": "results/s2/selection/choice.json",
+  "sha256": "95867df46e26f2038bb74a91c182c30736fd4b7f108ea0a1dc5ac9687cf4edd3",
+  "chosen": "C2",
+  "training": {
+   "learning_rate": 0.0003
+  }
+ },
+ "seeds": [
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17
+ ],
+ "seed_split": {
+  "part_a": [
+   10,
+   11,
+   12,
+   13
+  ],
+  "part_b": [
+   14,
+   15,
+   16,
+   17
+  ]
+ },
+ "cells": [
+  {
+   "cell": "00",
+   "prior": "W+I0.237",
+   "source": "69.json"
+  },
+  {
+   "cell": "01",
+   "prior": "W+I0.237+I2.37",
+   "source": "70.json"
+  },
+  {
+   "cell": "02",
+   "prior": "I2.37",
+   "source": "15.json"
+  },
+  {
+   "cell": "03",
+   "prior": "I0.237+I0.316+M",
+   "source": "71.json"
+  },
+  {
+   "cell": "04",
+   "prior": "I0.237+I0.316+M+I2.37",
+   "source": "72.json"
+  },
+  {
+   "cell": "05",
+   "prior": "I0.237+I0.316+D2_0.05+D3_0.05",
+   "source": "73.json"
+  },
+  {
+   "cell": "06",
+   "prior": "I0.237+I0.316+I1.78+D2_0.05+D3_0.05",
+   "source": "74.json"
+  },
+  {
+   "cell": "07",
+   "prior": "W+D1_0.05+D2_0.05",
+   "source": "79.json"
+  },
+  {
+   "cell": "08",
+   "prior": "W+I1.78+D1_0.05+D2_0.05",
+   "source": "80.json"
+  },
+  {
+   "cell": "09",
+   "prior": "I0.316+V1e1.6",
+   "source": "86.json"
+  },
+  {
+   "cell": "10",
+   "prior": "I0.316+V1e1.6+V4e1.6",
+   "source": "87.json"
+  },
+  {
+   "cell": "11",
+   "prior": "W+I1.78+I2.37",
+   "source": "88.json"
+  },
+  {
+   "cell": "12",
+   "prior": "W+I1.78+I2.37+D2_0.05",
+   "source": "89.json"
+  },
+  {
+   "cell": "13",
+   "prior": "W+V1e1.6",
+   "source": "95.json"
+  },
+  {
+   "cell": "14",
+   "prior": "W+I2.37+V1e1.6",
+   "source": "96.json"
+  }
+ ]
+}

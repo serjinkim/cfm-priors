@@ -1,0 +1,464 @@
+{
+ "git": {
+  "commit": "0f3565594b96442c5ffac52760777cd0cff26d5e",
+  "dirty": false,
+  "allow_dirty": false
+ },
+ "runs_root": "$CPFN_DATA/runs/b3",
+ "rule": "a collapsed point is a curve row at step >= 27,500 on one of the run's own family sets with |R_net - R0| <= 0.01 R0, R0 = mean(tau^2) over the set's tasks (the risk of the constant predictor tau_hat = 0); the stratified row and out-of-prior sets are not used; a collapsed run has at least one collapsed point; the diagnostic is reported for every run and never drops a run from the registered analysis; the sensitivity analyses rerun the registered analysis (a) without the collapsed runs and (b) without the union of rule 1.4's unstable runs and the collapsed runs, by the mechanics of rule 1.4's sensitivity analysis; no confirmatory reading changes",
+ "reference": {
+  "path": "results/b1/collapse_ref.json",
+  "sha256": "59c7b674a28a81653f196aeebb1ffb6c3135ed17b5b4a9eb6336d746723b6591"
+ },
+ "band": 0.01,
+ "first_step": 27500,
+ "n_runs": 45,
+ "n_collapsed": 6,
+ "runs": [
+  {
+   "run": "M_add_S/a0/traj/seed0",
+   "prior": [
+    "M"
+   ],
+   "n_families": 1,
+   "seed": 0,
+   "steps": [
+    200000
+   ],
+   "sets": [
+    "fam_M"
+   ],
+   "points": [
+    {
+     "step": 200000,
+     "set": "fam_M",
+     "R_net": 1.0041340240542085,
+     "R0": 1.0044249908097094,
+     "rel": -0.00028968490246972234
+    }
+   ],
+   "tail3_ratio": {
+    "fam_M": 1.268861982864655
+   },
+   "unstable": false
+  },
+  {
+   "run": "M_add_S/a0.1/traj/seed0",
+   "prior": [
+    "M",
+    "S"
+   ],
+   "n_families": 2,
+   "seed": 0,
+   "steps": [
+    32500
+   ],
+   "sets": [
+    "fam_M",
+    "fam_S"
+   ],
+   "points": [
+    {
+     "step": 32500,
+     "set": "fam_M",
+     "R_net": 1.0043810309702632,
+     "R0": 1.0044249908097094,
+     "rel": -4.376617452606091e-05
+    },
+    {
+     "step": 32500,
+     "set": "fam_S",
+     "R_net": 0.9978753296016916,
+     "R0": 0.9978801967657757,
+     "rel": -4.877503431699459e-06
+    }
+   ],
+   "tail3_ratio": {
+    "fam_M": 1.0362751162571977,
+    "fam_S": 1.1792851045151072
+   },
+   "unstable": false
+  },
+  {
+   "run": "M_add_S/a0.1/traj/seed1",
+   "prior": [
+    "M",
+    "S"
+   ],
+   "n_families": 2,
+   "seed": 1,
+   "steps": [
+    170000
+   ],
+   "sets": [
+    "fam_M",
+    "fam_S"
+   ],
+   "points": [
+    {
+     "step": 170000,
+     "set": "fam_M",
+     "R_net": 1.0044331120372567,
+     "R0": 1.0044249908097094,
+     "rel": 8.085449507477804e-06
+    },
+    {
+     "step": 170000,
+     "set": "fam_S",
+     "R_net": 0.9974073382371719,
+     "R0": 0.9978801967657757,
+     "rel": -0.0004738630249767617
+    }
+   ],
+   "tail3_ratio": {
+    "fam_M": 1.1216689333767436,
+    "fam_S": 1.463225857529262
+   },
+   "unstable": false
+  },
+  {
+   "run": "W_add_S/a0.25/traj/seed0",
+   "prior": [
+    "W",
+    "S"
+   ],
+   "n_families": 2,
+   "seed": 0,
+   "steps": [
+    32500
+   ],
+   "sets": [
+    "fam_S",
+    "fam_W"
+   ],
+   "points": [
+    {
+     "step": 32500,
+     "set": "fam_S",
+     "R_net": 0.9978583772758549,
+     "R0": 0.9978801967657757,
+     "rel": -2.1865841201673675e-05
+    },
+    {
+     "step": 32500,
+     "set": "fam_W",
+     "R_net": 1.0106252691461513,
+     "R0": 1.0105842467849142,
+     "rel": 4.059271789325081e-05
+    }
+   ],
+   "tail3_ratio": {
+    "fam_W": 1.0578302096673535,
+    "fam_S": 1.1256708255159562
+   },
+   "unstable": false
+  },
+  {
+   "run": "p10_ref_k1_S/seed0",
+   "prior": null,
+   "n_families": null,
+   "seed": 0,
+   "steps": [
+    157500,
+    160000,
+    162500,
+    165000
+   ],
+   "sets": [
+    "conf_s00.1_strong",
+    "conf_s00.5_strong"
+   ],
+   "points": [
+    {
+     "step": 157500,
+     "set": "conf_s00.1_strong",
+     "R_net": 0.9978848740677515,
+     "R0": 0.9978801967657757,
+     "rel": 4.687237998179938e-06
+    },
+    {
+     "step": 157500,
+     "set": "conf_s00.5_strong",
+     "R_net": 1.000484743837624,
+     "R0": 1.0004860474421249,
+     "rel": -1.302971194938607e-06
+    },
+    {
+     "step": 160000,
+     "set": "conf_s00.1_strong",
+     "R_net": 0.9978978592652961,
+     "R0": 0.9978801967657757,
+     "rel": 1.7700020080280154e-05
+    },
+    {
+     "step": 160000,
+     "set": "conf_s00.5_strong",
+     "R_net": 1.0004896410513053,
+     "R0": 1.0004860474421249,
+     "rel": 3.5918633645160014e-06
+    },
+    {
+     "step": 162500,
+     "set": "conf_s00.1_strong",
+     "R_net": 0.99787962814175,
+     "R0": 0.9978801967657757,
+     "rel": -5.698319572866595e-07
+    },
+    {
+     "step": 162500,
+     "set": "conf_s00.5_strong",
+     "R_net": 1.0004838148484956,
+     "R0": 1.0004860474421249,
+     "rel": -2.2315090100200052e-06
+    },
+    {
+     "step": 165000,
+     "set": "conf_s00.1_strong",
+     "R_net": 0.9978879555789685,
+     "R0": 0.9978801967657757,
+     "rel": 7.775295288947603e-06
+    },
+    {
+     "step": 165000,
+     "set": "conf_s00.5_strong",
+     "R_net": 1.000477895437376,
+     "R0": 1.0004860474421249,
+     "rel": -8.148044412625843e-06
+    }
+   ],
+   "tail3_ratio": {
+    "conf_s00.1_strong": 1.283799810139522,
+    "conf_s00.5_strong": 1.2746344224452082
+   },
+   "unstable": null
+  },
+  {
+   "run": "p10_ref_k1_S/seed2",
+   "prior": null,
+   "n_families": null,
+   "seed": 2,
+   "steps": [
+    97500,
+    100000,
+    102500,
+    105000,
+    107500,
+    110000,
+    112500,
+    115000,
+    117500,
+    120000
+   ],
+   "sets": [
+    "conf_s00.1_strong",
+    "conf_s00.5_strong"
+   ],
+   "points": [
+    {
+     "step": 97500,
+     "set": "conf_s00.1_strong",
+     "R_net": 0.9978795365105285,
+     "R0": 0.9978801967657757,
+     "rel": -6.616578315243871e-07
+    },
+    {
+     "step": 97500,
+     "set": "conf_s00.5_strong",
+     "R_net": 1.000510893303425,
+     "R0": 1.0004860474421249,
+     "rel": 2.4833790899680963e-05
+    },
+    {
+     "step": 100000,
+     "set": "conf_s00.1_strong",
+     "R_net": 0.9978746276650236,
+     "R0": 0.9978801967657757,
+     "rel": -5.580931228155173e-06
+    },
+    {
+     "step": 100000,
+     "set": "conf_s00.5_strong",
+     "R_net": 1.0004929247239158,
+     "R0": 1.0004860474421249,
+     "rel": 6.873940729734684e-06
+    },
+    {
+     "step": 102500,
+     "set": "conf_s00.1_strong",
+     "R_net": 0.9978788303081711,
+     "R0": 0.9978801967657757,
+     "rel": -1.3693603790887465e-06
+    },
+    {
+     "step": 102500,
+     "set": "conf_s00.5_strong",
+     "R_net": 1.0004850071344775,
+     "R0": 1.0004860474421249,
+     "rel": -1.0398022541879826e-06
+    },
+    {
+     "step": 105000,
+     "set": "conf_s00.1_strong",
+     "R_net": 0.9978774681555483,
+     "R0": 0.9978801967657757,
+     "rel": -2.734406631343944e-06
+    },
+    {
+     "step": 105000,
+     "set": "conf_s00.5_strong",
+     "R_net": 1.000486370580678,
+     "R0": 1.0004860474421249,
+     "rel": 3.229815686012216e-07
+    },
+    {
+     "step": 107500,
+     "set": "conf_s00.1_strong",
+     "R_net": 0.9978764320887361,
+     "R0": 0.9978801967657757,
+     "rel": -3.772674366908646e-06
+    },
+    {
+     "step": 107500,
+     "set": "conf_s00.5_strong",
+     "R_net": 1.0004880051803375,
+     "R0": 1.0004860474421249,
+     "rel": 1.9567871212267107e-06
+    },
+    {
+     "step": 110000,
+     "set": "conf_s00.1_strong",
+     "R_net": 0.9978790275932861,
+     "R0": 0.9978801967657757,
+     "rel": -1.171656170084745e-06
+    },
+    {
+     "step": 110000,
+     "set": "conf_s00.5_strong",
+     "R_net": 1.000486568440123,
+     "R0": 1.0004860474421249,
+     "rel": 5.207448914301693e-07
+    },
+    {
+     "step": 112500,
+     "set": "conf_s00.1_strong",
+     "R_net": 0.9978801958936412,
+     "R0": 0.9978801967657757,
+     "rel": -8.739871049101566e-10
+    },
+    {
+     "step": 112500,
+     "set": "conf_s00.5_strong",
+     "R_net": 1.0004864785403835,
+     "R0": 1.0004860474421249,
+     "rel": 4.3088882617503543e-07
+    },
+    {
+     "step": 115000,
+     "set": "conf_s00.1_strong",
+     "R_net": 0.9978803144921345,
+     "R0": 0.9978801967657757,
+     "rel": 1.1797644572375532e-07
+    },
+    {
+     "step": 115000,
+     "set": "conf_s00.5_strong",
+     "R_net": 1.0004860874452013,
+     "R0": 1.0004860474421249,
+     "rel": 3.998364239699015e-08
+    },
+    {
+     "step": 117500,
+     "set": "conf_s00.1_strong",
+     "R_net": 0.997878456259005,
+     "R0": 0.9978801967657757,
+     "rel": -1.7442041403414876e-06
+    },
+    {
+     "step": 117500,
+     "set": "conf_s00.5_strong",
+     "R_net": 1.0004846408269765,
+     "R0": 1.0004860474421249,
+     "rel": -1.4059317987591413e-06
+    },
+    {
+     "step": 120000,
+     "set": "conf_s00.1_strong",
+     "R_net": 0.9979610757270481,
+     "R0": 0.9978801967657757,
+     "rel": 8.105077296316487e-05
+    },
+    {
+     "step": 120000,
+     "set": "conf_s00.5_strong",
+     "R_net": 1.0004498507176993,
+     "R0": 1.0004860474421249,
+     "rel": -3.617913964726327e-05
+    }
+   ],
+   "tail3_ratio": {
+    "conf_s00.1_strong": 1.1317207373092628,
+    "conf_s00.5_strong": 1.115342457751569
+   },
+   "unstable": null
+  }
+ ],
+ "by_prior_size": {
+  "1": {
+   "runs": 4,
+   "collapsed": 1
+  },
+  "2": {
+   "runs": 38,
+   "collapsed": 3
+  },
+  "none": {
+   "runs": 3,
+   "collapsed": 2
+  }
+ },
+ "by_seed": {
+  "0": {
+   "runs": 19,
+   "collapsed": 4
+  },
+  "1": {
+   "runs": 19,
+   "collapsed": 1
+  },
+  "2": {
+   "runs": 7,
+   "collapsed": 1
+  }
+ },
+ "sets_used": {
+  "conf_s00.1_strong": {
+   "sha256": "14bfde7ddfdc2ed5c76be50c082fdab260d700211e3edd91d041f581f14ac7b6",
+   "n_tasks": 20000,
+   "R0": 0.9978801967657757
+  },
+  "conf_s00.5_strong": {
+   "sha256": "3e53388535e82c1f276f1ea554e7840ede2124051fadc4b104f59f491bdf80be",
+   "n_tasks": 20000,
+   "R0": 1.0004860474421249
+  },
+  "fam_M": {
+   "sha256": "08cb7b6864c87fccada56e84ada2c356efa3be1b04a75d04c07fe385290d0e68",
+   "n_tasks": 20000,
+   "R0": 1.0044249908097094
+  },
+  "fam_S": {
+   "sha256": "6ce01c6e0f34905ccbeee74f23a15062121ed08a3fcf005e1a9a283bd5eeb45e",
+   "n_tasks": 20000,
+   "R0": 0.9978801967657757
+  },
+  "fam_W": {
+   "sha256": "fe3d8caeda949d1d80f81b7119abb1c6ec6d3f5b358007b9757a6fff87b2f206",
+   "n_tasks": 20000,
+   "R0": 1.0105842467849142
+  }
+ },
+ "interpretation": [
+  "If the collapsed runs concentrate in some K, sensitivity analyses (a) and (b) remove pairs selectively by K and can bias H3 (and H2's near set), so they are read beside the main analysis, not in place of it.",
+  "The collapse rate across priors is itself a result: a training instability that depends on the prior."
+ ]
+}

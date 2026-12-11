@@ -1,0 +1,95 @@
+{
+ "exp": "b1",
+ "run_name": "b1/I0.237+I0.316",
+ "_comment": "B1, written by scripts/make_b1_configs.py from configs/run0/k1_strong_L8.json: a uniform prior over the listed pool families (cpfn.priors.families), replace at S = 109375 steps, a snapshot every ceil(S/4) steps, scored on the bank's family sets with the stratified risk (the FamilyMixture task). eval.curve_sets lists the families of the eval curve under the curve contract (b1_design.curve_sets); a trainer without the contract scores every eval.sets set on the curve. The final evaluation scores every set.",
+ "task": {
+  "setting": "family_mixture",
+  "families": [
+   "I0.237",
+   "I0.316"
+  ],
+  "weights": "uniform",
+  "bank": [
+   "W",
+   "I0.237",
+   "I0.316",
+   "M",
+   "I0.75",
+   "S",
+   "I1.33",
+   "I1.78",
+   "I2.37",
+   "V1e0.4",
+   "V1e0.8",
+   "V1e1.6",
+   "V4e0.8",
+   "V4e1.6",
+   "D1_0.2",
+   "D2_0.2",
+   "D3_0.2",
+   "D1_0.05",
+   "D2_0.05",
+   "D3_0.05"
+  ],
+  "mix_level": "task",
+  "target": "mean"
+ },
+ "model": {
+  "family": "gpt2",
+  "n_layer": 8,
+  "n_embd": 128,
+  "n_head": 4,
+  "pos_encode": false
+ },
+ "training": {
+  "task_budget": "online",
+  "train_steps": 109375,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "save_every_steps": 1000,
+  "keep_every_steps": 27344,
+  "log_every_steps": 100,
+  "eval_every_steps": 2500,
+  "curriculum": {
+   "points": {
+    "start": 10,
+    "end": 101,
+    "inc": 2,
+    "interval": 2000
+   }
+  }
+ },
+ "eval": {
+  "sets": [
+   "fam_W",
+   "fam_I0.237",
+   "fam_I0.316",
+   "fam_M",
+   "fam_I0.75",
+   "fam_S",
+   "fam_I1.33",
+   "fam_I1.78",
+   "fam_I2.37",
+   "fam_V1e0.4",
+   "fam_V1e0.8",
+   "fam_V1e1.6",
+   "fam_V4e0.8",
+   "fam_V4e1.6",
+   "fam_D1_0.2",
+   "fam_D2_0.2",
+   "fam_D3_0.2",
+   "fam_D1_0.05",
+   "fam_D2_0.05",
+   "fam_D3_0.05"
+  ],
+  "risk": "stratified",
+  "curve_sets": [
+   "I0.237",
+   "I0.316",
+   "M",
+   "W",
+   "S"
+  ],
+  "curve_predictions": "all"
+ }
+}

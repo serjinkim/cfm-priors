@@ -1,0 +1,20 @@
+# CUDA variant of env/environment.yml: the same package versions, with torch's CUDA 12.6 build
+# (torch 2.14.1 ships Linux wheels for cu126 and cu130). numpy and scipy come from pip so the
+# file also works on conda-forge; the versions are the same, the BLAS build may differ.
+# conda env create -f env/environment-gpu.yml && conda activate cpfn && pip install -e .
+name: cpfn
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu126
+      - numpy==2.4.6
+      - scipy==1.17.1
+      - torch==2.14.1+cu126
+      - transformers==5.20.2
+      - matplotlib==3.11.2
+      - pytest==9.1.1
+      - ruff==0.17.1
+      - pre-commit==4.7.0

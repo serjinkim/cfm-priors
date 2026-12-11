@@ -1,0 +1,19 @@
+{
+ "exp": "run0",
+ "run_name": "run0_k1_strong_L8",
+ "_comment": "The K = 1 reference cell: 8 layers, width 128, 4 heads, constant Adam learning rate 1e-3, seeds 0, 1, 2 for 200,000 steps with a snapshot at every curve point (2,500 steps). The step budget S is picked on conf_s00.5_strong and the cell is judged on conf_s00.1_strong. The curriculum ends at 101 points: 100 context pairs plus the readout query position",
+ "task": {"setting": "confounding", "spec": {}, "alpha": 1.0, "mix_level": "task", "target": "mean"},
+ "model": {"family": "gpt2", "n_layer": 8, "n_embd": 128, "n_head": 4, "pos_encode": false},
+ "training": {
+  "task_budget": "online",
+  "train_steps": 200000,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "save_every_steps": 1000,
+  "keep_every_steps": 2500,
+  "log_every_steps": 100,
+  "eval_every_steps": 2500,
+  "curriculum": {"points": {"start": 10, "end": 101, "inc": 2, "interval": 2000}}
+ },
+ "eval": {"sets": ["conf_s00.1_strong", "conf_s00.5_strong"], "alpha": 1.0}
+}

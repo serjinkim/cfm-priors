@@ -1,0 +1,79 @@
+{
+ "exp": "b2",
+ "run_name": "b2/D2_0.2_add_V1e1.6/acc",
+ "_comment": "B2, written by scripts/make_b2_configs.py from the K = 1 gate cell: arm acc of the pair S = ['D2_0.2'] + V1e1.6 (K = |S| = 1, uniform weights, P8 read with K = |S|), P10 curriculum, trained anew (no B1 run reused); rep at S steps, acc and orc at S (K + 1)/K; orc carries the family label.",
+ "task": {
+  "setting": "family_mixture",
+  "families": [
+   "V1e1.6",
+   "D2_0.2"
+  ],
+  "weights": "uniform",
+  "bank": [
+   "W",
+   "I0.237",
+   "I0.316",
+   "M",
+   "I0.75",
+   "S",
+   "I1.33",
+   "I1.78",
+   "I2.37",
+   "V1e0.4",
+   "V1e0.8",
+   "V1e1.6",
+   "V4e0.8",
+   "V4e1.6",
+   "D1_0.2",
+   "D2_0.2",
+   "D3_0.2",
+   "D1_0.05",
+   "D2_0.05",
+   "D3_0.05"
+  ],
+  "mix_level": "task",
+  "target": "mean"
+ },
+ "model": {
+  "family": "gpt2",
+  "n_layer": 8,
+  "n_embd": 128,
+  "n_head": 4,
+  "pos_encode": false
+ },
+ "training": {
+  "task_budget": "online",
+  "train_steps": 218750,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "save_every_steps": 1000,
+  "keep_every_steps": 3125,
+  "log_every_steps": 100,
+  "eval_every_steps": 3125,
+  "curriculum": {
+   "points": {
+    "start": 10,
+    "end": 101,
+    "inc": 2,
+    "interval": 500
+   }
+  }
+ },
+ "eval": {
+  "sets": [
+   "fam_V1e1.6",
+   "fam_D2_0.2"
+  ],
+  "risk": "stratified"
+ },
+ "b2": {
+  "arm": "acc",
+  "S": [
+   "D2_0.2"
+  ],
+  "j": "V1e1.6",
+  "K": 1,
+  "role": "label_err_q",
+  "full_context_steps": 195750
+ }
+}

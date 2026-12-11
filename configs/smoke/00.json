@@ -1,0 +1,30 @@
+{
+ "exp": "smoke",
+ "run_name": "smoke_00",
+ "task": {
+  "setting": "confounding",
+  "spec": {},
+  "alpha": 0.05,
+  "mix_level": "task",
+  "target": "mean"
+ },
+ "model": {
+  "family": "gpt2",
+  "n_layer": 2,
+  "n_embd": 64,
+  "n_head": 2,
+  "pos_encode": false
+ },
+ "training": {
+  "task_budget": "online",
+  "train_steps": 300,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "save_every_steps": 100,
+  "keep_every_steps": 0,
+  "log_every_steps": 10,
+  "eval_every_steps": 100,
+  "curriculum": {"points": {"start": 10, "end": 40, "inc": 2, "interval": 20}}
+ },
+ "eval": {"sets": ["conf_s00.1_mix"], "alpha": 0.05}
+}

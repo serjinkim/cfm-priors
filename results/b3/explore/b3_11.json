@@ -1,0 +1,386 @@
+{
+ "id": "B3-11",
+ "question": "The slopes per parent",
+ "family": null,
+ "estimand": null,
+ "strength": "descriptive (no test)",
+ "rows": [
+  {
+   "version": "main",
+   "quantity": "N slope",
+   "parent": "W",
+   "seeds": [
+    0,
+    1
+   ],
+   "values": [
+    -1.213453158355873,
+    -1.0395536957846794
+   ],
+   "mean": -1.126503427070276,
+   "n_seeds": 2
+  },
+  {
+   "version": "main",
+   "quantity": "N slope",
+   "parent": "M",
+   "seeds": [
+    0,
+    1
+   ],
+   "values": [
+    -0.6021523940179065,
+    -0.4319382396912049
+   ],
+   "mean": -0.5170453168545557,
+   "n_seeds": 2
+  },
+  {
+   "version": "main",
+   "quantity": "alpha slope",
+   "parent": "W",
+   "seeds": [
+    0,
+    1
+   ],
+   "values": [
+    -0.8006686238404074,
+    -1.0682258384120766
+   ],
+   "mean": -0.934447231126242,
+   "n_seeds": 2
+  },
+  {
+   "version": "main",
+   "quantity": "alpha slope",
+   "parent": "M",
+   "seeds": [
+    0,
+    1
+   ],
+   "values": [
+    -0.48882634912347883,
+    -0.48759838820552065
+   ],
+   "mean": -0.48821236866449974,
+   "n_seeds": 2
+  },
+  {
+   "version": "main",
+   "quantity": "equal-alphaN log ratio",
+   "parent": "W",
+   "seeds": [
+    0,
+    1
+   ],
+   "values": [
+    -0.12434173473344395,
+    -0.38735465375261807
+   ],
+   "mean": -0.255848194243031,
+   "n_seeds": 2
+  },
+  {
+   "version": "main",
+   "quantity": "equal-alphaN log ratio",
+   "parent": "M",
+   "seeds": [
+    0,
+    1
+   ],
+   "values": [
+    0.14370211617152526,
+    0.2268848265289913
+   ],
+   "mean": 0.18529347135025828,
+   "n_seeds": 2
+  },
+  {
+   "version": "main",
+   "quantity": "alpha0 G/R slope",
+   "parent": "W",
+   "seeds": [
+    0,
+    1
+   ],
+   "values": [
+    -0.9811598512760233,
+    -0.25846260885940553
+   ],
+   "mean": -0.6198112300677144,
+   "n_seeds": 2
+  },
+  {
+   "version": "main",
+   "quantity": "alpha0 G/R slope",
+   "parent": "M",
+   "seeds": [
+    0,
+    1
+   ],
+   "values": [
+    0.14568264093397035,
+    -0.13344668921084216
+   ],
+   "mean": 0.0061179758615640956,
+   "n_seeds": 2
+  },
+  {
+   "version": "main",
+   "quantity": "alpha0 G/R at last budget",
+   "parent": "W",
+   "seeds": [
+    0,
+    1
+   ],
+   "values": [
+    5.312385164518007,
+    5.9995263767602856
+   ],
+   "mean": 5.655955770639146,
+   "n_seeds": 2
+  },
+  {
+   "version": "main",
+   "quantity": "alpha0 G/R at last budget",
+   "parent": "M",
+   "seeds": [
+    0,
+    1
+   ],
+   "values": [
+    1.4814078593682276,
+    0.6453314870696353
+   ],
+   "mean": 1.0633696732189315,
+   "n_seeds": 2
+  },
+  {
+   "version": "main",
+   "quantity": "dilution share slope",
+   "parent": "W",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "values": [
+    -0.7884524532802153,
+    -1.0926089175541336,
+    -1.2859107594223989
+   ],
+   "mean": -1.0556573767522492,
+   "n_seeds": 3
+  },
+  {
+   "version": "main",
+   "quantity": "dilution share slope",
+   "parent": "M",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "values": [
+    0.16121181000429421,
+    -2.1225711649868435,
+    -0.5552752246596954
+   ],
+   "mean": -0.8388781932140815,
+   "n_seeds": 3
+  },
+  {
+   "version": "b",
+   "quantity": "N slope",
+   "parent": "W",
+   "seeds": [
+    0,
+    1
+   ],
+   "values": [
+    -1.2043859203497254,
+    -1.0395536957846794
+   ],
+   "mean": -1.1219698080672025,
+   "n_seeds": 2
+  },
+  {
+   "version": "b",
+   "quantity": "N slope",
+   "parent": "M",
+   "seeds": [
+    0,
+    1
+   ],
+   "values": [
+    -0.6068780292079589,
+    -0.6379131242358861
+   ],
+   "mean": -0.6223955767219225,
+   "n_seeds": 2
+  },
+  {
+   "version": "b",
+   "quantity": "alpha slope",
+   "parent": "W",
+   "seeds": [
+    0,
+    1
+   ],
+   "values": [
+    -0.8853667727768553,
+    -1.0682258384120766
+   ],
+   "mean": -0.976796305594466,
+   "n_seeds": 2
+  },
+  {
+   "version": "b",
+   "quantity": "alpha slope",
+   "parent": "M",
+   "seeds": [
+    0,
+    1
+   ],
+   "values": [
+    -0.4852912749795547,
+    -0.38064907365238765
+   ],
+   "mean": -0.4329701743159712,
+   "n_seeds": 2
+  },
+  {
+   "version": "b",
+   "quantity": "equal-alphaN log ratio",
+   "parent": "W",
+   "seeds": [
+    0,
+    1
+   ],
+   "values": [
+    0.5714642709563753,
+    -0.38735465375261807
+   ],
+   "mean": 0.09205480860187862,
+   "n_seeds": 2
+  },
+  {
+   "version": "b",
+   "quantity": "equal-alphaN log ratio",
+   "parent": "M",
+   "seeds": [
+    0,
+    1
+   ],
+   "values": [
+    -0.0651560133279588,
+    0.02530049981964133
+   ],
+   "mean": -0.019927756754158733,
+   "n_seeds": 2
+  },
+  {
+   "version": "b",
+   "quantity": "alpha0 G/R slope",
+   "parent": "W",
+   "seeds": [
+    0,
+    1
+   ],
+   "values": [
+    -0.9811598512760233,
+    -0.25846260885940553
+   ],
+   "mean": -0.6198112300677144,
+   "n_seeds": 2
+  },
+  {
+   "version": "b",
+   "quantity": "alpha0 G/R slope",
+   "parent": "M",
+   "seeds": [
+    1
+   ],
+   "values": [
+    -0.13344668921084216
+   ],
+   "mean": -0.13344668921084216,
+   "n_seeds": 1
+  },
+  {
+   "version": "b",
+   "quantity": "alpha0 G/R at last budget",
+   "parent": "W",
+   "seeds": [
+    0,
+    1
+   ],
+   "values": [
+    5.312385164518007,
+    5.9995263767602856
+   ],
+   "mean": 5.655955770639146,
+   "n_seeds": 2
+  },
+  {
+   "version": "b",
+   "quantity": "alpha0 G/R at last budget",
+   "parent": "M",
+   "seeds": [
+    1
+   ],
+   "values": [
+    0.6453314870696353
+   ],
+   "mean": 0.6453314870696353,
+   "n_seeds": 1
+  },
+  {
+   "version": "b",
+   "quantity": "dilution share slope",
+   "parent": "W",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "values": [
+    3.415416292967963,
+    -1.0926089175541336,
+    -1.2859107594223989
+   ],
+   "mean": 0.3456322053304767,
+   "n_seeds": 3
+  },
+  {
+   "version": "b",
+   "quantity": "dilution share slope",
+   "parent": "M",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "values": [
+    0.16121181000429421,
+    -0.9927669655872259,
+    -0.5552752246596954
+   ],
+   "mean": -0.46227679341420896,
+   "n_seeds": 3
+  }
+ ],
+ "excluded_runs": [
+  "b3/M_add_S/a0.02/traj/seed1",
+  "b3/M_add_S/a0.1/traj/seed0",
+  "b3/M_add_S/a0.1/traj/seed1",
+  "b3/M_add_S/a0/traj/seed0",
+  "b3/W_add_S/a0.25/traj/seed0",
+  "b3/dilution/M_add_S/share1of7/seed1",
+  "b3/dilution/W_add_S/share1of7/seed0"
+ ],
+ "added_after_results": false,
+ "seen_before_plan": true,
+ "label": "[descriptive, exploratory]",
+ "note": null
+}

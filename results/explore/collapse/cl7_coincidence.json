@@ -1,0 +1,76 @@
+{
+ "caption": "[descriptive, exploratory] CL7: same-seed coincidence of onsets and spikes across priors (within +-1 window; null: seed numbers permuted within prior)",
+ "columns": [
+  "set",
+  "observed",
+  "expected",
+  "ratio",
+  "p",
+  "n_events",
+  "n_close_pairs",
+  "null"
+ ],
+ "notes": [],
+ "rows": [
+  {
+   "set": "onsets",
+   "observed": 0,
+   "expected": 0.2568,
+   "ratio": 0.0,
+   "p": 1.0,
+   "n_events": 34,
+   "n_close_pairs": 1,
+   "null": "prior"
+  },
+  {
+   "set": "onsets_plan_null",
+   "observed": 0,
+   "expected": 0.5063,
+   "ratio": 0.0,
+   "p": 1.0,
+   "n_events": 34,
+   "n_close_pairs": 1,
+   "null": "phase"
+  },
+  {
+   "set": "onsets_check",
+   "observed": 0,
+   "expected": 0.2504,
+   "ratio": 0.0,
+   "p": 1.0,
+   "n_events": 36,
+   "n_close_pairs": 1,
+   "null": "prior"
+  },
+  {
+   "set": "onsets_exact_window",
+   "observed": 0,
+   "expected": 0.0,
+   "ratio": null,
+   "p": 1.0,
+   "n_events": 34,
+   "n_close_pairs": 0,
+   "null": "prior"
+  },
+  {
+   "set": "spikes",
+   "observed": 8,
+   "expected": 5.728,
+   "ratio": 1.3966480446927374,
+   "p": 0.1894526368407898,
+   "n_events": 116,
+   "n_close_pairs": 23,
+   "null": "prior"
+  },
+  {
+   "set": "spikes_never_collapsed",
+   "observed": 4,
+   "expected": 2.764,
+   "ratio": 1.4471780028943562,
+   "p": 0.28667833041739565,
+   "n_events": 78,
+   "n_close_pairs": 11,
+   "null": "prior"
+  }
+ ]
+}

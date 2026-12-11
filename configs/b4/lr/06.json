@@ -1,0 +1,49 @@
+{
+ "exp": "b4",
+ "task": {
+  "setting": "confounding",
+  "spec": {},
+  "alpha": 1.0,
+  "mix_level": "task",
+  "target": "mean"
+ },
+ "eval": {
+  "sets": [
+   "conf_s00.1_strong",
+   "conf_s00.5_strong"
+  ],
+  "alpha": 1.0
+ },
+ "run_name": "b4/lr/L4_w256_lr0.0003",
+ "_comment": "B4's lr sweep, written by scripts/make_b4_configs.py: the K = 1 gate cell at L4_w256 with learning rate 0.0003, S steps; the rate with the lowest tail-mean ratio on conf_s00.5_strong at S is used for B4.",
+ "model": {
+  "family": "gpt2",
+  "n_layer": 4,
+  "n_embd": 256,
+  "n_head": 4,
+  "pos_encode": false
+ },
+ "training": {
+  "task_budget": "online",
+  "train_steps": 109375,
+  "batch_size": 64,
+  "learning_rate": 0.0003,
+  "save_every_steps": 1000,
+  "keep_every_steps": 54688,
+  "log_every_steps": 100,
+  "eval_every_steps": 2500,
+  "curriculum": {
+   "points": {
+    "start": 10,
+    "end": 101,
+    "inc": 2,
+    "interval": 2000
+   }
+  }
+ },
+ "b4": {
+  "arch": "L4_w256",
+  "lr": 0.0003,
+  "sweep": true
+ }
+}

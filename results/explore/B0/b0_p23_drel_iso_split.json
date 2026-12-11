@@ -1,0 +1,36 @@
+{
+ "caption": "[descriptive, exploratory] B0-4d: isotropic inside pairs split by whether S's farthest family (in log scale) is larger or smaller than j; spread slopes by OLS with K and log novelty (no interval).",
+ "columns": [
+  "id",
+  "group",
+  "n",
+  "n_clusters",
+  "mean_d_rel",
+  "mean_y1",
+  "spread_slope_y1",
+  "spread_slope_d_rel"
+ ],
+ "notes": [],
+ "rows": [
+  {
+   "id": "B0-4d",
+   "group": "far family larger than j",
+   "n": 419,
+   "n_clusters": 7,
+   "mean_d_rel": -0.3977862716940426,
+   "mean_y1": -7.647773465649398,
+   "spread_slope_y1": 0.11680934752698247,
+   "spread_slope_d_rel": -0.11041294139594239
+  },
+  {
+   "id": "B0-4d",
+   "group": "far family smaller than j",
+   "n": 811,
+   "n_clusters": 7,
+   "mean_d_rel": 0.1533492057920014,
+   "mean_y1": -7.610842653359274,
+   "spread_slope_y1": 0.16728755050005206,
+   "spread_slope_d_rel": 0.055216255358453224
+  }
+ ]
+}

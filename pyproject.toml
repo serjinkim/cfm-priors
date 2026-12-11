@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cpfn"
+version = "0.0.1"
+description = "Small causal PFNs trained on mixtures of synthetic task families, compared with exact Bayes references"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+# Unpinned on purpose: versions are pinned only in env/environment.yml.
+dependencies = ["numpy", "scipy", "torch", "transformers"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "pre-commit"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# the checkout's own src first, ahead of any installed copy
+pythonpath = ["src"]
+markers = [
+  "slow: real training, full-size data or a GPU; not run in CI",
+  "git: needs a git checkout (records commits); skipped in a tree without .git",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+# Files kept in their original layout (one-line statements joined by ';').
+force-exclude = true
+extend-exclude = [
+    # ruff 0.17 also formats Python blocks inside Markdown; the docs are not code.
+    "*.md",
+    "src/cpfn/__init__.py",
+    "src/cpfn/priors/bayes.py",
+    "src/cpfn/priors/evalsets.py",
+    "tests/test_evaluator.py",
+]

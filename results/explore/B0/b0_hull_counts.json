@@ -1,0 +1,48 @@
+{
+ "caption": "[descriptive, exploratory] B0-4b: box, hull and box-only counts by K (from family definitions).",
+ "columns": [
+  "K",
+  "n",
+  "box",
+  "hull",
+  "box_only"
+ ],
+ "notes": [],
+ "rows": [
+  {
+   "K": 2,
+   "n": 3420,
+   "box": 257,
+   "hull": 92,
+   "box_only": 165
+  },
+  {
+   "K": 3,
+   "n": 19380,
+   "box": 4301,
+   "hull": 1415,
+   "box_only": 2886
+  },
+  {
+   "K": 4,
+   "n": 77520,
+   "box": 26454,
+   "hull": 10056,
+   "box_only": 16398
+  },
+  {
+   "K": 5,
+   "n": 232560,
+   "box": 101111,
+   "hull": 44178,
+   "box_only": 56933
+  },
+  {
+   "K": 6,
+   "n": 542640,
+   "box": 276583,
+   "hull": 135088,
+   "box_only": 141495
+  }
+ ]
+}

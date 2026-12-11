@@ -1,0 +1,173 @@
+{
+ "passed": true,
+ "max_rel_dev": 6.448363700117122e-13,
+ "tol": 1e-09,
+ "counts": {
+  "n_in": 408706,
+  "n_out": 466814,
+  "excluded": 0
+ },
+ "counts_equal": true,
+ "parent_risk_equal_fig_b0": true,
+ "box_equal_fig_b0_in_range": true,
+ "deviations": [
+  {
+   "name": "fit.log_gain_k1.const",
+   "got": -4.849914842315745,
+   "registered": -4.849914842314789,
+   "rel_dev": 1.972340111358491e-13
+  },
+  {
+   "name": "fit.log_gain_k1.log_novelty",
+   "got": 0.7601818201221555,
+   "registered": 0.760181820122048,
+   "rel_dev": 1.4137353188275508e-13
+  },
+  {
+   "name": "fit.log_gain_k1.d_rel",
+   "got": 0.9463475355690589,
+   "registered": 0.9463475355689928,
+   "rel_dev": 6.992071071213278e-14
+  },
+  {
+   "name": "fit.log_gain_k1.K",
+   "got": -0.030861701730675706,
+   "registered": -0.030861701730695607,
+   "rel_dev": 6.448363700117122e-13
+  },
+  {
+   "name": "fit.log_gain_k1.spread",
+   "got": -0.03367424023530079,
+   "registered": -0.03367424023531388,
+   "rel_dev": 3.8883409707761423e-13
+  },
+  {
+   "name": "fit.log_gain_k1.in_range",
+   "got": -1.2900377684760744,
+   "registered": -1.2900377684761701,
+   "rel_dev": 7.418482393405702e-14
+  },
+  {
+   "name": "fit.log_gain_k1.spread_x_in",
+   "got": 0.25495143550629495,
+   "registered": 0.25495143550633914,
+   "rel_dev": 1.7331487580105256e-13
+  },
+  {
+   "name": "fit.log_U_j.const",
+   "got": -4.72548421952754,
+   "registered": -4.725484219527185,
+   "rel_dev": 7.518200281189328e-14
+  },
+  {
+   "name": "fit.log_U_j.log_novelty",
+   "got": 0.46140093466657145,
+   "registered": 0.4614009346665058,
+   "rel_dev": 1.4232674225951267e-13
+  },
+  {
+   "name": "fit.log_U_j.d_rel",
+   "got": 0.684141744689215,
+   "registered": 0.6841417446891654,
+   "rel_dev": 7.237673666701799e-14
+  },
+  {
+   "name": "fit.log_U_j.K",
+   "got": 0.028275010283938147,
+   "registered": 0.02827501028392107,
+   "rel_dev": 6.039473629202008e-13
+  },
+  {
+   "name": "fit.log_U_j.spread",
+   "got": -0.0631716526647498,
+   "registered": -0.06317165266476135,
+   "rel_dev": 1.8277690972207917e-13
+  },
+  {
+   "name": "fit.log_U_j.in_range",
+   "got": -0.7566303418216833,
+   "registered": -0.7566303418217459,
+   "rel_dev": 8.275716043596178e-14
+  },
+  {
+   "name": "fit.log_U_j.spread_x_in",
+   "got": 0.20400781014644653,
+   "registered": 0.20400781014647942,
+   "rel_dev": 1.6122106835471e-13
+  },
+  {
+   "name": "P24.by_K.1.spearman",
+   "got": 0.7292083042617129,
+   "registered": 0.7292083042617129,
+   "rel_dev": 0.0
+  },
+  {
+   "name": "P24.by_K.1.median",
+   "got": 0.01078948,
+   "registered": 0.01078948,
+   "rel_dev": 0.0
+  },
+  {
+   "name": "P24.by_K.2.spearman",
+   "got": 0.7587420342066464,
+   "registered": 0.7587420342066464,
+   "rel_dev": 0.0
+  },
+  {
+   "name": "P24.by_K.2.median",
+   "got": 0.004415631,
+   "registered": 0.004415631,
+   "rel_dev": 0.0
+  },
+  {
+   "name": "P24.by_K.3.spearman",
+   "got": 0.7817476850968431,
+   "registered": 0.7817476850968431,
+   "rel_dev": 0.0
+  },
+  {
+   "name": "P24.by_K.3.median",
+   "got": 0.0022131496,
+   "registered": 0.0022131496,
+   "rel_dev": 0.0
+  },
+  {
+   "name": "P24.by_K.4.spearman",
+   "got": 0.7955066162012748,
+   "registered": 0.7955066162012748,
+   "rel_dev": 0.0
+  },
+  {
+   "name": "P24.by_K.4.median",
+   "got": 0.00158321625,
+   "registered": 0.00158321625,
+   "rel_dev": 0.0
+  },
+  {
+   "name": "P24.by_K.5.spearman",
+   "got": 0.8025929744598709,
+   "registered": 0.8025929744598709,
+   "rel_dev": 0.0
+  },
+  {
+   "name": "P24.by_K.5.median",
+   "got": 0.0012508176,
+   "registered": 0.0012508176,
+   "rel_dev": 0.0
+  },
+  {
+   "name": "P24.by_K.6.spearman",
+   "got": 0.8062560514696505,
+   "registered": 0.8062560514696525,
+   "rel_dev": 2.4786188465594437e-15
+  },
+  {
+   "name": "P24.by_K.6.median",
+   "got": 0.0010238920999999998,
+   "registered": 0.0010238920999999998,
+   "rel_dev": 0.0
+  }
+ ],
+ "registered": "results/b0/stage_b/descriptive_p23_p25.json",
+ "registered_sha256": "e311221d29d5ae7fdba330b93b5f01ac1576120bc6288c6a68da66228cda294d"
+}

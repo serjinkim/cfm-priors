@@ -1,0 +1,130 @@
+{
+ "id": "B3-03",
+ "question": "Does the cost fall with alpha?",
+ "family": "F-B3",
+ "estimand": "slope of log(E/R(f_S)) on log alpha, N fixed effects, per (parent, seed)",
+ "r_units": false,
+ "main": {
+  "n": 4,
+  "values": [
+   -0.48882634912347883,
+   -0.48759838820552065,
+   -0.8006686238404074,
+   -1.0682258384120766
+  ],
+  "null": 0.0,
+  "estimate": -0.7113297998953709,
+  "effect": -0.7113297998953709,
+  "median": -0.6447474864819431,
+  "df": 3,
+  "interval": {
+   "lo": -1.156606751453917,
+   "hi": -0.266052848336825,
+   "kind": "t",
+   "level": 0.95
+  },
+  "p": 0.01470468572774755,
+  "se": 0.13991656381421666,
+  "t": -5.08395704199744,
+  "clusters": [
+   "M/seed0",
+   "M/seed1",
+   "W/seed0",
+   "W/seed1"
+  ],
+  "q": 0.08686432847515023,
+  "q_BY": 0.2457364276584706
+ },
+ "b": {
+  "n": 4,
+  "values": [
+   -0.4852912749795547,
+   -0.38064907365238765,
+   -0.8853667727768553,
+   -1.0682258384120766
+  ],
+  "null": 0.0,
+  "estimate": -0.7048832399552185,
+  "effect": -0.7048832399552185,
+  "median": -0.685329023878205,
+  "df": 3,
+  "interval": {
+   "lo": -1.2228995567681877,
+   "hi": -0.18686692314224929,
+   "kind": "t",
+   "level": 0.95
+  },
+  "p": 0.02270905621171619,
+  "se": 0.1627729950864919,
+  "t": -4.330467959876686,
+  "clusters": [
+   "M/seed0",
+   "M/seed1",
+   "W/seed0",
+   "W/seed1"
+  ],
+  "q": 0.10219075295272287,
+  "q_BY": 0.2890943959523656
+ },
+ "diff": 0.006446559940152419,
+ "strength": "weak",
+ "checks": {
+  "n_clusters": 4,
+  "cap_fewer_than_4": false,
+  "all_clusters_same_sign": true,
+  "b_same_sign": true,
+  "b_interval_excludes_null": true,
+  "b_q_below_0_05": false
+ },
+ "excluded_runs": [
+  "b3/M_add_S/a0.02/traj/seed1",
+  "b3/M_add_S/a0.1/traj/seed0",
+  "b3/M_add_S/a0.1/traj/seed1",
+  "b3/M_add_S/a0/traj/seed0",
+  "b3/W_add_S/a0.25/traj/seed0",
+  "b3/dilution/M_add_S/share1of7/seed1",
+  "b3/dilution/W_add_S/share1of7/seed0"
+ ],
+ "added_after_results": false,
+ "seen_before_plan": true,
+ "label": "[descriptive, exploratory]",
+ "note": null,
+ "inputs_per_cluster": {
+  "main": {
+   "M/seed0": {
+    "n_points": 20,
+    "n_nonpositive": 0
+   },
+   "M/seed1": {
+    "n_points": 20,
+    "n_nonpositive": 0
+   },
+   "W/seed0": {
+    "n_points": 20,
+    "n_nonpositive": 0
+   },
+   "W/seed1": {
+    "n_points": 20,
+    "n_nonpositive": 0
+   }
+  },
+  "b": {
+   "M/seed0": {
+    "n_points": 16,
+    "n_nonpositive": 0
+   },
+   "M/seed1": {
+    "n_points": 12,
+    "n_nonpositive": 0
+   },
+   "W/seed0": {
+    "n_points": 16,
+    "n_nonpositive": 0
+   },
+   "W/seed1": {
+    "n_points": 20,
+    "n_nonpositive": 0
+   }
+  }
+ }
+}

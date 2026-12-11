@@ -1,0 +1,137 @@
+{
+ "block": "b2",
+ "rule": "b2_b4_design.select_b2_pairs",
+ "rule_status": "anchors ({W}, S) and ({M}, S) fixed; the quantile pairs registered",
+ "rule_registered": true,
+ "stage_a": "results/b0/stage_a/table.csv.gz",
+ "stage_a_sha256": "8b6127b6c57a0726e91978031d315cbf18a90e38ced3e8bf7bd38b68c8989169",
+ "columns_read": [
+  "K",
+  "S",
+  "j",
+  "label_err",
+  "U_j",
+  "R_Qj_fj",
+  "point_measurable"
+ ],
+ "quantiles": [
+  0.25,
+  0.5,
+  0.75,
+  0.95
+ ],
+ "pairs": [
+  {
+   "S": [
+    "W"
+   ],
+   "j": "S",
+   "K": 1,
+   "role": "anchor",
+   "label_err": 0.01582479,
+   "U_j": 0.1168251,
+   "R_Qj_fj": 0.02641181,
+   "point_measurable": true,
+   "quantile": null,
+   "target_label_err": null
+  },
+  {
+   "S": [
+    "M"
+   ],
+   "j": "S",
+   "K": 1,
+   "role": "anchor",
+   "label_err": 0.1715003,
+   "U_j": 0.009488627,
+   "R_Qj_fj": 0.02641181,
+   "point_measurable": true,
+   "quantile": null,
+   "target_label_err": null
+  },
+  {
+   "S": [
+    "D2_0.05"
+   ],
+   "j": "V4e1.6",
+   "K": 1,
+   "role": "label_err_q",
+   "label_err": 0.04310798,
+   "U_j": 0.07772421,
+   "R_Qj_fj": 0.02269523,
+   "point_measurable": true,
+   "quantile": 0.25,
+   "target_label_err": 0.0431279225
+  },
+  {
+   "S": [
+    "D2_0.05"
+   ],
+   "j": "D1_0.2",
+   "K": 1,
+   "role": "label_err_q",
+   "label_err": 0.07840565,
+   "U_j": 0.0816172,
+   "R_Qj_fj": 0.02036052,
+   "point_measurable": true,
+   "quantile": 0.5,
+   "target_label_err": 0.07838633
+  },
+  {
+   "S": [
+    "D2_0.2"
+   ],
+   "j": "V1e1.6",
+   "K": 1,
+   "role": "label_err_q",
+   "label_err": 0.1370926,
+   "U_j": 0.01841286,
+   "R_Qj_fj": 0.02519499,
+   "point_measurable": true,
+   "quantile": 0.75,
+   "target_label_err": 0.1370926
+  },
+  {
+   "S": [
+    "I0.75"
+   ],
+   "j": "D3_0.2",
+   "K": 1,
+   "role": "label_err_q",
+   "label_err": 0.2123267,
+   "U_j": 0.007765924,
+   "R_Qj_fj": 0.02004713,
+   "point_measurable": true,
+   "quantile": 0.95,
+   "target_label_err": 0.212357245
+  }
+ ],
+ "S": 109375,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "tail_snapshots": "all",
+ "git_commit": "0687fefc51871d8900b005c1d56a5f7eeccbc707",
+ "cells": [
+  "b2/W_add_S/rep",
+  "b2/W_add_S/acc",
+  "b2/W_add_S/orc",
+  "b2/M_add_S/rep",
+  "b2/M_add_S/acc",
+  "b2/M_add_S/orc",
+  "b2/D2_0.05_add_V4e1.6/rep",
+  "b2/D2_0.05_add_V4e1.6/acc",
+  "b2/D2_0.05_add_V4e1.6/orc",
+  "b2/D2_0.05_add_D1_0.2/rep",
+  "b2/D2_0.05_add_D1_0.2/acc",
+  "b2/D2_0.05_add_D1_0.2/orc",
+  "b2/D2_0.2_add_V1e1.6/rep",
+  "b2/D2_0.2_add_V1e1.6/acc",
+  "b2/D2_0.2_add_V1e1.6/orc",
+  "b2/I0.75_add_D3_0.2/rep",
+  "b2/I0.75_add_D3_0.2/acc",
+  "b2/I0.75_add_D3_0.2/orc"
+ ]
+}

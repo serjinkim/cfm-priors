@@ -1,0 +1,91 @@
+{
+ "id": "B3-07",
+ "question": "With alpha = 0, is G on S above 0 at 220k?",
+ "family": "F-B3",
+ "estimand": "G/R(f_S) at the largest budget per alpha = 0 run",
+ "r_units": true,
+ "main": {
+  "n": 4,
+  "values": [
+   1.4814078593682276,
+   0.6453314870696353,
+   5.312385164518007,
+   5.9995263767602856
+  ],
+  "null": 0.0,
+  "estimate": 3.359662721929039,
+  "effect": 3.359662721929039,
+  "median": 3.396896511943117,
+  "df": 3,
+  "interval": {
+   "lo": -0.9176840693554973,
+   "hi": 7.637009513213576,
+   "kind": "t",
+   "level": 0.95
+  },
+  "p": 0.08773233518750702,
+  "se": 1.3440436635750939,
+  "t": 2.499667840397753,
+  "clusters": [
+   "M/seed0",
+   "M/seed1",
+   "W/seed0",
+   "W/seed1"
+  ],
+  "q": 0.1973977541718908,
+  "q_BY": 0.5584319799569084
+ },
+ "b": {
+  "n": 3,
+  "values": [
+   0.6453314870696353,
+   5.312385164518007,
+   5.9995263767602856
+  ],
+  "null": 0.0,
+  "estimate": 3.985747676115976,
+  "effect": 3.985747676115976,
+  "median": 5.312385164518007,
+  "df": 2,
+  "interval": {
+   "lo": -3.2510814276728826,
+   "hi": 11.222576779904834,
+   "kind": "t",
+   "level": 0.95
+  },
+  "p": 0.14129114659493824,
+  "se": 1.6819458967143393,
+  "t": 2.3697240701392865,
+  "clusters": [
+   "M/seed1",
+   "W/seed0",
+   "W/seed1"
+  ],
+  "q": 0.3768254502227528,
+  "q_BY": 1.0
+ },
+ "diff": 0.6260849541869371,
+ "strength": "weak",
+ "checks": {
+  "n_clusters": 4,
+  "cap_fewer_than_4": false,
+  "all_clusters_same_sign": true,
+  "b_same_sign": true,
+  "b_interval_excludes_null": false,
+  "b_q_below_0_05": false,
+  "b_fewer_than_4": true
+ },
+ "excluded_runs": [
+  "b3/M_add_S/a0.02/traj/seed1",
+  "b3/M_add_S/a0.1/traj/seed0",
+  "b3/M_add_S/a0.1/traj/seed1",
+  "b3/M_add_S/a0/traj/seed0",
+  "b3/W_add_S/a0.25/traj/seed0",
+  "b3/dilution/M_add_S/share1of7/seed1",
+  "b3/dilution/W_add_S/share1of7/seed0"
+ ],
+ "added_after_results": false,
+ "seen_before_plan": true,
+ "label": "[descriptive, exploratory]",
+ "note": null
+}

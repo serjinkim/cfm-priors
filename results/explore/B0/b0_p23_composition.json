@@ -1,0 +1,87 @@
+{
+ "caption": "[descriptive, exploratory] B0-4a: pooled P23 coefficients with linear K, with K dummies, and the per-K coefficients averaged with weights n inside; composition part = linear - dummies.",
+ "columns": [
+  "id",
+  "outcome",
+  "term",
+  "pooled_linear_K",
+  "pooled_K_dummies",
+  "within_K_mean_weighted_by_n_inside",
+  "composition_part"
+ ],
+ "notes": [],
+ "rows": [
+  {
+   "id": "B0-4a",
+   "outcome": "y1",
+   "term": "spread",
+   "pooled_linear_K": -0.03367424023542609,
+   "pooled_K_dummies": -0.031834763131014326,
+   "within_K_mean_weighted_by_n_inside": -0.022916644849056207,
+   "composition_part": -0.001839477104411763
+  },
+  {
+   "id": "B0-4a",
+   "outcome": "y1",
+   "term": "slope_in",
+   "pooled_linear_K": 0.22127719527109163,
+   "pooled_K_dummies": 0.2216222499868701,
+   "within_K_mean_weighted_by_n_inside": 0.23846697140509446,
+   "composition_part": -0.0003450547157784756
+  },
+  {
+   "id": "B0-4a",
+   "outcome": "y1",
+   "term": "in_range",
+   "pooled_linear_K": -1.2900377684764168,
+   "pooled_K_dummies": -1.2882401113565936,
+   "within_K_mean_weighted_by_n_inside": -1.3055633972438037,
+   "composition_part": -0.0017976571198232705
+  },
+  {
+   "id": "B0-4a",
+   "outcome": "y1",
+   "term": "spread_x_in",
+   "pooled_linear_K": 0.2549514355065177,
+   "pooled_K_dummies": 0.25345701311788443,
+   "within_K_mean_weighted_by_n_inside": 0.26138361625415063,
+   "composition_part": 0.0014944223886332875
+  },
+  {
+   "id": "B0-4a",
+   "outcome": "y2",
+   "term": "spread",
+   "pooled_linear_K": -0.06317165266463891,
+   "pooled_K_dummies": -0.06145255286732343,
+   "within_K_mean_weighted_by_n_inside": -0.06164117120100419,
+   "composition_part": -0.0017190997973154792
+  },
+  {
+   "id": "B0-4a",
+   "outcome": "y2",
+   "term": "slope_in",
+   "pooled_linear_K": 0.14083615748154732,
+   "pooled_K_dummies": 0.14117402260599574,
+   "within_K_mean_weighted_by_n_inside": 0.1572392717441796,
+   "composition_part": -0.00033786512444841654
+  },
+  {
+   "id": "B0-4a",
+   "outcome": "y2",
+   "term": "in_range",
+   "pooled_linear_K": -0.7566303418213132,
+   "pooled_K_dummies": -0.754949699524705,
+   "within_K_mean_weighted_by_n_inside": -0.7802208206563371,
+   "composition_part": -0.001680642296608137
+  },
+  {
+   "id": "B0-4a",
+   "outcome": "y2",
+   "term": "spread_x_in",
+   "pooled_linear_K": 0.2040078101461862,
+   "pooled_K_dummies": 0.20262657547331916,
+   "within_K_mean_weighted_by_n_inside": 0.2188804429451838,
+   "composition_part": 0.0013812346728670488
+  }
+ ]
+}

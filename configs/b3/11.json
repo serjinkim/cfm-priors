@@ -1,0 +1,81 @@
+{
+ "exp": "b3",
+ "run_name": "b3/M_add_S/a0/traj",
+ "_comment": "B3's alpha = 0 cell, written by scripts/make_b3_configs.py from the K = 1 gate cell: M alone, P10 curriculum, 220000 steps with a snapshot at every B3 budget, scored on fam_M and fam_S (net_P on Q_j for P16).",
+ "task": {
+  "setting": "family_mixture",
+  "families": [
+   "M"
+  ],
+  "weights": "uniform",
+  "bank": [
+   "W",
+   "I0.237",
+   "I0.316",
+   "M",
+   "I0.75",
+   "S",
+   "I1.33",
+   "I1.78",
+   "I2.37",
+   "V1e0.4",
+   "V1e0.8",
+   "V1e1.6",
+   "V4e0.8",
+   "V4e1.6",
+   "D1_0.2",
+   "D2_0.2",
+   "D3_0.2",
+   "D1_0.05",
+   "D2_0.05",
+   "D3_0.05"
+  ],
+  "mix_level": "task",
+  "target": "mean"
+ },
+ "model": {
+  "family": "gpt2",
+  "n_layer": 8,
+  "n_embd": 128,
+  "n_head": 4,
+  "pos_encode": false
+ },
+ "training": {
+  "task_budget": "online",
+  "train_steps": 220000,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "save_every_steps": 1000,
+  "keep_every_steps": 27500,
+  "log_every_steps": 100,
+  "eval_every_steps": 2500,
+  "curriculum": {
+   "points": {
+    "start": 10,
+    "end": 101,
+    "inc": 2,
+    "interval": 500
+   }
+  }
+ },
+ "eval": {
+  "sets": [
+   "fam_M",
+   "fam_S"
+  ],
+  "risk": "stratified"
+ },
+ "b3": {
+  "S": [
+   "M"
+  ],
+  "j": "S",
+  "alpha": 0.0,
+  "budgets": [
+   27500,
+   55000,
+   110000,
+   220000
+  ]
+ }
+}

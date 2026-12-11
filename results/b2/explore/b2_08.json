@@ -1,0 +1,70 @@
+{
+ "id": "B2-08",
+ "question": "Does averaging the tail snapshots change the cost split?",
+ "family": null,
+ "estimand": null,
+ "strength": "descriptive (no test)",
+ "rows": [
+  {
+   "source": "registered_tail3",
+   "r_all_runs.value": "0.41766620228315304",
+   "r_all_runs.ci": "[0.2923752411379014, 0.48820650159727175]",
+   "r_all_runs.ci_corrected": "[0.2578626778963172, 0.5022212201151949]",
+   "r_without_collapsed.value": "0.4312351507806813",
+   "r_without_collapsed.ci": "[0.41593460598732424, 0.44557198816096494]",
+   "r_without_collapsed.ci_corrected": "[null, null]",
+   "collapse_effect_on_r": "-0.013568948497528266"
+  },
+  {
+   "source": "avg_W1",
+   "r_all_runs.value": "0.4051467571057864",
+   "r_all_runs.ci": "[0.26930568576136316, 0.54373695238668]",
+   "r_all_runs.ci_corrected": "[0.2514969321043349, 0.577082804790066]",
+   "r_without_collapsed.value": "0.42704803549457837",
+   "r_without_collapsed.ci": "[0.4050031255811964, 0.44922603030966846]",
+   "r_without_collapsed.ci_corrected": "[null, null]",
+   "collapse_effect_on_r": "-0.021901278388791967"
+  },
+  {
+   "source": "avg_W2",
+   "r_all_runs.value": "0.6656700523080009",
+   "r_all_runs.ci": "[0.4862738914342258, 0.7976365524618657]",
+   "r_all_runs.ci_corrected": "[0.4565407307163466, 0.8257987150170711]",
+   "r_without_collapsed.value": "0.6779559021135362",
+   "r_without_collapsed.ci": "[0.6622624903280292, 0.6934052752665817]",
+   "r_without_collapsed.ci_corrected": "[null, null]",
+   "collapse_effect_on_r": "-0.012285849805535265"
+  },
+  {
+   "source": "avg_W4",
+   "r_all_runs.value": "0.63706802393348",
+   "r_all_runs.ci": "[0.36775398262556647, 0.8044498922445302]",
+   "r_all_runs.ci_corrected": "[0.2945993113361931, 0.8418501363223542]",
+   "r_without_collapsed.value": "0.643328645367705",
+   "r_without_collapsed.ci": "[0.6256727127940396, 0.6609673957646641]",
+   "r_without_collapsed.ci_corrected": "[null, null]",
+   "collapse_effect_on_r": "-0.0062606214342249"
+  },
+  {
+   "source": "avg_W8",
+   "r_all_runs.value": "0.8840824151467401",
+   "r_all_runs.ci": "[0.4161766561303996, 0.9345315714012693]",
+   "r_all_runs.ci_corrected": "[0.29684323955253755, 0.9458142411016242]",
+   "r_without_collapsed.value": "0.8855022231287324",
+   "r_without_collapsed.ci": "[0.8785072680554564, 0.8925171548131765]",
+   "r_without_collapsed.ci_corrected": "[null, null]",
+   "collapse_effect_on_r": "-0.0014198079819922604"
+  }
+ ],
+ "excluded_runs": [
+  "D2_0.05_add_D1_0.2/acc/seed2",
+  "D2_0.2_add_V1e1.6/orc/seed1",
+  "I0.75_add_D3_0.2/acc/seed2",
+  "W_add_S/acc/seed1",
+  "W_add_S/orc/seed0"
+ ],
+ "added_after_results": false,
+ "seen_before_plan": true,
+ "label": "[descriptive, exploratory]",
+ "note": "tail-averaged snapshots (window 1 equals the curve exactly)"
+}

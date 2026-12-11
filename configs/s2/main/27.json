@@ -1,0 +1,107 @@
+{
+ "exp": "s2",
+ "run_name": "s2_main/I0.237+S+I1.33+I1.78+V1e0.4+V1e0.8",
+ "_comment": "Study 2: B1 cell 46.json with the pilot's chosen setting C2 and Study 2's curve",
+ "task": {
+  "setting": "family_mixture",
+  "families": [
+   "I0.237",
+   "S",
+   "I1.33",
+   "I1.78",
+   "V1e0.4",
+   "V1e0.8"
+  ],
+  "weights": "uniform",
+  "bank": [
+   "W",
+   "I0.237",
+   "I0.316",
+   "M",
+   "I0.75",
+   "S",
+   "I1.33",
+   "I1.78",
+   "I2.37",
+   "V1e0.4",
+   "V1e0.8",
+   "V1e1.6",
+   "V4e0.8",
+   "V4e1.6",
+   "D1_0.2",
+   "D2_0.2",
+   "D3_0.2",
+   "D1_0.05",
+   "D2_0.05",
+   "D3_0.05"
+  ],
+  "mix_level": "task",
+  "target": "mean"
+ },
+ "model": {
+  "family": "gpt2",
+  "n_layer": 8,
+  "n_embd": 128,
+  "n_head": 4,
+  "pos_encode": false
+ },
+ "training": {
+  "task_budget": "online",
+  "train_steps": 109375,
+  "batch_size": 64,
+  "learning_rate": 0.0003,
+  "save_every_steps": 1000,
+  "keep_every_steps": 27344,
+  "log_every_steps": 100,
+  "eval_every_steps": 2500,
+  "curriculum": {
+   "points": {
+    "start": 10,
+    "end": 101,
+    "inc": 2,
+    "interval": 2000
+   }
+  }
+ },
+ "eval": {
+  "sets": [
+   "fam_W",
+   "fam_I0.237",
+   "fam_I0.316",
+   "fam_M",
+   "fam_I0.75",
+   "fam_S",
+   "fam_I1.33",
+   "fam_I1.78",
+   "fam_I2.37",
+   "fam_V1e0.4",
+   "fam_V1e0.8",
+   "fam_V1e1.6",
+   "fam_V4e0.8",
+   "fam_V4e1.6",
+   "fam_D1_0.2",
+   "fam_D2_0.2",
+   "fam_D3_0.2",
+   "fam_D1_0.05",
+   "fam_D2_0.05",
+   "fam_D3_0.05"
+  ],
+  "risk": "stratified",
+  "curve_sets": [
+   "I0.237",
+   "S",
+   "I1.33",
+   "I1.78",
+   "V1e0.4",
+   "V1e0.8",
+   "W"
+  ],
+  "curve_predictions": "tail",
+  "curve_tasks": 2000,
+  "curve_full_steps": [
+   105000,
+   107500,
+   109375
+  ]
+ }
+}

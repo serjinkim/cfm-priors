@@ -1,0 +1,15 @@
+outcome,term,coef
+log_gain_k1,const,-4.849914842314789
+log_gain_k1,log_novelty,0.760181820122048
+log_gain_k1,d_rel,0.9463475355689928
+log_gain_k1,K,-0.030861701730695607
+log_gain_k1,spread,-0.03367424023531388
+log_gain_k1,in_range,-1.2900377684761701
+log_gain_k1,spread_x_in,0.25495143550633914
+log_U_j,const,-4.725484219527185
+log_U_j,log_novelty,0.4614009346665058
+log_U_j,d_rel,0.6841417446891654
+log_U_j,K,0.02827501028392107
+log_U_j,spread,-0.06317165266476135
+log_U_j,in_range,-0.7566303418217459
+log_U_j,spread_x_in,0.20400781014647942

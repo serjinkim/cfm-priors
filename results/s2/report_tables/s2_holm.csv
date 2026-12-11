@@ -1,0 +1,3 @@
+hypothesis,role,in_holm_family,test,p,p_holm,reject,line41,p_bootstrap,note
+H2,confirmatory,True,seed-replicate t (7 df),0.0002455940737367156,0.0002455940737367156,True,no_collapsed_run,0.0004997501249375312,
+H3,confirmatory,True,seed-replicate t (7 df),4.1384090646713725e-07,8.276818129342745e-07,True,no_collapsed_run,0.0004997501249375312,

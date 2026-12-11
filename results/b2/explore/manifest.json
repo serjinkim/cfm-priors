@@ -1,0 +1,190 @@
+{
+ "block": "b2",
+ "tool": "scripts/explore_b2.py",
+ "ids": [
+  "B2-01",
+  "B2-02",
+  "B2-03",
+  "B2-04",
+  "B2-05",
+  "B2-06",
+  "B2-07",
+  "B2-08",
+  "B2-09"
+ ],
+ "label": "[descriptive, exploratory]",
+ "git": {
+  "commit": "ee0dd6864c1de39397651e63659cd060b81a9e96",
+  "dirty": false,
+  "allow_dirty": false
+ },
+ "inputs": [
+  {
+   "path": "b2_item1_runs.csv",
+   "sha256": "00c5aa5dafec62881722995e76c4cce40923c253aef83125b51a41879160ae4e"
+  },
+  {
+   "path": "b2_item1_pairs.csv",
+   "sha256": "871706a821f0d79731278136b6775bbf3a89a63f466f08244b8bd9064e81346c"
+  },
+  {
+   "path": "results/b2/summary/b2_summary.json",
+   "sha256": "cd7a643999b321b939e718b278cf28e7eb192b861990952ea9e4c637cf69bdbc"
+  },
+  {
+   "path": "b2_item3_collapse_episodes.csv",
+   "sha256": "833f5d19ed32790ee3ef5f8587dac22657727aa25899c7a15104506f6d6b61a5"
+  },
+  {
+   "path": "b2_tail_average_headline.csv",
+   "sha256": "183e3008f578a68c6d4fa650f0a3381294103de4654292e41b4e066dbd89de9a"
+  },
+  {
+   "path": "b2_tasks.json",
+   "sha256": "6a237f4ad3afd4428c7ae78c8dcd0f5bf3b21a1492d15c91db904e64e73e24a2"
+  }
+ ],
+ "n_boot": null,
+ "stream": null,
+ "seed": null,
+ "inference": "exact sign-flip on the 6 pair means (B2-01 to 04); B2-05: seed-t on 2 df plus the task-only variance (the H4 device), from --tasks",
+ "families": {
+  "F-B2": [
+   "B2-01",
+   "B2-02",
+   "B2-03",
+   "B2-04"
+  ],
+  "F-B2pair": [
+   "B2-05 (24 cells)"
+  ]
+ },
+ "smallest_attainable_p": 0.03125,
+ "excluded_in_b": {
+  "D2_0.05_add_D1_0.2/acc/seed2": [
+   "collapsed"
+  ],
+  "D2_0.2_add_V1e1.6/orc/seed1": [
+   "collapsed"
+  ],
+  "I0.75_add_D3_0.2/acc/seed2": [
+   "collapsed"
+  ],
+  "W_add_S/acc/seed1": [
+   "collapsed"
+  ],
+  "W_add_S/orc/seed0": [
+   "unstable (rule 1.4, registered)"
+  ]
+ },
+ "outputs": [
+  {
+   "file": "b2_01.json",
+   "bytes": 2429,
+   "sha256": "f871c7833c3349e8f4b7b789bfa1d386a344a0e12a19fd19eb2c67438cd7fcd0",
+   "role": "exploratory"
+  },
+  {
+   "file": "b2_02.json",
+   "bytes": 2444,
+   "sha256": "0df692ee73d9ad8725dade5b222262f05adf9dda0fdfa7817afa9f75a9f9636e",
+   "role": "exploratory"
+  },
+  {
+   "file": "b2_03.json",
+   "bytes": 2439,
+   "sha256": "1d83231c878c75789060d587393176cc2ffd9930f1c7d3e9a3f11477a8da14c1",
+   "role": "exploratory"
+  },
+  {
+   "file": "b2_04.json",
+   "bytes": 2429,
+   "sha256": "5522c9ba2dd4f94d3e7f139c9744ca1cb9350c452787bffefe2deae256bf48a0",
+   "role": "exploratory"
+  },
+  {
+   "file": "b2_05.json",
+   "bytes": 36174,
+   "sha256": "b7d9f322e8a90df9a9ac1fb7389461ed2225d145555acca22bfcd98ce4f9308e",
+   "role": "exploratory"
+  },
+  {
+   "file": "b2_06.csv",
+   "bytes": 9662,
+   "sha256": "9cb9767a2e4f47f6d72f5334cb99e467f17b91e248b77edeaebc327f421e5dd2",
+   "role": "exploratory"
+  },
+  {
+   "file": "b2_06.json",
+   "bytes": 22707,
+   "sha256": "7d26d989c1367ca6b44b6ff9e4a089313d99634a56571eb3cb2e1fe2674074ec",
+   "role": "exploratory"
+  },
+  {
+   "file": "b2_07.csv",
+   "bytes": 5347,
+   "sha256": "df1ae7540533ccb91aea532e87dc767eb3a19a5d73fd249b72121418f8e68267",
+   "role": "exploratory"
+  },
+  {
+   "file": "b2_07.json",
+   "bytes": 16549,
+   "sha256": "528baf5ce3a08365ead809675ee415ca8cc542609a846f8b38ed220a19707640",
+   "role": "exploratory"
+  },
+  {
+   "file": "b2_07_pairs.csv",
+   "bytes": 2860,
+   "sha256": "1896cbcee3e99f8c008cf8500f2af73e43011c9c32187ef96dee926bbdbd11c9",
+   "role": "exploratory"
+  },
+  {
+   "file": "b2_08.csv",
+   "bytes": 1232,
+   "sha256": "5b9ab3634b849649a6f5eea55738e4e07149b08f3172593cc88deeed778824de",
+   "role": "exploratory"
+  },
+  {
+   "file": "b2_08.json",
+   "bytes": 2791,
+   "sha256": "0e5f842aae4af11b5450e5821dcd968f7690fc19c8c562e53009800334a43642",
+   "role": "exploratory"
+  },
+  {
+   "file": "b2_09.csv",
+   "bytes": 802,
+   "sha256": "79737158309855355d5504c3a0b5b11ae980ac6d312e1aa912f0f2255c68d9d3",
+   "role": "exploratory"
+  },
+  {
+   "file": "b2_09.json",
+   "bytes": 2513,
+   "sha256": "00b6279c112ccd6e4e56dc55cdfb8e9885a409a041e72092b3ec67b1ead4f4e2",
+   "role": "exploratory"
+  },
+  {
+   "file": "b2_cost_split.pdf",
+   "bytes": 20671,
+   "sha256": "09617280f8053f98f20064d5eb62b29df53a32908ee19f84e2de501ba2dd7c83",
+   "role": "exploratory"
+  },
+  {
+   "file": "b2_runs_long.csv",
+   "bytes": 20835,
+   "sha256": "8412960b7770dceb082def2a294ea2c0ce265a63fb4f3ad080790faa05086745",
+   "role": "exploratory"
+  },
+  {
+   "file": "b2_seed_costs.csv",
+   "bytes": 10387,
+   "sha256": "bae16c2b6b5d19fa90edfb20333f7d1435af706eacda41c06ba049602282629a",
+   "role": "exploratory"
+  },
+  {
+   "file": "b2_tests.csv",
+   "bytes": 13954,
+   "sha256": "7c3a85cd27e2a6aecff15a8d87a666059f775ba6ff6f5bd0f4c99e7d80f67ff7",
+   "role": "exploratory"
+  }
+ ]
+}

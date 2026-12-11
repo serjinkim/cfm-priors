@@ -1,0 +1,367 @@
+{
+ "what": "Report tables and figures",
+ "command": [
+  "python",
+  "analysis/make_report.py",
+  "--s2",
+  "$CPFN_DATA/s2/summary/prior_summary.json",
+  "--out",
+  "$CPFN_DATA/s2/report_tables"
+ ],
+ "git": {
+  "commit": "d4ca8ed5ecfc872c36297760d62e6d9990767078",
+  "dirty": false
+ },
+ "versions": {
+  "python": "3.11.17",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "torch": "2.14.1+cu126",
+  "transformers": "5.20.2",
+  "cpfn": "0.0.1",
+  "matplotlib": "3.11.2",
+  "fontTools": "4.67.0"
+ },
+ "status": "complete",
+ "stale": [],
+ "inputs": {
+  "s2": {
+   "path": "$CPFN_DATA/s2/summary/prior_summary.json",
+   "sha256": "e3b5ad248e92c1be31010c0a01236ac71af2f6300a507036027d501db7a57e59"
+  }
+ },
+ "skipped": [],
+ "not_formatted": [],
+ "warnings": [],
+ "cleared": [],
+ "outputs": [
+  {
+   "path": "s2_provenance.csv",
+   "kind": "table",
+   "role": "provenance",
+   "source": "prior_summary.json",
+   "caption": "[descriptive] Study 2 analysis: inputs and settings",
+   "sha256": "c43e1076ac5c52d1630677ff2d5ddc2bc0bf3015769ad5b04002a99cd5f62333"
+  },
+  {
+   "path": "s2_provenance.tex",
+   "kind": "table",
+   "role": "provenance",
+   "source": "prior_summary.json",
+   "caption": "[descriptive] Study 2 analysis: inputs and settings",
+   "sha256": "85d0fd75e00ed501ed639616ab6684e3e3de788d9f94f7714e899e27d6764628"
+  },
+  {
+   "path": "s2_coverage.csv",
+   "kind": "table",
+   "role": "provenance",
+   "source": "prior_summary.json",
+   "caption": "[descriptive] Study 2 design pairs analysed, per K",
+   "sha256": "514ce1679311d9ae63e882b788a6c3ec4d91580d8d38af054a39949586a48b08"
+  },
+  {
+   "path": "s2_coverage.tex",
+   "kind": "table",
+   "role": "provenance",
+   "source": "prior_summary.json",
+   "caption": "[descriptive] Study 2 design pairs analysed, per K",
+   "sha256": "b45b915094cf9afccecd3e4d33c50256b45fe545472d9d47bd710f0b3461bd08"
+  },
+  {
+   "path": "s2_outcomes.csv",
+   "kind": "table",
+   "role": "descriptive",
+   "source": "prior_summary.json",
+   "caption": "[descriptive] Study 2 primary outcomes per design pair",
+   "sha256": "9fa029c551dac818d451949e92157d3e847bdb8a291213fc9c277cf1851262eb"
+  },
+  {
+   "path": "s2_outcomes.tex",
+   "kind": "table",
+   "role": "descriptive",
+   "source": "prior_summary.json",
+   "caption": "[descriptive] Study 2 primary outcomes per design pair",
+   "sha256": "9569653cf70ee2c3307d2404f82d15160b50d62e85d35bcca5aad53b25855fee"
+  },
+  {
+   "path": "s2_h2_tost.csv",
+   "kind": "table",
+   "role": "confirmatory",
+   "source": "prior_summary.json",
+   "caption": "[registered] H2: equivalence of the network and Bayes gains on near pairs",
+   "sha256": "eba9c50c72f53afd6b469a0ea15a2603ad8c232a9e7663c68eefe51ccc684d20"
+  },
+  {
+   "path": "s2_h2_tost.tex",
+   "kind": "table",
+   "role": "confirmatory",
+   "source": "prior_summary.json",
+   "caption": "[registered] H2: equivalence of the network and Bayes gains on near pairs",
+   "sha256": "05c1a9b35ad1bcc89e8740aaaf67bd7b18d372cf4923b83959f0434942e78564"
+  },
+  {
+   "path": "s2_h2_forest.pdf",
+   "kind": "figure",
+   "role": "confirmatory",
+   "source": "prior_summary.json",
+   "caption": "[registered] H2: near pairs and the pooled TOST per measure",
+   "sha256": "ae5b66dcf4ed6b322d65de0a11778d1f0e8aac06dbafba26561026e850cc32ca"
+  },
+  {
+   "path": "s2_h2_sign_reading.csv",
+   "kind": "table",
+   "role": "descriptive",
+   "source": "prior_summary.json",
+   "caption": "[descriptive] H2's sign reading on single-twin near pairs",
+   "sha256": "8dbcdc97939db83f936f972ee5ef6d9f1fe33049cd109607d17fe92202ce1c90"
+  },
+  {
+   "path": "s2_h2_sign_reading.tex",
+   "kind": "table",
+   "role": "descriptive",
+   "source": "prior_summary.json",
+   "caption": "[descriptive] H2's sign reading on single-twin near pairs",
+   "sha256": "99bf39c0e7857283982b8cd2ec675414787e142eb02355605b5d9e6ac4b5e068"
+  },
+  {
+   "path": "s2_h2_per_K.csv",
+   "kind": "table",
+   "role": "descriptive",
+   "source": "prior_summary.json",
+   "caption": "[descriptive] H2: the gap on Q_j per K over every near pair",
+   "sha256": "53b5b0861b8c15eb99a910ac752996fa3187e5a4c756143bf1bd8eeddca855f4"
+  },
+  {
+   "path": "s2_h2_per_K.tex",
+   "kind": "table",
+   "role": "descriptive",
+   "source": "prior_summary.json",
+   "caption": "[descriptive] H2: the gap on Q_j per K over every near pair",
+   "sha256": "3e31b4c747c61eddb6c9148eb01252452a94b3d23e8b15595df123b7f3b05398"
+  },
+  {
+   "path": "s2_h2_sign_reading_figure.pdf",
+   "kind": "figure",
+   "role": "descriptive",
+   "source": "prior_summary.json",
+   "caption": "[descriptive] H2's sign reading: single twins against the two sharing models",
+   "sha256": "50025ad3b4b5494bfc62dc58ca1fe80710ec8e1f6f1ffa8038ab64a3833d1376"
+  },
+  {
+   "path": "s2_h3_regression.csv",
+   "kind": "table",
+   "role": "confirmatory",
+   "source": "prior_summary.json",
+   "caption": "[registered] H3: Study 2's registered regression",
+   "sha256": "9bc5f447721c26c4d7d594d7455d6def3c5ac7046676da7d2853700d002d4452"
+  },
+  {
+   "path": "s2_h3_regression.tex",
+   "kind": "table",
+   "role": "confirmatory",
+   "source": "prior_summary.json",
+   "caption": "[registered] H3: Study 2's registered regression",
+   "sha256": "51c996f93bec73be273394c64b3f62cedb6ae7b1af1f97c74cab58ff8988a31b"
+  },
+  {
+   "path": "s2_h3_outcome_vs_K.pdf",
+   "kind": "figure",
+   "role": "descriptive",
+   "source": "prior_summary.json",
+   "caption": "[descriptive] E_j per design pair against K (descriptive: the points and the per-K means are not offset by E_j(alone); the title's b_K is the registered fit of E_j(K) - E_j(alone), whose per-pair offsets are not in prior_summary.json)",
+   "sha256": "4e09b1e7490894f82ac2b2feb241102a156a9c8495edc579b8fbac435c94c7da"
+  },
+  {
+   "path": "s2_h3_family_term.csv",
+   "kind": "table",
+   "role": "confirmatory",
+   "source": "prior_summary.json",
+   "caption": "[registered] H3's family term: the primary fit and the sensitivity fits (role per row)",
+   "sha256": "8f0ebc727eab3d6cbe0ca6d714f09f13f57fdf0c4e88269af87932b5e99ab7a0"
+  },
+  {
+   "path": "s2_h3_family_term.tex",
+   "kind": "table",
+   "role": "confirmatory",
+   "source": "prior_summary.json",
+   "caption": "[registered] H3's family term: the primary fit and the sensitivity fits (role per row)",
+   "sha256": "ee0e24a6ebbda830aa2176fc93e8cab3528e04c3bd0d3e93cbeca0289671ae78"
+  },
+  {
+   "path": "s2_h3_ai_split.csv",
+   "kind": "table",
+   "role": "descriptive",
+   "source": "prior_summary.json",
+   "caption": "[descriptive] H3: the A and I split of E_j per design pair (descriptive)",
+   "sha256": "e6894686c251bc97dc2439420079f6413398b1764ea4dd6bea3f5d72558367a2"
+  },
+  {
+   "path": "s2_h3_ai_split.tex",
+   "kind": "table",
+   "role": "descriptive",
+   "source": "prior_summary.json",
+   "caption": "[descriptive] H3: the A and I split of E_j per design pair (descriptive)",
+   "sha256": "7e0004da56aa72f0edb956fd1318e5e5aee0d6ee0a2129f3a2bbe4da794ceb4c"
+  },
+  {
+   "path": "s2_h3_ai_split_by_K.csv",
+   "kind": "table",
+   "role": "descriptive",
+   "source": "prior_summary.json",
+   "caption": "[descriptive] H3: the A and I split of E_j, medians by K (appendix, display only)",
+   "sha256": "5fd6bdeae362e02742a501ba296ebe96d19b2feedab42fb87ee80aa8d61ad82a"
+  },
+  {
+   "path": "s2_h3_ai_split_by_K.tex",
+   "kind": "table",
+   "role": "descriptive",
+   "source": "prior_summary.json",
+   "caption": "[descriptive] H3: the A and I split of E_j, medians by K (appendix, display only)",
+   "sha256": "9c16d6db612085604e87d6624d33407c03e63c16720c4101e741e2b9ed7f4e7a"
+  },
+  {
+   "path": "s2_holm.csv",
+   "kind": "table",
+   "role": "confirmatory",
+   "source": "prior_summary.json",
+   "caption": "[registered] Study 2: Holm adjustment over H2 and H3",
+   "sha256": "704822df6681a87f5a916919f20acc6815cc737949260e7bdde9e7d4ddd7a9af"
+  },
+  {
+   "path": "s2_holm.tex",
+   "kind": "table",
+   "role": "confirmatory",
+   "source": "prior_summary.json",
+   "caption": "[registered] Study 2: Holm adjustment over H2 and H3",
+   "sha256": "d31e52a0199295071f4caedd56c66007c06c5bd6309409c9f16e4d2378390f93"
+  },
+  {
+   "path": "s2_line41.csv",
+   "kind": "table",
+   "role": "confirmatory",
+   "source": "prior_summary.json",
+   "caption": "[registered] Collapse check: the confirmatory conclusions beside the collapse diagnostic",
+   "sha256": "666e0117334da324362ab1cb2ca6a32428f787d61c86e1c431bd5ee1416df755"
+  },
+  {
+   "path": "s2_line41.tex",
+   "kind": "table",
+   "role": "confirmatory",
+   "source": "prior_summary.json",
+   "caption": "[registered] Collapse check: the confirmatory conclusions beside the collapse diagnostic",
+   "sha256": "0a567b4cfce28fcd6ce390b01948f32666509e58c0612c357f117a46feba8e5b"
+  },
+  {
+   "path": "s2_bayes_map.csv",
+   "kind": "table",
+   "role": "descriptive",
+   "source": "prior_summary.json",
+   "caption": "[descriptive] Do training-free Bayes quantities predict the network's gain? (descriptive)",
+   "sha256": "745e52f88e5fdca29feb6a1ff2b29554ab58ed0d1add2c8826a0392aa1b27d6f"
+  },
+  {
+   "path": "s2_bayes_map.tex",
+   "kind": "table",
+   "role": "descriptive",
+   "source": "prior_summary.json",
+   "caption": "[descriptive] Do training-free Bayes quantities predict the network's gain? (descriptive)",
+   "sha256": "f147ea3ee0baa7e92a66fba4d911d004ffec356ce4e95150bc269a816901f473"
+  },
+  {
+   "path": "s2_collapse.csv",
+   "kind": "table",
+   "role": "diagnostic",
+   "source": "prior_summary.json",
+   "caption": "[registered, diagnostic] Study 2: collapse to a constant predictor, collapsed runs by prior size and seed",
+   "sha256": "e67b1d23dab33d538b982832c0209edb6dc0ba9a006dc852b73fab8de7d02477"
+  },
+  {
+   "path": "s2_collapse.tex",
+   "kind": "table",
+   "role": "diagnostic",
+   "source": "prior_summary.json",
+   "caption": "[registered, diagnostic] Study 2: collapse to a constant predictor, collapsed runs by prior size and seed",
+   "sha256": "f9241cc4d0557be9089553cd7bd3a7e2e9376a7e21f5e3f6f48072656671fc7d"
+  },
+  {
+   "path": "s2_collapse_by_K.csv",
+   "kind": "table",
+   "role": "diagnostic",
+   "source": "prior_summary.json",
+   "caption": "[registered, diagnostic] Study 2: collapsed runs by the K of the design pairs (appendix, display only)",
+   "sha256": "da67db58a5387941053605172ff25430ef36db3442f3db1df466c49df5150130"
+  },
+  {
+   "path": "s2_collapse_by_K.tex",
+   "kind": "table",
+   "role": "diagnostic",
+   "source": "prior_summary.json",
+   "caption": "[registered, diagnostic] Study 2: collapsed runs by the K of the design pairs (appendix, display only)",
+   "sha256": "f4ad87515736619dbdc347fe1f178664fd0c4e511b00940bd26d80c1bb0651af"
+  },
+  {
+   "path": "s2_sensitivity.csv",
+   "kind": "table",
+   "role": "sensitivity",
+   "source": "prior_summary.json",
+   "caption": "[registered, sensitivity] Rule 1.4 sensitivity analysis: unstable runs removed",
+   "sha256": "707ad6b609c656ed72ba1f3cdeb2321896efccf1b2179c902c29fbc0fcb4b5ce"
+  },
+  {
+   "path": "s2_sensitivity.tex",
+   "kind": "table",
+   "role": "sensitivity",
+   "source": "prior_summary.json",
+   "caption": "[registered, sensitivity] Rule 1.4 sensitivity analysis: unstable runs removed",
+   "sha256": "2a244612e435834402f8d0765a52432a094838de3aea2d7c3a075f2a77a31bcc"
+  },
+  {
+   "path": "s2_sensitivity_collapsed.csv",
+   "kind": "table",
+   "role": "sensitivity",
+   "source": "prior_summary.json",
+   "caption": "[registered, sensitivity] Sensitivity analysis (a), collapsed runs removed",
+   "sha256": "438270115851e7a37720e5684b45ee67365537faa006a632ac77ae6240f10e27"
+  },
+  {
+   "path": "s2_sensitivity_collapsed.tex",
+   "kind": "table",
+   "role": "sensitivity",
+   "source": "prior_summary.json",
+   "caption": "[registered, sensitivity] Sensitivity analysis (a), collapsed runs removed",
+   "sha256": "4e7c82d09b3aedaa1b4e28e9bbe363399246bc7d65e8abbce1b0d7b8a8bf54b7"
+  },
+  {
+   "path": "s2_sensitivity_unstable_or_collapsed.csv",
+   "kind": "table",
+   "role": "sensitivity",
+   "source": "prior_summary.json",
+   "caption": "[registered, sensitivity] Sensitivity analysis (b), unstable or collapsed runs removed",
+   "sha256": "b8095914890a542378161ceae7c02c2b19e55b6e9ed2c7c3378fdf682411bbe7"
+  },
+  {
+   "path": "s2_sensitivity_unstable_or_collapsed.tex",
+   "kind": "table",
+   "role": "sensitivity",
+   "source": "prior_summary.json",
+   "caption": "[registered, sensitivity] Sensitivity analysis (b), unstable or collapsed runs removed",
+   "sha256": "1344fa999c13051a82a3e8437ffb720c4ce47670fb9386c99dfdcb7798213ba8"
+  },
+  {
+   "path": "s2_registered_complete.csv",
+   "kind": "table",
+   "role": "provenance",
+   "source": "prior_summary.json",
+   "caption": "[descriptive] Study 2: registered parts in prior_summary.json",
+   "sha256": "1262b872441c22c3cf04548382849a3d08ba608cf565a83b27b8b8ec713d7fd7"
+  },
+  {
+   "path": "s2_registered_complete.tex",
+   "kind": "table",
+   "role": "provenance",
+   "source": "prior_summary.json",
+   "caption": "[descriptive] Study 2: registered parts in prior_summary.json",
+   "sha256": "00178e3e307122202879d3fcbd6825ea5bca89e7ac68ebc8e645845c02d46242"
+  }
+ ]
+}

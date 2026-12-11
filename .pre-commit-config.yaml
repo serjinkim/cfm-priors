@@ -1,0 +1,20 @@
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.1
+    hooks:
+      - id: ruff-check
+      - id: ruff-format
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-added-large-files
+        exclude: ^results/((b1|s2)/summary/prior_summary\.json|s2b/summary/s2b_summary\.json)$
+      # The analyses' full summaries, committed whole.
+      - id: check-added-large-files
+        name: check summary sizes
+        files: ^results/((b1|s2)/summary/prior_summary\.json|s2b/summary/s2b_summary\.json)$
+        args: [--maxkb=4000]
+  - repo: https://github.com/kynan/nbstripout
+    rev: 0.8.1
+    hooks:
+      - id: nbstripout

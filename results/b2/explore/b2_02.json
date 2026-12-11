@@ -1,0 +1,116 @@
+{
+ "id": "B2-02",
+ "question": "Is the gating cost c_gate non-zero across pairs?",
+ "family": "F-B2",
+ "estimand": "mean over the 6 pairs of c_gate / R(f_j) on Q_j",
+ "r_units": true,
+ "main": {
+  "n": 6,
+  "values": [
+   0.055391958625247525,
+   0.017943650448492676,
+   -0.018199613230809424,
+   0.019691651283985555,
+   0.0027167357810897515,
+   -0.36771786564272335
+  ],
+  "null": 0.0,
+  "estimate": -0.04836224712245288,
+  "effect": -0.04836224712245288,
+  "median": 0.010330193114791213,
+  "df": null,
+  "interval": {
+   "lo": null,
+   "hi": null,
+   "kind": "none (exact sign-flip p)",
+   "level": null
+  },
+  "p": 0.90625,
+  "p_floor": 0.03125,
+  "range": [
+   -0.36771786564272335,
+   0.055391958625247525
+  ],
+  "leave_one_out_range": [
+   -0.06911308827199296,
+   0.015508876581601216
+  ],
+  "clusters": [
+   "D2_0.05+D1_0.2",
+   "D2_0.05+V4e1.6",
+   "D2_0.2+V1e1.6",
+   "I0.75+D3_0.2",
+   "M+S",
+   "W+S"
+  ],
+  "mean_anchors": -0.1825005649308168,
+  "mean_quantile_pairs": 0.018706911781729084,
+  "q": 1.0,
+  "q_BY": 1.0
+ },
+ "b": {
+  "n": 6,
+  "values": [
+   0.06674405267685805,
+   0.017943650448492676,
+   0.024094631753216824,
+   0.011684729212410408,
+   0.0027167357810897515,
+   0.012749669922338707
+  ],
+  "null": 0.0,
+  "estimate": 0.02265557829906774,
+  "effect": 0.02265557829906774,
+  "median": 0.015346660185415691,
+  "df": null,
+  "interval": {
+   "lo": null,
+   "hi": null,
+   "kind": "none (exact sign-flip p)",
+   "level": null
+  },
+  "p": 0.03125,
+  "p_floor": 0.03125,
+  "range": [
+   0.0027167357810897515,
+   0.06674405267685805
+  ],
+  "leave_one_out_range": [
+   0.013837883423509672,
+   0.026643346802663337
+  ],
+  "clusters": [
+   "D2_0.05+D1_0.2",
+   "D2_0.05+V4e1.6",
+   "D2_0.2+V1e1.6",
+   "I0.75+D3_0.2",
+   "M+S",
+   "W+S"
+  ],
+  "mean_anchors": 0.007733202851714229,
+  "mean_quantile_pairs": 0.030116766022744493,
+  "q": 0.041666666666666664,
+  "q_BY": 0.08680555555555554
+ },
+ "diff": 0.07101782542152062,
+ "strength": "no evidence",
+ "checks": {
+  "n_clusters": 6,
+  "cap_fewer_than_4": false,
+  "all_clusters_same_sign": false,
+  "b_same_sign": false,
+  "b_interval_excludes_null": null,
+  "b_q_below_0_05": true
+ },
+ "excluded_runs": [
+  "D2_0.05_add_D1_0.2/acc/seed2",
+  "D2_0.2_add_V1e1.6/orc/seed1",
+  "I0.75_add_D3_0.2/acc/seed2",
+  "W_add_S/acc/seed1",
+  "W_add_S/orc/seed0"
+ ],
+ "added_after_results": false,
+ "seen_before_plan": true,
+ "label": "[descriptive, exploratory]",
+ "note": null
+}

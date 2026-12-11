@@ -1,0 +1,13 @@
+{
+ "S_p10": null,
+ "S": 109375,
+ "within_S": false,
+ "flat_at_S": false,
+ "flat": {
+  "flat": false,
+  "step_end": 107500,
+  "step_80": 87500,
+  "rel_change": 11.26116579711121
+ },
+ "converged": false
+}

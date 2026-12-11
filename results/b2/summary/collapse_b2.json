@@ -1,0 +1,333 @@
+{
+ "git": {
+  "commit": "0f3565594b96442c5ffac52760777cd0cff26d5e",
+  "dirty": false,
+  "allow_dirty": false
+ },
+ "runs_root": "$CPFN_DATA/runs/b2",
+ "rule": "a collapsed point is a curve row at step >= 27,500 on one of the run's own family sets with |R_net - R0| <= 0.01 R0, R0 = mean(tau^2) over the set's tasks (the risk of the constant predictor tau_hat = 0); the stratified row and out-of-prior sets are not used; a collapsed run has at least one collapsed point; the diagnostic is reported for every run and never drops a run from the registered analysis; the sensitivity analyses rerun the registered analysis (a) without the collapsed runs and (b) without the union of rule 1.4's unstable runs and the collapsed runs, by the mechanics of rule 1.4's sensitivity analysis; no confirmatory reading changes",
+ "reference": {
+  "path": "results/b1/collapse_ref.json",
+  "sha256": "59c7b674a28a81653f196aeebb1ffb6c3135ed17b5b4a9eb6336d746723b6591"
+ },
+ "band": 0.01,
+ "first_step": 27500,
+ "n_runs": 54,
+ "n_collapsed": 4,
+ "runs": [
+  {
+   "run": "D2_0.05_add_D1_0.2/acc/seed2",
+   "prior": [
+    "D1_0.2",
+    "D2_0.05"
+   ],
+   "n_families": 2,
+   "seed": 2,
+   "steps": [
+    43750
+   ],
+   "sets": [
+    "fam_D1_0.2",
+    "fam_D2_0.05"
+   ],
+   "points": [
+    {
+     "step": 43750,
+     "set": "fam_D1_0.2",
+     "R_net": 0.9925023080869799,
+     "R0": 0.9924772685281478,
+     "rel": 2.5229352476063838e-05
+    },
+    {
+     "step": 43750,
+     "set": "fam_D2_0.05",
+     "R_net": 1.0179150300785913,
+     "R0": 1.0178428898009024,
+     "rel": 7.087565125396544e-05
+    }
+   ],
+   "tail3_ratio": {
+    "fam_D1_0.2": 1.0643270782041176,
+    "fam_D2_0.05": 1.052988114753156
+   },
+   "unstable": false
+  },
+  {
+   "run": "D2_0.2_add_V1e1.6/orc/seed1",
+   "prior": [
+    "V1e1.6",
+    "D2_0.2"
+   ],
+   "n_families": 2,
+   "seed": 1,
+   "steps": [
+    168750,
+    171875
+   ],
+   "sets": [
+    "fam_D2_0.2",
+    "fam_V1e1.6"
+   ],
+   "points": [
+    {
+     "step": 168750,
+     "set": "fam_D2_0.2",
+     "R_net": 0.9915795336548504,
+     "R0": 0.9914070153224644,
+     "rel": 0.0001740136288321814
+    },
+    {
+     "step": 168750,
+     "set": "fam_V1e1.6",
+     "R_net": 1.004043072918238,
+     "R0": 1.0039996052063964,
+     "rel": 4.329455073093236e-05
+    },
+    {
+     "step": 171875,
+     "set": "fam_D2_0.2",
+     "R_net": 0.9912394919107792,
+     "R0": 0.9914070153224644,
+     "rel": -0.000168975414835848
+    },
+    {
+     "step": 171875,
+     "set": "fam_V1e1.6",
+     "R_net": 1.0029378840245353,
+     "R0": 1.0039996052063964,
+     "rel": -0.0010574916328207618
+    }
+   ],
+   "tail3_ratio": {
+    "fam_V1e1.6": 1.1649349595275371,
+    "fam_D2_0.2": 1.137670242207481
+   },
+   "unstable": false
+  },
+  {
+   "run": "I0.75_add_D3_0.2/acc/seed2",
+   "prior": [
+    "I0.75",
+    "D3_0.2"
+   ],
+   "n_families": 2,
+   "seed": 2,
+   "steps": [
+    68750,
+    71875,
+    75000,
+    78125,
+    81250,
+    84375
+   ],
+   "sets": [
+    "fam_D3_0.2",
+    "fam_I0.75"
+   ],
+   "points": [
+    {
+     "step": 68750,
+     "set": "fam_D3_0.2",
+     "R_net": 0.9808017325136152,
+     "R0": 0.9808121950703229,
+     "rel": -1.0667237581474254e-05
+    },
+    {
+     "step": 68750,
+     "set": "fam_I0.75",
+     "R_net": 1.0041689278727042,
+     "R0": 1.004140165787933,
+     "rel": 2.864349594933202e-05
+    },
+    {
+     "step": 71875,
+     "set": "fam_D3_0.2",
+     "R_net": 0.980806495452812,
+     "R0": 0.9808121950703229,
+     "rel": -5.811120150855942e-06
+    },
+    {
+     "step": 71875,
+     "set": "fam_I0.75",
+     "R_net": 1.004141258431504,
+     "R0": 1.004140165787933,
+     "rel": 1.0881384970851116e-06
+    },
+    {
+     "step": 75000,
+     "set": "fam_D3_0.2",
+     "R_net": 0.9808047380922761,
+     "R0": 0.9808121950703229,
+     "rel": -7.602860246147536e-06
+    },
+    {
+     "step": 75000,
+     "set": "fam_I0.75",
+     "R_net": 1.0041358132488043,
+     "R0": 1.004140165787933,
+     "rel": -4.334593194266212e-06
+    },
+    {
+     "step": 78125,
+     "set": "fam_D3_0.2",
+     "R_net": 0.9808022843690473,
+     "R0": 0.9808121950703229,
+     "rel": -1.0104586102732682e-05
+    },
+    {
+     "step": 78125,
+     "set": "fam_I0.75",
+     "R_net": 1.0041417812940063,
+     "R0": 1.004140165787933,
+     "rel": 1.6088451875173604e-06
+    },
+    {
+     "step": 81250,
+     "set": "fam_D3_0.2",
+     "R_net": 0.9808015900581467,
+     "R0": 0.9808121950703229,
+     "rel": -1.0812479931954222e-05
+    },
+    {
+     "step": 81250,
+     "set": "fam_I0.75",
+     "R_net": 1.0041437455745292,
+     "R0": 1.004140165787933,
+     "rel": 3.5650267942166636e-06
+    },
+    {
+     "step": 84375,
+     "set": "fam_D3_0.2",
+     "R_net": 0.9762978730144699,
+     "R0": 0.9808121950703229,
+     "rel": -0.004602636548100114
+    },
+    {
+     "step": 84375,
+     "set": "fam_I0.75",
+     "R_net": 0.9969498281172535,
+     "R0": 1.004140165787933,
+     "rel": -0.00716069122186469
+    }
+   ],
+   "tail3_ratio": {
+    "fam_I0.75": 1.1180629455593172,
+    "fam_D3_0.2": 1.0616175404500545
+   },
+   "unstable": false
+  },
+  {
+   "run": "W_add_S/acc/seed1",
+   "prior": [
+    "W",
+    "S"
+   ],
+   "n_families": 2,
+   "seed": 1,
+   "steps": [
+    31250
+   ],
+   "sets": [
+    "fam_S",
+    "fam_W"
+   ],
+   "points": [
+    {
+     "step": 31250,
+     "set": "fam_S",
+     "R_net": 0.9969153024412277,
+     "R0": 0.9978801967657757,
+     "rel": -0.0009669440556845377
+    },
+    {
+     "step": 31250,
+     "set": "fam_W",
+     "R_net": 1.009578673219099,
+     "R0": 1.0105842467849142,
+     "rel": -0.0009950417978652482
+    }
+   ],
+   "tail3_ratio": {
+    "fam_W": 1.0979480593699924,
+    "fam_S": 1.0861790358445647
+   },
+   "unstable": false
+  }
+ ],
+ "by_prior_size": {
+  "2": {
+   "runs": 54,
+   "collapsed": 4
+  }
+ },
+ "by_seed": {
+  "0": {
+   "runs": 18,
+   "collapsed": 0
+  },
+  "1": {
+   "runs": 18,
+   "collapsed": 2
+  },
+  "2": {
+   "runs": 18,
+   "collapsed": 2
+  }
+ },
+ "sets_used": {
+  "fam_D1_0.2": {
+   "sha256": "a393addaab55d36f9ae88f0a6d70f0b43f687a758b2149a0cc37de414bbd5b34",
+   "n_tasks": 20000,
+   "R0": 0.9924772685281478
+  },
+  "fam_D2_0.05": {
+   "sha256": "7fefbe51617a4454d005aeafb1b79c725a512c4a322a7f85621422c99a5dd457",
+   "n_tasks": 20000,
+   "R0": 1.0178428898009024
+  },
+  "fam_D2_0.2": {
+   "sha256": "6dd5bfd0529ed5219a3b5c67dbb688164179c48b585a8149359b243b864db4bb",
+   "n_tasks": 20000,
+   "R0": 0.9914070153224644
+  },
+  "fam_D3_0.2": {
+   "sha256": "faefd2ad04ed5bd075085e6b6bf1152cc5d7c7ff2aaa36307ec06b0897b40766",
+   "n_tasks": 20000,
+   "R0": 0.9808121950703229
+  },
+  "fam_I0.75": {
+   "sha256": "d1f410736f7189ea8a5dbf8a837f97327c2201894a820f7901e3ff45e8f28126",
+   "n_tasks": 20000,
+   "R0": 1.004140165787933
+  },
+  "fam_M": {
+   "sha256": "08cb7b6864c87fccada56e84ada2c356efa3be1b04a75d04c07fe385290d0e68",
+   "n_tasks": 20000,
+   "R0": 1.0044249908097094
+  },
+  "fam_S": {
+   "sha256": "6ce01c6e0f34905ccbeee74f23a15062121ed08a3fcf005e1a9a283bd5eeb45e",
+   "n_tasks": 20000,
+   "R0": 0.9978801967657757
+  },
+  "fam_V1e1.6": {
+   "sha256": "cf37003a7d2a1a451ca3c0ceb39b33044076c271321956523f30ed22ee73adce",
+   "n_tasks": 20000,
+   "R0": 1.0039996052063964
+  },
+  "fam_V4e1.6": {
+   "sha256": "943933c74aeee524b0531f3a2cb9bbd3e4959385383e3b36872efa2430e64e0d",
+   "n_tasks": 20000,
+   "R0": 1.0099929633753557
+  },
+  "fam_W": {
+   "sha256": "fe3d8caeda949d1d80f81b7119abb1c6ec6d3f5b358007b9757a6fff87b2f206",
+   "n_tasks": 20000,
+   "R0": 1.0105842467849142
+  }
+ },
+ "interpretation": [
+  "If the collapsed runs concentrate in some K, sensitivity analyses (a) and (b) remove pairs selectively by K and can bias H3 (and H2's near set), so they are read beside the main analysis, not in place of it.",
+  "The collapse rate across priors is itself a result: a training instability that depends on the prior."
+ ]
+}

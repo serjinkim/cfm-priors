@@ -1,0 +1,70 @@
+{
+ "id": "B4-06",
+ "question": "The collapse rate by architecture, and the lr check beside the gate cell",
+ "family": null,
+ "estimand": null,
+ "strength": "descriptive (no test)",
+ "rows": {
+  "collapse_by_arch": {
+   "n_runs_scanned": 48,
+   "n_collapsed": 1,
+   "collapsed_runs_by_arch": {
+    "L4_w256": [
+     "lr/L4_w256_lr0.003/seed0"
+    ]
+   },
+   "main_cells_collapsed": []
+  },
+  "lr": {
+   "L2_w128": 0.001,
+   "L4_w128": 0.001,
+   "L4_w256": 0.0003
+  },
+  "lr_pick": {
+   "L2_w128": {
+    "lr": 0.001,
+    "edge": false,
+    "tail_ratio": {
+     "0.0003": 5.72335864499862,
+     "0.001": 5.293798904684333,
+     "0.003": 12.651876533389611
+    }
+   },
+   "L4_w128": {
+    "lr": 0.001,
+    "edge": false,
+    "tail_ratio": {
+     "0.0003": 1.2379594137240806,
+     "0.001": 1.2113935476446782,
+     "0.003": 15.946926421614869
+    }
+   },
+   "L4_w256": {
+    "lr": 0.0003,
+    "edge": false,
+    "tail_ratio": {
+     "0.0001": 1.2064754192967413,
+     "0.0003": 1.1954345806924411,
+     "0.001": 1.397772960921272,
+     "0.003": 29.545596214421845
+    }
+   }
+  },
+  "collapse_scan": {
+   "path": "results/b4/collapse_b4.json",
+   "sha256": "bf652652c5821163bfb652cde1ef51b9a0310d33145b8b11a8d1584d1672878b",
+   "git": {
+    "commit": "0f3565594b96442c5ffac52760777cd0cff26d5e",
+    "dirty": false,
+    "allow_dirty": false
+   },
+   "n_runs": 48,
+   "n_collapsed": 1
+  }
+ },
+ "excluded_runs": [],
+ "added_after_results": false,
+ "seen_before_plan": true,
+ "label": "[descriptive, exploratory]",
+ "note": "L8_w128 is B1's run of these priors; the lr check of the gate cell is joined there"
+}

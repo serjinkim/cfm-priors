@@ -1,0 +1,265 @@
+{
+ "id": "B3-12",
+ "question": "Per-budget diagnostics",
+ "family": null,
+ "estimand": null,
+ "strength": "descriptive (no test)",
+ "rows": [
+  {
+   "block": "b3_alpha0",
+   "budget": 110000,
+   "evalset": "fam_M",
+   "n": 2,
+   "flat": 1,
+   "unstable": 0,
+   "below_S_P10": 2
+  },
+  {
+   "block": "b3_alpha0",
+   "budget": 110000,
+   "evalset": "fam_S",
+   "n": 4,
+   "flat": 1,
+   "unstable": 0,
+   "below_S_P10": 4
+  },
+  {
+   "block": "b3_alpha0",
+   "budget": 110000,
+   "evalset": "fam_W",
+   "n": 2,
+   "flat": 1,
+   "unstable": 0,
+   "below_S_P10": 2
+  },
+  {
+   "block": "b3_alpha0",
+   "budget": 220000,
+   "evalset": "fam_M",
+   "n": 2,
+   "flat": 1,
+   "unstable": 0,
+   "below_S_P10": 2
+  },
+  {
+   "block": "b3_alpha0",
+   "budget": 220000,
+   "evalset": "fam_S",
+   "n": 4,
+   "flat": 2,
+   "unstable": 0,
+   "below_S_P10": 4
+  },
+  {
+   "block": "b3_alpha0",
+   "budget": 220000,
+   "evalset": "fam_W",
+   "n": 2,
+   "flat": 1,
+   "unstable": 0,
+   "below_S_P10": 2
+  },
+  {
+   "block": "b3_alpha0",
+   "budget": 27500,
+   "evalset": "fam_M",
+   "n": 2,
+   "flat": 0,
+   "unstable": 0,
+   "below_S_P10": 2
+  },
+  {
+   "block": "b3_alpha0",
+   "budget": 27500,
+   "evalset": "fam_S",
+   "n": 4,
+   "flat": 0,
+   "unstable": 0,
+   "below_S_P10": 4
+  },
+  {
+   "block": "b3_alpha0",
+   "budget": 27500,
+   "evalset": "fam_W",
+   "n": 2,
+   "flat": 0,
+   "unstable": 0,
+   "below_S_P10": 2
+  },
+  {
+   "block": "b3_alpha0",
+   "budget": 55000,
+   "evalset": "fam_M",
+   "n": 2,
+   "flat": 1,
+   "unstable": 0,
+   "below_S_P10": 2
+  },
+  {
+   "block": "b3_alpha0",
+   "budget": 55000,
+   "evalset": "fam_S",
+   "n": 4,
+   "flat": 2,
+   "unstable": 0,
+   "below_S_P10": 4
+  },
+  {
+   "block": "b3_alpha0",
+   "budget": 55000,
+   "evalset": "fam_W",
+   "n": 2,
+   "flat": 1,
+   "unstable": 0,
+   "below_S_P10": 2
+  },
+  {
+   "block": "b3_dilution",
+   "budget": 109375,
+   "evalset": "fam_M",
+   "n": 9,
+   "flat": 5,
+   "unstable": 1,
+   "below_S_P10": 9
+  },
+  {
+   "block": "b3_dilution",
+   "budget": 109375,
+   "evalset": "fam_S",
+   "n": 18,
+   "flat": 3,
+   "unstable": 2,
+   "below_S_P10": 18
+  },
+  {
+   "block": "b3_dilution",
+   "budget": 109375,
+   "evalset": "fam_W",
+   "n": 9,
+   "flat": 5,
+   "unstable": 1,
+   "below_S_P10": 9
+  },
+  {
+   "block": "b3_traj",
+   "budget": 110000,
+   "evalset": "fam_M",
+   "n": 10,
+   "flat": 4,
+   "unstable": 0,
+   "below_S_P10": 10
+  },
+  {
+   "block": "b3_traj",
+   "budget": 110000,
+   "evalset": "fam_S",
+   "n": 20,
+   "flat": 3,
+   "unstable": 0,
+   "below_S_P10": 20
+  },
+  {
+   "block": "b3_traj",
+   "budget": 110000,
+   "evalset": "fam_W",
+   "n": 10,
+   "flat": 4,
+   "unstable": 0,
+   "below_S_P10": 10
+  },
+  {
+   "block": "b3_traj",
+   "budget": 220000,
+   "evalset": "fam_M",
+   "n": 10,
+   "flat": 6,
+   "unstable": 1,
+   "below_S_P10": 10
+  },
+  {
+   "block": "b3_traj",
+   "budget": 220000,
+   "evalset": "fam_S",
+   "n": 20,
+   "flat": 5,
+   "unstable": 1,
+   "below_S_P10": 20
+  },
+  {
+   "block": "b3_traj",
+   "budget": 220000,
+   "evalset": "fam_W",
+   "n": 10,
+   "flat": 6,
+   "unstable": 0,
+   "below_S_P10": 10
+  },
+  {
+   "block": "b3_traj",
+   "budget": 27500,
+   "evalset": "fam_M",
+   "n": 10,
+   "flat": 3,
+   "unstable": 0,
+   "below_S_P10": 10
+  },
+  {
+   "block": "b3_traj",
+   "budget": 27500,
+   "evalset": "fam_S",
+   "n": 20,
+   "flat": 1,
+   "unstable": 0,
+   "below_S_P10": 20
+  },
+  {
+   "block": "b3_traj",
+   "budget": 27500,
+   "evalset": "fam_W",
+   "n": 10,
+   "flat": 1,
+   "unstable": 0,
+   "below_S_P10": 10
+  },
+  {
+   "block": "b3_traj",
+   "budget": 55000,
+   "evalset": "fam_M",
+   "n": 10,
+   "flat": 5,
+   "unstable": 1,
+   "below_S_P10": 10
+  },
+  {
+   "block": "b3_traj",
+   "budget": 55000,
+   "evalset": "fam_S",
+   "n": 20,
+   "flat": 2,
+   "unstable": 1,
+   "below_S_P10": 20
+  },
+  {
+   "block": "b3_traj",
+   "budget": 55000,
+   "evalset": "fam_W",
+   "n": 10,
+   "flat": 3,
+   "unstable": 0,
+   "below_S_P10": 10
+  }
+ ],
+ "excluded_runs": [
+  "b3/M_add_S/a0.02/traj/seed1",
+  "b3/M_add_S/a0.1/traj/seed0",
+  "b3/M_add_S/a0.1/traj/seed1",
+  "b3/M_add_S/a0/traj/seed0",
+  "b3/W_add_S/a0.25/traj/seed0",
+  "b3/dilution/M_add_S/share1of7/seed1",
+  "b3/dilution/W_add_S/share1of7/seed0"
+ ],
+ "added_after_results": false,
+ "seen_before_plan": true,
+ "label": "[descriptive, exploratory]",
+ "note": "row-level table in b3_12.csv"
+}

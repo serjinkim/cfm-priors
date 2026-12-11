@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "When Does a Wider Prior Help a Causal PFN?"
+authors:
+  - family-names: Kim
+    given-names: Serjin
+  - family-names: Nie
+    given-names: Weichen
+year: 2026
+repository-code: "https://github.com/serjinkim/cfm-priors"
+license: MIT

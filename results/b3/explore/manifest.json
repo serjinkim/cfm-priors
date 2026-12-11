@@ -1,0 +1,324 @@
+{
+ "block": "b3",
+ "tool": "scripts/explore_b3.py",
+ "ids": [
+  "B3-01",
+  "B3-02",
+  "B3-03",
+  "B3-04",
+  "B3-05",
+  "B3-06",
+  "B3-07",
+  "B3-08",
+  "B3-09",
+  "B3-10",
+  "B3-11",
+  "B3-12",
+  "B3-13",
+  "B3-L1"
+ ],
+ "label": "[descriptive, exploratory]",
+ "git": {
+  "commit": "0b282ec0ec4f22a0c35caaefdac085dd153e5686",
+  "dirty": false,
+  "allow_dirty": false
+ },
+ "inputs": [
+  {
+   "path": "results/b3/xblock/budget_readout.csv",
+   "sha256": "4fa100149153c2b12218e7d5763dc55f73963ae0bce5e3ada5f205ba23888e7c"
+  },
+  {
+   "path": "results/b3/collapse_b3.json",
+   "sha256": "d95f4a5933d6ce58cf95b03cc595f227ef0c4767efffb05e52e36189b8f958a7"
+  },
+  {
+   "path": "results/b3/xblock/manifest.json",
+   "sha256": "1456761ab8f1b37cd1bea5b84b334deb71aceb85330cd262d896103c16bf8aa1"
+  },
+  {
+   "path": "b3_item4_runs.csv",
+   "sha256": "92d7219bd43081c72bd286da89a814185467d80092d566feda77f32d7d28fba2"
+  },
+  {
+   "path": "b3_item6_runs.csv",
+   "sha256": "8f3dd42773ac243570d566bb1dc5656bb1cc6fb07cb7ab567231a7ebfb18f9bd"
+  },
+  {
+   "path": "b3_item7_runs.csv",
+   "sha256": "8213ca90b8d723d94074f10e2e23c67e7bfcb206573aae4ba349fb19227de2ed"
+  },
+  {
+   "path": "configs/b3/00.json",
+   "sha256": "6bd7f5edd87339d1cd114b2c92d6213406756c088445b5d3f262a812eab1ef9f"
+  },
+  {
+   "path": "configs/b3/01.json",
+   "sha256": "841b748ca384829b8d252ec53e977c820e8207bae8cadfa2f4e94a3b180dd8aa"
+  },
+  {
+   "path": "configs/b3/02.json",
+   "sha256": "62041e36f771a06925c966e78d0e34b94cb0328e629865810d5862fd18f58446"
+  },
+  {
+   "path": "configs/b3/03.json",
+   "sha256": "44a9c288032de496278d492baa282572326f8518e91d50caade63f5544f0a71e"
+  },
+  {
+   "path": "configs/b3/04.json",
+   "sha256": "b04b8080493dd05dbcbd8a9236d6775987ceb6ffed5baf8140dcb9108522baa8"
+  },
+  {
+   "path": "configs/b3/05.json",
+   "sha256": "68431ae5f94362bcf4e92bbf3e11228386bcf5154ceeca902eb84f119015c4c6"
+  },
+  {
+   "path": "configs/b3/06.json",
+   "sha256": "78706cd2e5e0e561629ea586a259c06411badc6ab507c4a36c0f7ba118831f2b"
+  },
+  {
+   "path": "configs/b3/07.json",
+   "sha256": "513fe7b4c4b804241d8bdb6aaf393525bae80d0ed8456d07704ff399b84ac404"
+  },
+  {
+   "path": "configs/b3/08.json",
+   "sha256": "acb04395d4604adb5dc6039ec8a851624b8adfa8201f42d5196c5d335411081f"
+  },
+  {
+   "path": "configs/b3/09.json",
+   "sha256": "ab0f66aae48a59c83529b02f7e5bba432de44843839da10e023bf77c1c0ee6ee"
+  },
+  {
+   "path": "configs/b3/10.json",
+   "sha256": "e7c6ceddb9b716fd63df9788c18a16a3e09da34166b1e63274754687ac044bd8"
+  },
+  {
+   "path": "configs/b3/11.json",
+   "sha256": "0f74e2a48467fa082eacc54e87ca91fe335c582ea2574a950bfe28d65c8e0755"
+  },
+  {
+   "path": "configs/b3/dilution/00.json",
+   "sha256": "65335e87f5cc19b13376e933b7a3c4484a2cb805d9fc14d21c825bdb4db9e334"
+  },
+  {
+   "path": "configs/b3/dilution/01.json",
+   "sha256": "d639a3f7b2fea0e3003afab004e32acb6f509077f292da6619f39c7fce16877e"
+  },
+  {
+   "path": "configs/b3/dilution/02.json",
+   "sha256": "168b67d6131b551cedbc4b9b53cdff3591a0153f0278e49e30bd622d88d2cd5f"
+  },
+  {
+   "path": "configs/b3/dilution/03.json",
+   "sha256": "2a19effc5ef084d45dfa24ce1f2676378ed50a5849f14994bc85238f97700671"
+  },
+  {
+   "path": "configs/b3/dilution/04.json",
+   "sha256": "f7cba6575b1eb2a49b07df4059ce86e6312f4c8f542b6dc9c881b1a78bcf29d9"
+  },
+  {
+   "path": "configs/b3/dilution/05.json",
+   "sha256": "ee33fcda86b54e46f17bbc7a3531cc301fb51c4e0e7aa3e6d09a6c3f5952f4dc"
+  },
+  {
+   "path": "configs/b3/manifest.json",
+   "sha256": "fb41bcd5c8a140268a96caa0c2aab3440620f510879fb280037ac3777942712d"
+  },
+  {
+   "path": "configs/b3/p10_check.json",
+   "sha256": "debeed96e1f8572e356fdf18916a8d975767fb2ad555e2310bde50d31775cbb2"
+  },
+  {
+   "path": "configs/b3/ref/00.json",
+   "sha256": "37bbaf2ccf5d50ff19db004f1b5afdf084358a34939d206bdda1edd21c47f650"
+  }
+ ],
+ "n_boot": null,
+ "stream": null,
+ "seed": null,
+ "inference": "t on replicate or seed values (section 2.1, B3 row); no resampling",
+ "families": {
+  "F-B3": [
+   "B3-01",
+   "B3-02",
+   "B3-03",
+   "B3-04",
+   "B3-05",
+   "B3-06",
+   "B3-07",
+   "B3-08",
+   "B3-09"
+  ],
+  "F-B3cell": [
+   "B3-10 (6 cells)"
+  ],
+  "F-late": [
+   "B3-L1"
+  ]
+ },
+ "excluded_in_b": {
+  "b3/M_add_S/a0.02/traj/seed1": [
+   "unstable (rule 1.4 at the final step)"
+  ],
+  "b3/M_add_S/a0.1/traj/seed0": [
+   "collapsed"
+  ],
+  "b3/M_add_S/a0.1/traj/seed1": [
+   "collapsed"
+  ],
+  "b3/M_add_S/a0/traj/seed0": [
+   "collapsed"
+  ],
+  "b3/W_add_S/a0.25/traj/seed0": [
+   "collapsed"
+  ],
+  "b3/dilution/M_add_S/share1of7/seed1": [
+   "unstable (rule 1.4 at the final step)"
+  ],
+  "b3/dilution/W_add_S/share1of7/seed0": [
+   "unstable (rule 1.4 at the final step)"
+  ]
+ },
+ "excluded_note": "section 2.2 says B3's (b) drops 6 runs: the scan's 6 collapsed runs include the 2 P10 reference runs, which no id here uses; within the 42 analysed runs, collapsed (4) union unstable at the final step (3) is 7",
+ "n_rows": 228,
+ "outputs": [
+  {
+   "file": "b3_01.json",
+   "bytes": 2568,
+   "sha256": "a1300e02cd1463c50bba3966343cfcce892b5f2aebf83b51724f5fd4cb3cf9f6",
+   "role": "exploratory"
+  },
+  {
+   "file": "b3_02.json",
+   "bytes": 2496,
+   "sha256": "c850379fa3c674b51b2d3d843cd59f38715d657c5871d33d0c3f8628e2e99748",
+   "role": "exploratory"
+  },
+  {
+   "file": "b3_03.json",
+   "bytes": 2574,
+   "sha256": "63d43182b27924a26534d87c5d8b73dcea75460896be3b91625114fc1a50d464",
+   "role": "exploratory"
+  },
+  {
+   "file": "b3_04.json",
+   "bytes": 2518,
+   "sha256": "462770c0dc45c90650967c1940ecd794fc6a630d654934119a4511e09c1a4d5f",
+   "role": "exploratory"
+  },
+  {
+   "file": "b3_05.json",
+   "bytes": 7385,
+   "sha256": "f4003adf2547bdafd053c215d30172158ca52ac3b9837328ea8d864c5f76acd8",
+   "role": "exploratory"
+  },
+  {
+   "file": "b3_06.json",
+   "bytes": 1950,
+   "sha256": "8eb91ba1ca17d3c12f961091625431e6ae76f2fe131a8a037c79f37ccb95736b",
+   "role": "exploratory"
+  },
+  {
+   "file": "b3_07.json",
+   "bytes": 1928,
+   "sha256": "041d0c7155a387e83cd2722b48ee269c287c7140cb16b69387953445540f3922",
+   "role": "exploratory"
+  },
+  {
+   "file": "b3_08.json",
+   "bytes": 2959,
+   "sha256": "a734a2d740add68e1288d9610aec66a3a6f7ff45af566000a49eb806ee137298",
+   "role": "exploratory"
+  },
+  {
+   "file": "b3_09.json",
+   "bytes": 2897,
+   "sha256": "4f82669eadb829e8cdc6d9fab5b68e4d9af19d9fbdb6a0be9040235903c12574",
+   "role": "exploratory"
+  },
+  {
+   "file": "b3_10.json",
+   "bytes": 9176,
+   "sha256": "209babf87d39bdf1583104a7f476800e50691f236f054d170a873f2d2098a19b",
+   "role": "exploratory"
+  },
+  {
+   "file": "b3_11.csv",
+   "bytes": 2230,
+   "sha256": "84443006c2af74b9fe6165ebb5dc7de644706b56b0dbaeb6daa661ab0579b93d",
+   "role": "exploratory"
+  },
+  {
+   "file": "b3_11.json",
+   "bytes": 6203,
+   "sha256": "42bcbae7378218e85d48e5f1afaad7ac7a50972a4cf4cb813f05dac04fa03f45",
+   "role": "exploratory"
+  },
+  {
+   "file": "b3_12.csv",
+   "bytes": 29256,
+   "sha256": "e035c76352e4978c1cac8a87230c74bb7a37a0c6f02f530108b01c6acdd2cb19",
+   "role": "exploratory"
+  },
+  {
+   "file": "b3_12.json",
+   "bytes": 4353,
+   "sha256": "2f72c5b7416e5ebea5423f19a5fab4578a3e2f4736bc00382bda1074cfaf4478",
+   "role": "exploratory"
+  },
+  {
+   "file": "b3_13.csv",
+   "bytes": 669,
+   "sha256": "bec86eec1460d17695b15bb3d33f09f7281ee5b1db3d40bf42bb42a5d032a06d",
+   "role": "exploratory"
+  },
+  {
+   "file": "b3_13.json",
+   "bytes": 2957,
+   "sha256": "e89c5353e2ebab103418a65079c0171a002a4a0c79137ea50090040e52a1c8ad",
+   "role": "exploratory"
+  },
+  {
+   "file": "b3_alpha0.pdf",
+   "bytes": 20854,
+   "sha256": "f17287013d5cc27cd3a7504c226b531f0c357cf7a7c25563a9d992f4f6c91622",
+   "role": "exploratory"
+  },
+  {
+   "file": "b3_cost_vs_N.pdf",
+   "bytes": 27275,
+   "sha256": "cc1b8a3bb1e37c8d6d49a938894ecafb4e39c4f96d60a867a674acbee507d970",
+   "role": "exploratory"
+  },
+  {
+   "file": "b3_dilution.pdf",
+   "bytes": 17904,
+   "sha256": "4037659a1bcb6bccc0e16f9dc94f5b99fa30c05c5c5a134c27a23c6cd625cb0e",
+   "role": "exploratory"
+  },
+  {
+   "file": "b3_l1.csv",
+   "bytes": 2804,
+   "sha256": "0d6cb045c0528108eedc5ff6287335c1d89c63933b91665e780bb31db65d10e0",
+   "role": "exploratory"
+  },
+  {
+   "file": "b3_l1.json",
+   "bytes": 5766,
+   "sha256": "d59fdbd652411e56316a95eda815ab4bdb32b1d7b668106a3822a8a79d88caf0",
+   "role": "exploratory"
+  },
+  {
+   "file": "b3_runs_long.csv",
+   "bytes": 67690,
+   "sha256": "8c1378982dd35bee657cd44d7eb105b63ba32508536c37c41823ba7861c1eb95",
+   "role": "exploratory"
+  },
+  {
+   "file": "b3_tests.csv",
+   "bytes": 7919,
+   "sha256": "ae4d414226bf4cffdd52b62612ddc0aa5b98d2582af256c474d81fdbf9db7123",
+   "role": "exploratory"
+  }
+ ]
+}

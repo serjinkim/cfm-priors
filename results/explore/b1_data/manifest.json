@@ -1,0 +1,55 @@
+{
+ "caption": "[descriptive, exploratory] B1G-00: the gate and the per-seed tables of every exploratory B1 analysis",
+ "git_commit": "6de0d8d18016552d76b27e2cdd0f03d24060f1e8",
+ "git_dirty": true,
+ "inputs": {
+  "configs/b1/design.json": "9f0d3ad4990642f5e18dfd3c8bd9de5a47a35bf8a878bc4d2772f702a60216a4",
+  "results/b1/summary/pairs.csv": "1917fcc290adcd20488ecacf971d5e6abb832a1b45e523e9808b48515742b024",
+  "results/b1/summary/prior_summary.json": "cd7b61afe195c42ef4c047a1c1514d034730b74cbfe6510ce7783ef7c0d5b73e",
+  "results/collapse/b1.json": "beefea28bef82bdd7a63bb60debb70e723251d36576a8ffb71b1d7ce007d5322"
+ },
+ "runs_root": "$CPFN_DATA/explore/b1_runs",
+ "runs_files_sha256": "0fe59184574ea88668c6b6316b6baa1630b7227cff04561edc4274dad959f7e0",
+ "n_run_files": 1980,
+ "outputs": {
+  "pair_seed_values.csv": {
+   "path": "results/explore/b1_data/pair_seed_values.csv",
+   "sha256": "fe89a47873321251eed19b6389555edf56b43916067abcf954f72e91b3adbba2",
+   "bytes": 239932
+  },
+  "singleton_offsets.csv": {
+   "path": "results/explore/b1_data/singleton_offsets.csv",
+   "sha256": "4af4491b703b8dfd37398fe17790e3b72a993477aca1e5d28fe731e623c7b0eb",
+   "bytes": 9332
+  },
+  "run_flags.csv": {
+   "path": "results/explore/b1_data/run_flags.csv",
+   "sha256": "bfc768d10dd02dd149b255ca3d8cdd23bc08dd024da068073435c1afb628936e",
+   "bytes": 28996
+  },
+  "gate.json": {
+   "path": "results/explore/b1_data/gate.json",
+   "sha256": "6faa635200df3f654b9359b2e9e09fa6deb3c236a90d5d1fa8f27f71dd3e8ad2",
+   "bytes": 3407
+  },
+  "dedup_report.json": {
+   "path": "results/explore/b1_data/dedup_report.json",
+   "sha256": "6914a090782a39b1d7d9c741fea08ff692565211ed1896fd88310c7ee1ac6454",
+   "bytes": 12720
+  },
+  "out/b1_curve_rows.csv.gz": {
+   "path": "$CPFN_DATA/explore/out/b1_data/b1_curve_rows.csv.gz",
+   "sha256": "fa387dbcef78b9a65d959c500fa8faf9d10b762dd722ffacd411696b407130b4",
+   "bytes": 2711984
+  },
+  "out/b1_train_log.csv.gz": {
+   "path": "$CPFN_DATA/explore/out/b1_data/b1_train_log.csv.gz",
+   "sha256": "cd4218ec98bc37211ac72bcf4ea0aa81db5bd0b15f03cc282d1d3e3bfc7fddee",
+   "bytes": 5327057
+  }
+ },
+ "gate_passed": true,
+ "python": "3.11.17",
+ "numpy": "2.4.6",
+ "cpfn_prior_exp": "src/cpfn/eval/prior_exp.py"
+}

@@ -1,0 +1,44 @@
+{
+ "exp": "b3",
+ "task": {
+  "setting": "confounding",
+  "spec": {},
+  "alpha": 1.0,
+  "mix_level": "task",
+  "target": "mean"
+ },
+ "model": {
+  "family": "gpt2",
+  "n_layer": 8,
+  "n_embd": 128,
+  "n_head": 4,
+  "pos_encode": false
+ },
+ "eval": {
+  "sets": [
+   "conf_s00.1_strong",
+   "conf_s00.5_strong"
+  ],
+  "alpha": 1.0
+ },
+ "run_name": "b3/p10_ref_k1_S",
+ "_comment": "B3's P10 convergence check: the K = 1 gate cell with the P10 curriculum, 220000 steps; pick_s on conf_s00.5_strong and the flat rule at S.",
+ "training": {
+  "task_budget": "online",
+  "train_steps": 220000,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "save_every_steps": 1000,
+  "keep_every_steps": 27500,
+  "log_every_steps": 100,
+  "eval_every_steps": 2500,
+  "curriculum": {
+   "points": {
+    "start": 10,
+    "end": 101,
+    "inc": 2,
+    "interval": 500
+   }
+  }
+ }
+}

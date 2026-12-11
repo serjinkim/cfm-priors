@@ -1,0 +1,18 @@
+# The pinned versions used for every result in this repository (CPU build of torch).
+# conda env create -f env/environment.yml && conda activate cpfn && pip install -e .
+name: cpfn
+channels:
+  - defaults
+dependencies:
+  - python=3.11.17
+  - numpy=2.4.6
+  - scipy=1.17.1
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cpu
+      - torch==2.14.1
+      - transformers==5.20.2  # GPT2Model for models/gpt2.py
+      - matplotlib==3.11.2  # analysis/ figures
+      - pytest==9.1.1
+      - ruff==0.17.1
+      - pre-commit==4.7.0

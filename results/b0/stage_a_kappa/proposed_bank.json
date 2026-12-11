@@ -1,0 +1,65 @@
+{
+ "bank": [
+  {
+   "family": "W",
+   "kind": "anchor",
+   "reason": "anchor: an isotropic family of the earlier work (its set has the earlier tasks)"
+  },
+  {
+   "family": "M",
+   "kind": "anchor",
+   "reason": "anchor: an isotropic family of the earlier work (its set has the earlier tasks)"
+  },
+  {
+   "family": "S",
+   "kind": "anchor",
+   "reason": "anchor: an isotropic family of the earlier work (its set has the earlier tasks)"
+  },
+  {
+   "family": "V4e1.6",
+   "kind": "direction",
+   "reason": "near S: dB/R = 0.0362 < 0.1 at the largest distance among such (BD 0.336)"
+  },
+  {
+   "family": "D1_0.2",
+   "kind": "concentration",
+   "reason": "concentration at the mildest level measurable against S (off-axis weight 0.2, dB/R = 0.107; BD to the other 0.876)"
+  },
+  {
+   "family": "D2_0.2",
+   "kind": "concentration",
+   "reason": "concentration at the mildest level measurable against S (off-axis weight 0.2, dB/R = 0.111; BD to the other 0.876)"
+  },
+  {
+   "family": "I2.37",
+   "kind": "scale",
+   "reason": "scale end: s = 2.37, measurable against S (dB/R = 0.237)"
+  },
+  {
+   "family": "D3_0.05",
+   "kind": "concentration",
+   "reason": "fill: farthest from the picks (BD 1.01 to M), measurable against M (dB/R = 0.603)"
+  },
+  {
+   "family": "D4_0.05",
+   "kind": "concentration",
+   "reason": "fill: farthest from the picks (BD 1.01 to M), measurable against M (dB/R = 0.602)"
+  },
+  {
+   "family": "D5_0.05",
+   "kind": "concentration",
+   "reason": "fill: farthest from the picks (BD 1.01 to M), measurable against M (dB/R = 0.596)"
+  },
+  {
+   "family": "D3_0.2",
+   "kind": "concentration",
+   "reason": "fill: farthest from the picks (BD 0.4 to M), measurable against M (dB/R = 0.355)"
+  },
+  {
+   "family": "D4_0.2",
+   "kind": "concentration",
+   "reason": "fill: farthest from the picks (BD 0.4 to M), measurable against M (dB/R = 0.41)"
+  }
+ ],
+ "size": 12
+}

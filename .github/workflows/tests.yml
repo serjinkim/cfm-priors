@@ -1,0 +1,19 @@
+name: tests
+
+on: [push, pull_request]
+
+jobs:
+  cpu-tests:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash -el {0}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: conda-incubator/setup-miniconda@v3
+        with:
+          environment-file: env/environment.yml
+          activate-environment: cpfn
+      - run: pip install --no-deps -e .
+      - run: pre-commit run --all-files --show-diff-on-failure
+      - run: pytest -m "not slow"

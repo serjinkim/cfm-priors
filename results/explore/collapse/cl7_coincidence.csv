@@ -1,0 +1,7 @@
+set,observed,expected,ratio,p,n_events,n_close_pairs,null
+onsets,0,0.2568,0.0,1.0,34,1,prior
+onsets_plan_null,0,0.5063,0.0,1.0,34,1,phase
+onsets_check,0,0.2504,0.0,1.0,36,1,prior
+onsets_exact_window,0,0.0,,1.0,34,0,prior
+spikes,8,5.728,1.3966480446927374,0.1894526368407898,116,23,prior
+spikes_never_collapsed,4,2.764,1.4471780028943562,0.28667833041739565,78,11,prior

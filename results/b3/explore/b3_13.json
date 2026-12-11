@@ -1,0 +1,122 @@
+{
+ "id": "B3-13",
+ "question": "Do B3's collapses line up with curriculum transitions?",
+ "family": null,
+ "estimand": null,
+ "strength": "descriptive (no test)",
+ "rows": [
+  {
+   "run": "M_add_S/a0/traj/seed0",
+   "block": "b3",
+   "seed": 0,
+   "onset": 200000,
+   "last": 200000,
+   "n_points": 1,
+   "curriculum_interval": 500,
+   "full_context_step": 23000,
+   "after_full_context": true,
+   "nearest_transition": 23000,
+   "distance_to_nearest_transition": 177000,
+   "recovered_by_end": true,
+   "train_steps": 220000
+  },
+  {
+   "run": "M_add_S/a0.1/traj/seed0",
+   "block": "b3",
+   "seed": 0,
+   "onset": 32500,
+   "last": 32500,
+   "n_points": 1,
+   "curriculum_interval": 500,
+   "full_context_step": 23000,
+   "after_full_context": true,
+   "nearest_transition": 23000,
+   "distance_to_nearest_transition": 9500,
+   "recovered_by_end": true,
+   "train_steps": 220000
+  },
+  {
+   "run": "M_add_S/a0.1/traj/seed1",
+   "block": "b3",
+   "seed": 1,
+   "onset": 170000,
+   "last": 170000,
+   "n_points": 1,
+   "curriculum_interval": 500,
+   "full_context_step": 23000,
+   "after_full_context": true,
+   "nearest_transition": 23000,
+   "distance_to_nearest_transition": 147000,
+   "recovered_by_end": true,
+   "train_steps": 220000
+  },
+  {
+   "run": "W_add_S/a0.25/traj/seed0",
+   "block": "b3",
+   "seed": 0,
+   "onset": 32500,
+   "last": 32500,
+   "n_points": 1,
+   "curriculum_interval": 500,
+   "full_context_step": 23000,
+   "after_full_context": true,
+   "nearest_transition": 23000,
+   "distance_to_nearest_transition": 9500,
+   "recovered_by_end": true,
+   "train_steps": 220000
+  },
+  {
+   "run": "p10_ref_k1_S/seed0",
+   "block": "b3_ref",
+   "seed": 0,
+   "onset": 157500,
+   "last": 165000,
+   "n_points": 4,
+   "curriculum_interval": 500,
+   "full_context_step": 23000,
+   "after_full_context": true,
+   "nearest_transition": 23000,
+   "distance_to_nearest_transition": 134500,
+   "recovered_by_end": true,
+   "train_steps": 220000
+  },
+  {
+   "run": "p10_ref_k1_S/seed2",
+   "block": "b3_ref",
+   "seed": 2,
+   "onset": 97500,
+   "last": 120000,
+   "n_points": 10,
+   "curriculum_interval": 500,
+   "full_context_step": 23000,
+   "after_full_context": true,
+   "nearest_transition": 23000,
+   "distance_to_nearest_transition": 74500,
+   "recovered_by_end": true,
+   "train_steps": 220000
+  }
+ ],
+ "excluded_runs": [
+  "b3/M_add_S/a0.02/traj/seed1",
+  "b3/M_add_S/a0.1/traj/seed0",
+  "b3/M_add_S/a0.1/traj/seed1",
+  "b3/M_add_S/a0/traj/seed0",
+  "b3/W_add_S/a0.25/traj/seed0",
+  "b3/dilution/M_add_S/share1of7/seed1",
+  "b3/dilution/W_add_S/share1of7/seed0"
+ ],
+ "added_after_results": false,
+ "seen_before_plan": true,
+ "label": "[descriptive, exploratory]",
+ "note": "registered scan only; the event-definition variants need every set's R0 and are not in the committed files",
+ "shared_onsets_same_seed": [
+  {
+   "seed": 0,
+   "onset": 32500,
+   "runs": [
+    "M_add_S/a0.1/traj/seed0",
+    "W_add_S/a0.25/traj/seed0"
+   ]
+  }
+ ]
+}

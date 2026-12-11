@@ -1,0 +1,116 @@
+{
+ "id": "B2-03",
+ "question": "Is the computational cost c_comp non-zero across pairs?",
+ "family": "F-B2",
+ "estimand": "mean over the 6 pairs of c_comp / R(f_j) on Q_j",
+ "r_units": true,
+ "main": {
+  "n": 6,
+  "values": [
+   0.033429861943937954,
+   0.04509973987593025,
+   0.08034646955948409,
+   0.027649884896264375,
+   0.039567877799841986,
+   0.4355328372762811
+  ],
+  "null": 0.0,
+  "estimate": 0.11027111189195664,
+  "effect": 0.11027111189195664,
+  "median": 0.04233380883788612,
+  "df": null,
+  "interval": {
+   "lo": null,
+   "hi": null,
+   "kind": "none (exact sign-flip p)",
+   "level": null
+  },
+  "p": 0.03125,
+  "p_floor": 0.03125,
+  "range": [
+   0.027649884896264375,
+   0.4355328372762811
+  ],
+  "leave_one_out_range": [
+   0.045218766815091724,
+   0.1267953572910951
+  ],
+  "clusters": [
+   "D2_0.05+D1_0.2",
+   "D2_0.05+V4e1.6",
+   "D2_0.2+V1e1.6",
+   "I0.75+D3_0.2",
+   "M+S",
+   "W+S"
+  ],
+  "mean_anchors": 0.23755035753806156,
+  "mean_quantile_pairs": 0.046631489068904165,
+  "q": 0.0625,
+  "q_BY": 0.13020833333333331
+ },
+ "b": {
+  "n": 6,
+  "values": [
+   0.033429861943937954,
+   0.04509973987593025,
+   0.03805222457545784,
+   0.027649884896264375,
+   0.039567877799841986,
+   0.04474975238175378
+  ],
+  "null": 0.0,
+  "estimate": 0.0380915569121977,
+  "effect": 0.0380915569121977,
+  "median": 0.03881005118764991,
+  "df": null,
+  "interval": {
+   "lo": null,
+   "hi": null,
+   "kind": "none (exact sign-flip p)",
+   "level": null
+  },
+  "p": 0.03125,
+  "p_floor": 0.03125,
+  "range": [
+   0.027649884896264375,
+   0.04509973987593025
+  ],
+  "leave_one_out_range": [
+   0.03668992031945119,
+   0.04017989131538437
+  ],
+  "clusters": [
+   "D2_0.05+D1_0.2",
+   "D2_0.05+V4e1.6",
+   "D2_0.2+V1e1.6",
+   "I0.75+D3_0.2",
+   "M+S",
+   "W+S"
+  ],
+  "mean_anchors": 0.042158815090797885,
+  "mean_quantile_pairs": 0.03605792782289761,
+  "q": 0.041666666666666664,
+  "q_BY": 0.08680555555555554
+ },
+ "diff": -0.07217955497975895,
+ "strength": "weak",
+ "checks": {
+  "n_clusters": 6,
+  "cap_fewer_than_4": false,
+  "all_clusters_same_sign": true,
+  "b_same_sign": true,
+  "b_interval_excludes_null": null,
+  "b_q_below_0_05": true
+ },
+ "excluded_runs": [
+  "D2_0.05_add_D1_0.2/acc/seed2",
+  "D2_0.2_add_V1e1.6/orc/seed1",
+  "I0.75_add_D3_0.2/acc/seed2",
+  "W_add_S/acc/seed1",
+  "W_add_S/orc/seed0"
+ ],
+ "added_after_results": false,
+ "seen_before_plan": true,
+ "label": "[descriptive, exploratory]",
+ "note": null
+}

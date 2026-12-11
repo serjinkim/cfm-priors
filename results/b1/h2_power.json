@@ -1,0 +1,378 @@
+{
+ "deciding": "seed_t",
+ "decision": {
+  "tau": "0",
+  "h2_exploratory": false,
+  "rule": "the registered reading at tau = 0 on the seed-replicate t: per measure, a_i = a (K_i + 1)^p over the n near pairs, SE^2 = [rho abar^2 + (1 - rho) mean(a_i^2)/n]/n_seeds + var_task + tau^2/n, half-width t_{n_seeds - 1, 0.95} SE; H2 is exploratory if the half-width exceeds the 0.1 R margin on at least one measure"
+ },
+ "n_near": 31,
+ "K_mix": {
+  "1": 1,
+  "2": 5,
+  "3": 5,
+  "4": 6,
+  "5": 7,
+  "6": 7
+ },
+ "n_seeds": 4,
+ "df": 3,
+ "quantile": 2.3533634348018233,
+ "quantile_name": "t3_0.95",
+ "level": 0.9,
+ "margin": 0.1,
+ "rho": 1.0,
+ "var_task": 0.0,
+ "taus": [
+  "0",
+  "0.1",
+  "0.2"
+ ],
+ "by_measure": {
+  "Qj": {
+   "a": 0.01447,
+   "p": 1.0,
+   "seed_term": 0.03687516129032259,
+   "se": {
+    "0": 0.03687516129032259,
+    "0.1": 0.04101655964788607,
+    "0.2": 0.05147912296098747
+   },
+   "half_width": {
+    "0": 0.0867806562330648,
+    "0.1": 0.09652687169670303,
+    "0.2": 0.12114908563205488
+   },
+   "exceeds_margin": {
+    "0": false,
+    "0.1": false,
+    "0.2": true
+   }
+  },
+  "Pp": {
+   "a": 0.01447,
+   "p": 1.0,
+   "seed_term": 0.03687516129032259,
+   "se": {
+    "0": 0.03687516129032259,
+    "0.1": 0.04101655964788607,
+    "0.2": 0.05147912296098747
+   },
+   "half_width": {
+    "0": 0.0867806562330648,
+    "0.1": 0.09652687169670303,
+    "0.2": 0.12114908563205488
+   },
+   "exceeds_margin": {
+    "0": false,
+    "0.1": false,
+    "0.2": true
+   }
+  },
+  "S": {
+   "a": 0.01447,
+   "p": 1.0,
+   "seed_term": 0.03687516129032259,
+   "se": {
+    "0": 0.03687516129032259,
+    "0.1": 0.04101655964788607,
+    "0.2": 0.05147912296098747
+   },
+   "half_width": {
+    "0": 0.0867806562330648,
+    "0.1": 0.09652687169670303,
+    "0.2": 0.12114908563205488
+   },
+   "exceeds_margin": {
+    "0": false,
+    "0.1": false,
+    "0.2": true
+   }
+  }
+ },
+ "h2_exploratory": {
+  "0": false,
+  "0.1": false,
+  "0.2": true
+ },
+ "rule": "H2 is recorded as exploratory before any B1 data if the expected 90% half-width of its pooled statistic exceeds the 0.1 R margin",
+ "z_nov24": {
+  "decision": {
+   "tau": "0",
+   "h2_exploratory": false,
+   "rule": "the registered reading at tau = 0: H2 is exploratory if the half-width exceeds the margin on at least one measure"
+  },
+  "n_near": 31,
+  "K_mix": {
+   "1": 1,
+   "2": 5,
+   "3": 5,
+   "4": 6,
+   "5": 7,
+   "6": 7
+  },
+  "n_seeds": 4,
+  "level": 0.9,
+  "margin": 0.1,
+  "taus": [
+   "0",
+   "0.1",
+   "0.2"
+  ],
+  "by_measure": {
+   "Qj": {
+    "a": 0.01447,
+    "p": 1.0,
+    "seed_term": 0.03687516129032259,
+    "half_width": {
+     "0": 0.060654242792807615,
+     "0.1": 0.06746623690189678,
+     "0.2": 0.08467562211466102
+    },
+    "exceeds_margin": {
+     "0": false,
+     "0.1": false,
+     "0.2": false
+    }
+   },
+   "Pp": {
+    "a": 0.01447,
+    "p": 1.0,
+    "seed_term": 0.03687516129032259,
+    "half_width": {
+     "0": 0.060654242792807615,
+     "0.1": 0.06746623690189678,
+     "0.2": 0.08467562211466102
+    },
+    "exceeds_margin": {
+     "0": false,
+     "0.1": false,
+     "0.2": false
+    }
+   },
+   "S": {
+    "a": 0.01447,
+    "p": 1.0,
+    "seed_term": 0.03687516129032259,
+    "half_width": {
+     "0": 0.060654242792807615,
+     "0.1": 0.06746623690189678,
+     "0.2": 0.08467562211466102
+    },
+    "exceeds_margin": {
+     "0": false,
+     "0.1": false,
+     "0.2": false
+    }
+   }
+  },
+  "h2_exploratory": {
+   "0": false,
+   "0.1": false,
+   "0.2": false
+  },
+  "rule": "H2 is recorded as exploratory before any B1 data if the expected 90% half-width of its pooled statistic exceeds the 0.1 R margin"
+ },
+ "beside": {
+  "role": "reported beside the deciding half-width, not deciding: the original z rule's seed and tau terms sqrt(seed^2 + tau^2/n) (rho = 1, no task term) with the quantile z_0.975, and t on n_seeds - 1 df at 0.95 (the seed-replicate t's TOST interval at alpha 0.05) and at 0.975 (beside z_0.975). The deciding half-width is the seed-t's (h2_power_seed_t, deciding 'seed_t'); the original z rule's z_0.95 value is under z_nov24",
+  "df": 3,
+  "quantiles": {
+   "z_0.975": 1.9599639845400534,
+   "t3_0.95": 2.3533634348018233,
+   "t3_0.975": 3.1824463052837078
+  },
+  "nov24_quantile": 1.6448536269514715,
+  "by_measure": {
+   "Qj": {
+    "z_0.975": {
+     "0": 0.0722739880531378,
+     "0.1": 0.08039097967959556,
+     "0.2": 0.10089722695924437
+    },
+    "t3_0.95": {
+     "0": 0.08678065623306482,
+     "0.1": 0.09652687169670303,
+     "0.2": 0.1211490856320549
+    },
+    "t3_0.975": {
+     "0": 0.11735322080512792,
+     "0.1": 0.13053299870686386,
+     "0.2": 0.16382954466644029
+    }
+   },
+   "Pp": {
+    "z_0.975": {
+     "0": 0.0722739880531378,
+     "0.1": 0.08039097967959556,
+     "0.2": 0.10089722695924437
+    },
+    "t3_0.95": {
+     "0": 0.08678065623306482,
+     "0.1": 0.09652687169670303,
+     "0.2": 0.1211490856320549
+    },
+    "t3_0.975": {
+     "0": 0.11735322080512792,
+     "0.1": 0.13053299870686386,
+     "0.2": 0.16382954466644029
+    }
+   },
+   "S": {
+    "z_0.975": {
+     "0": 0.0722739880531378,
+     "0.1": 0.08039097967959556,
+     "0.2": 0.10089722695924437
+    },
+    "t3_0.95": {
+     "0": 0.08678065623306482,
+     "0.1": 0.09652687169670303,
+     "0.2": 0.1211490856320549
+    },
+    "t3_0.975": {
+     "0": 0.11735322080512792,
+     "0.1": 0.13053299870686386,
+     "0.2": 0.16382954466644029
+    }
+   }
+  }
+ },
+ "near_pairs": [
+  [
+   "S",
+   "V4e1.6"
+  ],
+  [
+   "I1.33+I1.78",
+   "D3_0.2"
+  ],
+  [
+   "I2.37+D1_0.2+D3_0.2",
+   "I0.75"
+  ],
+  [
+   "I0.237+I0.316+I1.78+V4e0.8",
+   "D3_0.05"
+  ],
+  [
+   "W+S+I1.78+V1e0.8+V4e0.8",
+   "I0.75"
+  ],
+  [
+   "I0.75+I1.33+I1.78+V1e0.4+D2_0.05+D3_0.05",
+   "W"
+  ],
+  [
+   "W+I1.33",
+   "I1.78"
+  ],
+  [
+   "M+I0.75+V1e0.8",
+   "W"
+  ],
+  [
+   "I0.237+I0.316+M+S",
+   "V1e0.4"
+  ],
+  [
+   "S+I1.33+I1.78+V1e0.4+V1e0.8",
+   "I0.237"
+  ],
+  [
+   "W+I0.237+S+D1_0.05+D2_0.05+D3_0.05",
+   "V1e0.4"
+  ],
+  [
+   "W+I2.37",
+   "I0.316"
+  ],
+  [
+   "S+V1e0.4+V4e0.8",
+   "V1e0.8"
+  ],
+  [
+   "W+I0.237+I2.37+D1_0.05",
+   "I1.33"
+  ],
+  [
+   "I0.237+I0.316+M+D3_0.2+D2_0.05",
+   "V4e0.8"
+  ],
+  [
+   "I0.237+I0.316+M+I0.75+S+V1e0.4",
+   "I2.37"
+  ],
+  [
+   "I0.316+V4e0.8",
+   "I0.237"
+  ],
+  [
+   "W+V1e0.4+D1_0.05",
+   "V1e0.8"
+  ],
+  [
+   "M+S+I1.33+V1e0.4",
+   "I0.316"
+  ],
+  [
+   "I1.78+I2.37+D1_0.05+D2_0.05+D3_0.05",
+   "W"
+  ],
+  [
+   "S+I1.33+I1.78+I2.37+V1e0.4+V4e0.8",
+   "V1e0.8"
+  ],
+  [
+   "S+I1.33+I1.78+I2.37+V4e0.8",
+   "V1e0.4"
+  ],
+  [
+   "W+I0.237+I1.78+I2.37+D1_0.05+D2_0.05",
+   "I0.75"
+  ],
+  [
+   "I0.237+I0.316",
+   "M"
+  ],
+  [
+   "I1.78+I2.37+V1e0.8+D1_0.05",
+   "V1e1.6"
+  ],
+  [
+   "W+I0.237+I2.37+D1_0.05+D2_0.05",
+   "V1e1.6"
+  ],
+  [
+   "W+I0.316+I1.78+I2.37+V4e1.6+D2_0.05",
+   "I0.237"
+  ],
+  [
+   "I1.78+I2.37+V1e0.8+V4e1.6",
+   "W"
+  ],
+  [
+   "I0.237+V1e0.4+V1e0.8+V4e0.8+D1_0.05",
+   "D2_0.2"
+  ],
+  [
+   "I0.237+I1.33+V1e0.8+V1e1.6+D3_0.2+D1_0.05",
+   "V4e1.6"
+  ],
+  [
+   "I0.316+S+I1.33",
+   "I0.237"
+  ]
+ ],
+ "inputs": {
+  "design": "configs/b1/design.json",
+  "design_sha256": "2a72d2b76d1369f32f443cd7d42be82bd7e4a0d5e1be504aab36935143867c0f",
+  "b0_ci": "results/b0/stage_b/ci.csv",
+  "b0_ci_sha256": "57c7d4e25667d48ee38f7bde4edb6a30cf6273e54515053ae21c1820a7f3f4a2",
+  "sd": [
+   "Qj=0.01447:1",
+   "Pp=0.01447:1",
+   "S=0.01447:1"
+  ],
+  "rho": 1.0,
+  "var_task": 0.0
+ },
+ "note": "computed before any B1 data from design.json and B0's ci.csv only; the per-run SDs are the trial job's and the gate cell's per-seed curves' numbers"
+}

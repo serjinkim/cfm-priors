@@ -1,0 +1,7 @@
+run,block,seed,onset,last,n_points,curriculum_interval,full_context_step,after_full_context,nearest_transition,distance_to_nearest_transition,recovered_by_end,train_steps
+M_add_S/a0/traj/seed0,b3,0,200000,200000,1,500,23000,true,23000,177000,true,220000
+M_add_S/a0.1/traj/seed0,b3,0,32500,32500,1,500,23000,true,23000,9500,true,220000
+M_add_S/a0.1/traj/seed1,b3,1,170000,170000,1,500,23000,true,23000,147000,true,220000
+W_add_S/a0.25/traj/seed0,b3,0,32500,32500,1,500,23000,true,23000,9500,true,220000
+p10_ref_k1_S/seed0,b3_ref,0,157500,165000,4,500,23000,true,23000,134500,true,220000
+p10_ref_k1_S/seed2,b3_ref,2,97500,120000,10,500,23000,true,23000,74500,true,220000

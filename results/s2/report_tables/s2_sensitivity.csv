@@ -1,0 +1,15 @@
+quantity,main,sensitivity
+excluded runs,,S/seed16; W+I0.75+I1.33+I1.78+V1e0.4+D2_0.05+D3_0.05/seed15
+excluded pairs,,none
+pairs analysed,18,18
+"H2 p (seed-replicate t, deciding)",0.0002455940737367156,0.0002483555011438936
+"H2 p (joint bootstrap, descriptive)",0.0004997501249375312,0.0004997501249375312
+"H3 b_K (seed-replicate t: mean of per-seed fits, deciding)",0.029046638587395122,0.028929728965746082
+"H3 p (seed-replicate t, deciding)",4.1384090646713725e-07,3.6841180885637175e-07
+"H3 b_K (joint bootstrap, descriptive)",0.02904663858739513,0.02866079810016406
+"H3 p (joint bootstrap, descriptive)",0.0004997501249375312,0.0004997501249375312
+H3 identified,True,True
+H3 coverage rule met (re-applied),True,True
+pairs in H3's fit over design pairs,18,18 of 18
+Holm p H2,0.0002455940737367156,0.0002483555011438936
+Holm p H3,8.276818129342745e-07,7.368236177127435e-07

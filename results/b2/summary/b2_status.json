@@ -1,0 +1,624 @@
+{
+ "git": {
+  "commit": "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e",
+  "dirty": false,
+  "allow_dirty": false
+ },
+ "configs": "configs/b2",
+ "rule_registered": true,
+ "pairs": [
+  {
+   "S": [
+    "W"
+   ],
+   "j": "S",
+   "K": 1,
+   "role": "anchor",
+   "label_err": 0.01582479,
+   "U_j": 0.1168251,
+   "R_Qj_fj": 0.02641181,
+   "point_measurable": true,
+   "quantile": null,
+   "target_label_err": null
+  },
+  {
+   "S": [
+    "M"
+   ],
+   "j": "S",
+   "K": 1,
+   "role": "anchor",
+   "label_err": 0.1715003,
+   "U_j": 0.009488627,
+   "R_Qj_fj": 0.02641181,
+   "point_measurable": true,
+   "quantile": null,
+   "target_label_err": null
+  },
+  {
+   "S": [
+    "D2_0.05"
+   ],
+   "j": "V4e1.6",
+   "K": 1,
+   "role": "label_err_q",
+   "label_err": 0.04310798,
+   "U_j": 0.07772421,
+   "R_Qj_fj": 0.02269523,
+   "point_measurable": true,
+   "quantile": 0.25,
+   "target_label_err": 0.0431279225
+  },
+  {
+   "S": [
+    "D2_0.05"
+   ],
+   "j": "D1_0.2",
+   "K": 1,
+   "role": "label_err_q",
+   "label_err": 0.07840565,
+   "U_j": 0.0816172,
+   "R_Qj_fj": 0.02036052,
+   "point_measurable": true,
+   "quantile": 0.5,
+   "target_label_err": 0.07838633
+  },
+  {
+   "S": [
+    "D2_0.2"
+   ],
+   "j": "V1e1.6",
+   "K": 1,
+   "role": "label_err_q",
+   "label_err": 0.1370926,
+   "U_j": 0.01841286,
+   "R_Qj_fj": 0.02519499,
+   "point_measurable": true,
+   "quantile": 0.75,
+   "target_label_err": 0.1370926
+  },
+  {
+   "S": [
+    "I0.75"
+   ],
+   "j": "D3_0.2",
+   "K": 1,
+   "role": "label_err_q",
+   "label_err": 0.2123267,
+   "U_j": 0.007765924,
+   "R_Qj_fj": 0.02004713,
+   "point_measurable": true,
+   "quantile": 0.95,
+   "target_label_err": 0.212357245
+  }
+ ],
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "written_at": "2026-11-30T21:36:23-05:00",
+ "final": true,
+ "deadline": {
+  "cutoff": "2026-12-01T12:00:00-05:00",
+  "n_expected": 54,
+  "missing": [],
+  "failed_checks": [],
+  "incomplete": [],
+  "late": [],
+  "confirmatory": true,
+  "rule": "H4 is confirmatory only if every registered B2 run finished its step budget and passed the run checks by Dec 1, 2026, 12:00 EST",
+  "training_commits": [
+   "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+  ],
+  "training_code_same": true
+ },
+ "runs": [
+  {
+   "run": "b2/W_add_S/rep/seed0",
+   "complete": true,
+   "finished_at": "2026-11-27T21:32:37-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/W_add_S/rep/seed1",
+   "complete": true,
+   "finished_at": "2026-11-27T21:32:37-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/W_add_S/rep/seed2",
+   "complete": true,
+   "finished_at": "2026-11-27T21:32:37-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/W_add_S/acc/seed0",
+   "complete": true,
+   "finished_at": "2026-11-27T22:22:55-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/W_add_S/acc/seed1",
+   "complete": true,
+   "finished_at": "2026-11-28T19:10:00-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e",
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/W_add_S/acc/seed2",
+   "complete": true,
+   "finished_at": "2026-11-28T19:10:00-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e",
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/W_add_S/orc/seed0",
+   "complete": true,
+   "finished_at": "2026-11-28T19:10:00-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e",
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/W_add_S/orc/seed1",
+   "complete": true,
+   "finished_at": "2026-11-28T19:10:01-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e",
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/W_add_S/orc/seed2",
+   "complete": true,
+   "finished_at": "2026-11-28T02:17:51-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/M_add_S/rep/seed0",
+   "complete": true,
+   "finished_at": "2026-11-28T01:27:42-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/M_add_S/rep/seed1",
+   "complete": true,
+   "finished_at": "2026-11-28T01:27:41-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/M_add_S/rep/seed2",
+   "complete": true,
+   "finished_at": "2026-11-28T01:27:41-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/M_add_S/acc/seed0",
+   "complete": true,
+   "finished_at": "2026-11-28T19:38:44-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e",
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/M_add_S/acc/seed1",
+   "complete": true,
+   "finished_at": "2026-11-28T19:38:44-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e",
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/M_add_S/acc/seed2",
+   "complete": true,
+   "finished_at": "2026-11-28T19:37:20-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e",
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/M_add_S/orc/seed0",
+   "complete": true,
+   "finished_at": "2026-11-28T19:38:44-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e",
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/M_add_S/orc/seed1",
+   "complete": true,
+   "finished_at": "2026-11-28T07:04:42-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/M_add_S/orc/seed2",
+   "complete": true,
+   "finished_at": "2026-11-28T07:04:42-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.05_add_V4e1.6/rep/seed0",
+   "complete": true,
+   "finished_at": "2026-11-28T05:24:03-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.05_add_V4e1.6/rep/seed1",
+   "complete": true,
+   "finished_at": "2026-11-28T05:24:05-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.05_add_V4e1.6/rep/seed2",
+   "complete": true,
+   "finished_at": "2026-11-28T09:33:47-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.05_add_V4e1.6/acc/seed0",
+   "complete": true,
+   "finished_at": "2026-11-28T12:04:38-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.05_add_V4e1.6/acc/seed1",
+   "complete": true,
+   "finished_at": "2026-11-28T12:04:36-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.05_add_V4e1.6/acc/seed2",
+   "complete": true,
+   "finished_at": "2026-11-28T12:04:38-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.05_add_V4e1.6/orc/seed0",
+   "complete": true,
+   "finished_at": "2026-11-28T12:40:18-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.05_add_V4e1.6/orc/seed1",
+   "complete": true,
+   "finished_at": "2026-11-28T12:39:54-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.05_add_V4e1.6/orc/seed2",
+   "complete": true,
+   "finished_at": "2026-11-28T12:40:18-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.05_add_D1_0.2/rep/seed0",
+   "complete": true,
+   "finished_at": "2026-11-28T10:09:48-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.05_add_D1_0.2/rep/seed1",
+   "complete": true,
+   "finished_at": "2026-11-28T15:09:24-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.05_add_D1_0.2/rep/seed2",
+   "complete": true,
+   "finished_at": "2026-11-28T15:09:20-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.05_add_D1_0.2/acc/seed0",
+   "complete": true,
+   "finished_at": "2026-11-28T16:49:35-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.05_add_D1_0.2/acc/seed1",
+   "complete": true,
+   "finished_at": "2026-11-28T16:49:35-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.05_add_D1_0.2/acc/seed2",
+   "complete": true,
+   "finished_at": "2026-11-29T07:15:42-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e",
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.05_add_D1_0.2/orc/seed0",
+   "complete": true,
+   "finished_at": "2026-11-29T07:15:43-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e",
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.05_add_D1_0.2/orc/seed1",
+   "complete": true,
+   "finished_at": "2026-11-29T07:15:43-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e",
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.05_add_D1_0.2/orc/seed2",
+   "complete": true,
+   "finished_at": "2026-11-29T07:15:42-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e",
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.2_add_V1e1.6/rep/seed0",
+   "complete": true,
+   "finished_at": "2026-11-28T19:54:52-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.2_add_V1e1.6/rep/seed1",
+   "complete": true,
+   "finished_at": "2026-11-28T19:54:52-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.2_add_V1e1.6/rep/seed2",
+   "complete": true,
+   "finished_at": "2026-11-28T19:54:48-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.2_add_V1e1.6/acc/seed0",
+   "complete": true,
+   "finished_at": "2026-11-28T20:44:58-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.2_add_V1e1.6/acc/seed1",
+   "complete": true,
+   "finished_at": "2026-11-29T07:18:19-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e",
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.2_add_V1e1.6/acc/seed2",
+   "complete": true,
+   "finished_at": "2026-11-29T07:18:19-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e",
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.2_add_V1e1.6/orc/seed0",
+   "complete": true,
+   "finished_at": "2026-11-29T07:18:20-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e",
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.2_add_V1e1.6/orc/seed1",
+   "complete": true,
+   "finished_at": "2026-11-29T07:18:20-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e",
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/D2_0.2_add_V1e1.6/orc/seed2",
+   "complete": true,
+   "finished_at": "2026-11-29T00:41:23-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/I0.75_add_D3_0.2/rep/seed0",
+   "complete": true,
+   "finished_at": "2026-11-28T23:50:01-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/I0.75_add_D3_0.2/rep/seed1",
+   "complete": true,
+   "finished_at": "2026-11-28T23:49:59-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/I0.75_add_D3_0.2/rep/seed2",
+   "complete": true,
+   "finished_at": "2026-11-28T23:50:01-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/I0.75_add_D3_0.2/acc/seed0",
+   "complete": true,
+   "finished_at": "2026-11-29T07:44:58-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e",
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/I0.75_add_D3_0.2/acc/seed1",
+   "complete": true,
+   "finished_at": "2026-11-29T07:44:58-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e",
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/I0.75_add_D3_0.2/acc/seed2",
+   "complete": true,
+   "finished_at": "2026-11-29T07:44:58-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e",
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/I0.75_add_D3_0.2/orc/seed0",
+   "complete": true,
+   "finished_at": "2026-11-29T07:44:59-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e",
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/I0.75_add_D3_0.2/orc/seed1",
+   "complete": true,
+   "finished_at": "2026-11-29T05:36:39-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  },
+  {
+   "run": "b2/I0.75_add_D3_0.2/orc/seed2",
+   "complete": true,
+   "finished_at": "2026-11-29T05:36:39-05:00",
+   "finished_at_source": "eval_summary.json mtime",
+   "commits": [
+    "bc6fe8080ef7c8b7eeaa8b9387fff77656edd65e"
+   ]
+  }
+ ]
+}

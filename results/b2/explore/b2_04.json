@@ -1,0 +1,116 @@
+{
+ "id": "B2-04",
+ "question": "Is raw acc - orc non-zero across pairs?",
+ "family": "F-B2",
+ "estimand": "mean over the 6 pairs of raw_acc_minus_orc / R(f_j) on Q_j",
+ "r_units": true,
+ "main": {
+  "n": 6,
+  "values": [
+   0.08322711470305182,
+   0.06113286894807855,
+   0.0043020511164858135,
+   0.047895306617498065,
+   0.029943085537712685,
+   -0.34141176433040815
+  ],
+  "null": 0.0,
+  "estimate": -0.019151889567930198,
+  "effect": -0.019151889567930198,
+  "median": 0.03891919607760538,
+  "df": null,
+  "interval": {
+   "lo": null,
+   "hi": null,
+   "kind": "none (exact sign-flip p)",
+   "level": null
+  },
+  "p": 1.0,
+  "p_floor": 0.03125,
+  "range": [
+   -0.34141176433040815,
+   0.08322711470305182
+  ],
+  "leave_one_out_range": [
+   -0.03962769042212661,
+   0.04530008538456539
+  ],
+  "clusters": [
+   "D2_0.05+D1_0.2",
+   "D2_0.05+V4e1.6",
+   "D2_0.2+V1e1.6",
+   "I0.75+D3_0.2",
+   "M+S",
+   "W+S"
+  ],
+  "mean_anchors": -0.15573433939634773,
+  "mean_quantile_pairs": 0.04913933534627857,
+  "q": 1.0,
+  "q_BY": 1.0
+ },
+ "b": {
+  "n": 6,
+  "values": [
+   0.09457920875466234,
+   0.06113286894807855,
+   0.04659629610051206,
+   0.03988838454592292,
+   0.029943085537712685,
+   0.03905577123465392
+  ],
+  "null": 0.0,
+  "estimate": 0.051865935853590416,
+  "effect": 0.051865935853590416,
+  "median": 0.043242340323217485,
+  "df": null,
+  "interval": {
+   "lo": null,
+   "hi": null,
+   "kind": "none (exact sign-flip p)",
+   "level": null
+  },
+  "p": 0.03125,
+  "p_floor": 0.03125,
+  "range": [
+   0.029943085537712685,
+   0.09457920875466234
+  ],
+  "leave_one_out_range": [
+   0.04332328127337603,
+   0.05625050591676596
+  ],
+  "clusters": [
+   "D2_0.05+D1_0.2",
+   "D2_0.05+V4e1.6",
+   "D2_0.2+V1e1.6",
+   "I0.75+D3_0.2",
+   "M+S",
+   "W+S"
+  ],
+  "mean_anchors": 0.0344994283861833,
+  "mean_quantile_pairs": 0.06054918958729397,
+  "q": 0.041666666666666664,
+  "q_BY": 0.08680555555555554
+ },
+ "diff": 0.07101782542152062,
+ "strength": "no evidence",
+ "checks": {
+  "n_clusters": 6,
+  "cap_fewer_than_4": false,
+  "all_clusters_same_sign": false,
+  "b_same_sign": false,
+  "b_interval_excludes_null": null,
+  "b_q_below_0_05": true
+ },
+ "excluded_runs": [
+  "D2_0.05_add_D1_0.2/acc/seed2",
+  "D2_0.2_add_V1e1.6/orc/seed1",
+  "I0.75_add_D3_0.2/acc/seed2",
+  "W_add_S/acc/seed1",
+  "W_add_S/orc/seed0"
+ ],
+ "added_after_results": false,
+ "seen_before_plan": true,
+ "label": "[descriptive, exploratory]",
+ "note": null
+}

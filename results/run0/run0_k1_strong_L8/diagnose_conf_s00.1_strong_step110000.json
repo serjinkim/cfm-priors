@@ -1,0 +1,257 @@
+{
+ "exploratory": "not part of the go/no-go",
+ "runs": "run0_k1_strong_L8",
+ "evalset": "conf_s00.1_strong",
+ "step": 110000,
+ "alpha": 1.0,
+ "n_tasks": 20000,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "standard_readout_from": {
+  "seed0": "curve predictions",
+  "seed1": "curve predictions",
+  "seed2": "curve predictions"
+ },
+ "vif_quantiles_5_50_95": [
+  2.2428018756884347,
+  6.150664223973945,
+  17.677507202888734
+ ],
+ "overall": {
+  "group": "all",
+  "n_tasks": 20000,
+  "R_bayes": 0.0264118111417287,
+  "R_ols": 0.03915359907549398,
+  "bayes_over_ols": 0.6745691779394989,
+  "R_net_standard": 0.02769020537785973,
+  "ratio_standard": 1.0484023692760418,
+  "net_over_ols_standard": 0.7072199243923625,
+  "ratio_standard_per_seed": [
+   1.0410597259146348,
+   1.064098891639739,
+   1.040048490273756
+  ],
+  "R_net_residual_radius": 0.027841636682353822,
+  "ratio_residual_radius": 1.0541358384304855,
+  "net_over_ols_residual_radius": 0.711087545966617,
+  "ratio_residual_radius_per_seed": [
+   1.045211746840128,
+   1.079662664893337,
+   1.0375331035579871
+  ]
+ },
+ "by_n": [
+  {
+   "group": "n 10-24",
+   "n_tasks": 3280,
+   "R_bayes": 0.0648265465528623,
+   "R_ols": 0.12644511294854735,
+   "bayes_over_ols": 0.5126852674744441,
+   "R_net_standard": 0.0667309279518429,
+   "ratio_standard": 1.0293765671664723,
+   "net_over_ols_standard": 0.527746200669668,
+   "ratio_standard_per_seed": [
+    1.0265059165722916,
+    1.0413185892221595,
+    1.0203051957049685
+   ],
+   "R_net_residual_radius": 0.06727566689282076,
+   "ratio_residual_radius": 1.0377795898469055,
+   "net_over_ols_residual_radius": 0.5320543066001797,
+   "ratio_residual_radius_per_seed": [
+    1.0297100046853267,
+    1.06357617264368,
+    1.020052592211705
+   ]
+  },
+  {
+   "group": "n 25-49",
+   "n_tasks": 5438,
+   "R_bayes": 0.029344027364304293,
+   "R_ols": 0.0362354561240385,
+   "bayes_over_ols": 0.8098153163535741,
+   "R_net_standard": 0.030730493500154835,
+   "ratio_standard": 1.0472486655849127,
+   "net_over_ols_standard": 0.8480780094215045,
+   "ratio_standard_per_seed": [
+    1.0402344251961988,
+    1.0649469254880914,
+    1.0365646460704445
+   ],
+   "R_net_residual_radius": 0.0307774017829179,
+   "ratio_residual_radius": 1.0488472288012258,
+   "net_over_ols_residual_radius": 0.8493725503982343,
+   "ratio_residual_radius_per_seed": [
+    1.042019336605682,
+    1.0711256470000237,
+    1.0333967027979678
+   ]
+  },
+  {
+   "group": "n 50-74",
+   "n_tasks": 5575,
+   "R_bayes": 0.016315870506700227,
+   "R_ols": 0.018133280949198756,
+   "bayes_over_ols": 0.899774869887579,
+   "R_net_standard": 0.017382543807019833,
+   "ratio_standard": 1.0653764259701357,
+   "net_over_ols_standard": 0.9585989350585727,
+   "ratio_standard_per_seed": [
+    1.0519963185734909,
+    1.0813753887043518,
+    1.0627575706325627
+   ],
+   "R_net_residual_radius": 0.017415793193244444,
+   "ratio_residual_radius": 1.0674142814563603,
+   "net_over_ols_residual_radius": 0.9604325462135402,
+   "ratio_residual_radius_per_seed": [
+    1.0557773937954367,
+    1.0888998574675994,
+    1.0575655931060453
+   ]
+  },
+  {
+   "group": "n 75-100",
+   "n_tasks": 5707,
+   "R_bayes": 0.01140202405103297,
+   "R_ols": 0.012299029147422426,
+   "bayes_over_ols": 0.9270669997088797,
+   "R_net_standard": 0.012424488960429707,
+   "ratio_standard": 1.0896739828665865,
+   "net_over_ols_standard": 1.0102007899569516,
+   "ratio_standard_per_seed": [
+    1.0753526128403397,
+    1.1123073559576515,
+    1.0813619798017633
+   ],
+   "R_net_residual_radius": 0.012564918221618895,
+   "ratio_residual_radius": 1.1019901523958435,
+   "net_over_ols_residual_radius": 1.0216187042903457,
+   "ratio_residual_radius_per_seed": [
+    1.088925490802422,
+    1.1402506192222035,
+    1.0767943471629093
+   ]
+  }
+ ],
+ "by_vif": [
+  {
+   "group": "VIF 1-2",
+   "n_tasks": 638,
+   "R_bayes": 0.022794338281832496,
+   "R_ols": 0.024067729090927015,
+   "bayes_over_ols": 0.9470913602075337,
+   "R_net_standard": 0.023920401445835814,
+   "ratio_standard": 1.0494010025682918,
+   "net_over_ols_standard": 0.993878622925553,
+   "ratio_standard_per_seed": [
+    1.0492961105437875,
+    1.0606292992834325,
+    1.0382775978776535
+   ],
+   "R_net_residual_radius": 0.023902702868904845,
+   "ratio_residual_radius": 1.0486245563862557,
+   "net_over_ols_residual_radius": 0.9931432574548805,
+   "ratio_residual_radius_per_seed": [
+    1.04731140022955,
+    1.0610695575860867,
+    1.037492711343132
+   ]
+  },
+  {
+   "group": "VIF 2-5",
+   "n_tasks": 6763,
+   "R_bayes": 0.023325592044308643,
+   "R_ols": 0.02635303401174002,
+   "bayes_over_ols": 0.8851197943249084,
+   "R_net_standard": 0.024156935204461407,
+   "ratio_standard": 1.0356408171151055,
+   "net_over_ols_standard": 0.9166661870394023,
+   "ratio_standard_per_seed": [
+    1.027354889722719,
+    1.0453989884923471,
+    1.034168573130251
+   ],
+   "R_net_residual_radius": 0.02439141306578656,
+   "ratio_residual_radius": 1.045693203390221,
+   "net_over_ols_residual_radius": 0.9255637531117071,
+   "ratio_residual_radius_per_seed": [
+    1.0302564255332711,
+    1.0732394270255996,
+    1.0335837576117917
+   ]
+  },
+  {
+   "group": "VIF 5-10",
+   "n_tasks": 8142,
+   "R_bayes": 0.024617420719108864,
+   "R_ols": 0.032823669432818094,
+   "bayes_over_ols": 0.7499899049828849,
+   "R_net_standard": 0.025782601141756383,
+   "ratio_standard": 1.047331539560644,
+   "net_over_ols_standard": 0.7854880818406659,
+   "ratio_standard_per_seed": [
+    1.047319444349544,
+    1.057145749897238,
+    1.0375294244351518
+   ],
+   "R_net_residual_radius": 0.02588963827735426,
+   "ratio_residual_radius": 1.0516795635400527,
+   "net_over_ols_residual_radius": 0.788749055931846,
+   "ratio_residual_radius_per_seed": [
+    1.0526095527248573,
+    1.0664865277327353,
+    1.0359426101625664
+   ]
+  },
+  {
+   "group": "VIF 10-20",
+   "n_tasks": 3762,
+   "R_bayes": 0.030269553342815923,
+   "R_ols": 0.04999130513233831,
+   "bayes_over_ols": 0.6054963610709014,
+   "R_net_standard": 0.032320272721688754,
+   "ratio_standard": 1.0677485840523493,
+   "net_over_ols_standard": 0.646517882182305,
+   "ratio_standard_per_seed": [
+    1.0461029292836852,
+    1.1048739683817606,
+    1.0522688544916015
+   ],
+   "R_net_residual_radius": 0.03242536889142137,
+   "ratio_residual_radius": 1.0712205933199572,
+   "net_over_ols_residual_radius": 0.6486201711594461,
+   "ratio_residual_radius_per_seed": [
+    1.048247683750032,
+    1.1189854524851996,
+    1.046428643724639
+   ]
+  },
+  {
+   "group": "VIF 20-inf",
+   "n_tasks": 695,
+   "R_bayes": 0.05990411056755056,
+   "R_ols": 0.19305553222821398,
+   "bayes_over_ols": 0.31029471093704253,
+   "R_net_standard": 0.06281832254936008,
+   "ratio_standard": 1.0486479467635752,
+   "net_over_ols_standard": 0.32538991151572677,
+   "ratio_standard_per_seed": [
+    1.0461809651127358,
+    1.0581136738427257,
+    1.041649201335265
+   ],
+   "R_net_residual_radius": 0.0630877842144677,
+   "ratio_residual_radius": 1.0531461633726635,
+   "net_over_ols_residual_radius": 0.326785684338176,
+   "ratio_residual_radius_per_seed": [
+    1.0572258582638794,
+    1.0663748050114406,
+    1.03583782684267
+   ]
+  }
+ ]
+}

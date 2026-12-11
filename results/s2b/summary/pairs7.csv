@@ -1,0 +1,8 @@
+S,j,K,block,near
+W+I0.237,I2.37,2,s2b,False
+I0.237+I0.316+M,I2.37,3,s2b,False
+I0.237+I0.316+D2_0.05+D3_0.05,I1.78,4,s2b,False
+W+D1_0.05+D2_0.05,I1.78,3,s2b,False
+I0.316+V1e1.6,V4e1.6,2,s2b,False
+W+I1.78+I2.37,D2_0.05,3,s2b,False
+W+V1e1.6,I2.37,2,s2b,False

@@ -1,0 +1,31 @@
+quantity,value
+study,s2
+pre-registration,tag s2-v1
+analysis commit,d4ca8ed5ecfc872c36297760d62e6d9990767078
+analysis tree dirty,False
+--allow-dirty,False
+--testing-dirty-ok (a test device),False
+runs root,$CPFN_DATA/s2/registered_root/s2_main
+run names,s2_main/<prior>
+chosen setting,C2
+training keys of the choice,learning_rate 0.0003
+choice file SHA-256,b3bd1295aefdf253c3aab75912326384c7f69d9360c32498c9900a29b82ce64e
+registered subset,True
+subset SHA-256,760f2c66fb017d488eae331ccb5af546a3b63783415159da03aac3729b962835
+design.json SHA-256,cd24a14dfa3755decec07f1420db462c7b07ee53ba4192dff5fbc7ffe6731f32
+B0 ci.csv SHA-256,57c7d4e25667d48ee38f7bde4edb6a30cf6273e54515053ae21c1820a7f3f4a2
+training commits,3b59c7b1a3d1e75db1d12674cfb8247d7ff7c2f5
+runs,384
+runs by part,part_a 192; part_b 192
+seeds per prior,10; 11; 12; 13; 14; 15; 16; 17
+pairs analysed,18
+pairs skipped,0
+network outcome,tail3
+tail steps,105000; 107500; 109375
+rule 1.4: the five points before the final one,97500; 100000; 102500; 105000; 107500
+bootstrap resamples,2000
+bootstrap seed,0
+seed mode,independent
+CI kind,corrected
+stated time,2026-12-03T15:00:00-05:00
+unstable runs (rule 1.4),W+I0.75+I1.33+I1.78+V1e0.4+D2_0.05+D3_0.05/seed15; S/seed16

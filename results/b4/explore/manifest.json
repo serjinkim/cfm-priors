@@ -1,0 +1,127 @@
+{
+ "block": "b4",
+ "tool": "scripts/explore_b4.py",
+ "ids": [
+  "B4-01",
+  "B4-02",
+  "B4-03",
+  "B4-04",
+  "B4-05",
+  "B4-06"
+ ],
+ "label": "[descriptive, exploratory]",
+ "git": {
+  "commit": "18030fa171b709cd7d7c3c5c4b18b4c9c24b5cfd",
+  "dirty": false,
+  "allow_dirty": false
+ },
+ "inputs": [
+  {
+   "path": "b4_item9_runs.csv",
+   "sha256": "194a28507b4c311d587c9ceac9d6721e84ef5a47fb2cbfefdfb442905d59af14"
+  },
+  {
+   "path": "b4_item9_by_arch.csv",
+   "sha256": "14f1e28e9b9281293a4bf322f7664d774309f0e93d8747046057adceed657233"
+  },
+  {
+   "path": "b4_readout.json",
+   "sha256": "6b4d1945f9d0c307a271de59a58fab9d7b0a8200d12fcfd756703914d98cbb92"
+  }
+ ],
+ "n_boot": null,
+ "stream": null,
+ "seed": null,
+ "inference": "seed-t on 2 df per (architecture, pair) at budget S (section 2.1, B4 row)",
+ "families": {
+  "F-B4": [
+   "B4-01 (6 cells)",
+   "B4-02 (6 cells)",
+   "B4-03 (6 cells)",
+   "B4-04 (6 cells)"
+  ]
+ },
+ "bayes_references": {
+  "W+S": {
+   "S/f_Pp": 0.02710660292146479,
+   "W/f_Pp": 0.007970718913637001,
+   "W/f_P": 0.007631414127536897,
+   "S/f_q": 0.026411811141728803,
+   "S/f_P": 0.14331386590954728,
+   "W/f_q": 0.007631414127536887
+  },
+  "M+S": {
+   "S/f_Pp": 0.027130908349579454,
+   "M/f_Pp": 0.020361140192497216,
+   "M/f_P": 0.019727382763690172,
+   "S/f_q": 0.026411811141728803,
+   "S/f_P": 0.03614740208497949,
+   "M/f_q": 0.019727382763690102
+  }
+ },
+ "bayes_references_max_rel_disagreement": 6.911605115118981e-15,
+ "excluded_in_b": {},
+ "excluded_note": "(b) drops collapsed and unstable runs; B4's only one is an lr-sweep run outside these cells (lr/L4_w256_lr0.003/seed0), so (b) = main here",
+ "outputs": [
+  {
+   "file": "b4_01.json",
+   "bytes": 10004,
+   "sha256": "b4c3bc2fbe143d4320fed84f541834919416b5ee68fa11826ddc005dc8aed7b5",
+   "role": "exploratory"
+  },
+  {
+   "file": "b4_02.json",
+   "bytes": 10138,
+   "sha256": "9d892577b23a022b861235a46e1c0794bc1cb83abdf535d2abf8f53baba7b9e6",
+   "role": "exploratory"
+  },
+  {
+   "file": "b4_03.json",
+   "bytes": 9532,
+   "sha256": "aea8211f30686f49c69f20aa375a772bcef7b47dc013d2c95e90c9841f306352",
+   "role": "exploratory"
+  },
+  {
+   "file": "b4_04.json",
+   "bytes": 9550,
+   "sha256": "a495ec487ad6436a1f6406a4c7b199058196ca7a9a89a501bb1f87693d9559e1",
+   "role": "exploratory"
+  },
+  {
+   "file": "b4_05.csv",
+   "bytes": 6162,
+   "sha256": "d3c41604714c2eecac86a16e8dce9e59887542ae7f21dbb800675667b728db9e",
+   "role": "exploratory"
+  },
+  {
+   "file": "b4_05.json",
+   "bytes": 13220,
+   "sha256": "3d803edd1926105ee709dd100750c481a3f447c0feb1d64318abc8ec7fb31046",
+   "role": "exploratory"
+  },
+  {
+   "file": "b4_06.json",
+   "bytes": 1622,
+   "sha256": "a3b6421cbdc81263a0754cfb0fba0912a851df6d4c9360a642ebf09c3d916943",
+   "role": "exploratory"
+  },
+  {
+   "file": "b4_by_arch.pdf",
+   "bytes": 26621,
+   "sha256": "ba8accda48bff027f72483d9def7f6d3259eeb97aecdb8febe90fe641a227f0e",
+   "role": "exploratory"
+  },
+  {
+   "file": "b4_runs_long.csv",
+   "bytes": 25881,
+   "sha256": "c34bb9dd30727b839147f2130947631f067e263139b4c33c09d56dad22a973fd",
+   "role": "exploratory"
+  },
+  {
+   "file": "b4_tests.csv",
+   "bytes": 10927,
+   "sha256": "2d2b1097a4efd798b58720b0cc5550b67cc674b047c4fa53f5a6747e7b53a7ee",
+   "role": "exploratory"
+  }
+ ]
+}

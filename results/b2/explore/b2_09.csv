@@ -1,0 +1,5 @@
+run,seed,onset,last,n_points,length_steps,sets,full_context_step,after_full_context,recovered_by_end,pair,arm,loss_jump_step,baseline_loss,peak_loss,context_points_at_jump
+D2_0.05_add_D1_0.2/acc/seed2,2,43750,43750,1,0,"[""fam_D1_0.2"", ""fam_D2_0.05""]",23000,True,True,D2_0.05+D1_0.2,acc,43200,0.49376517593860625,11.068155117034912,101
+D2_0.2_add_V1e1.6/orc/seed1,1,168750,171875,2,3125,"[""fam_D2_0.2"", ""fam_V1e1.6""]",23000,True,True,D2_0.2+V1e1.6,orc,167300,0.511723168194294,11.35823359489441,101
+I0.75_add_D3_0.2/acc/seed2,2,68750,84375,6,15625,"[""fam_D3_0.2"", ""fam_I0.75""]",23000,True,True,I0.75+D3_0.2,acc,65900,0.49599834099411966,10.132916555404663,101
+W_add_S/acc/seed1,1,31250,31250,1,0,"[""fam_S"", ""fam_W""]",23000,True,True,W+S,acc,29100,0.529672527462244,8.864491667747497,101

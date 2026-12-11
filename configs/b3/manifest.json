@@ -1,0 +1,92 @@
+{
+ "block": "b3",
+ "pairs": [
+  {
+   "S": [
+    "W"
+   ],
+   "j": "S",
+   "role": "anchor"
+  },
+  {
+   "S": [
+    "M"
+   ],
+   "j": "S",
+   "role": "anchor"
+  }
+ ],
+ "alphas": [
+  0.02,
+  0.05,
+  0.1,
+  0.25,
+  0.5
+ ],
+ "budgets": [
+  27500,
+  55000,
+  110000,
+  220000
+ ],
+ "trajectory": true,
+ "registered_generation": true,
+ "rule": "B3's registered design, with trajectory cells",
+ "S": 109375,
+ "seeds": [
+  0,
+  1
+ ],
+ "ref_seeds": [
+  0,
+  1,
+  2
+ ],
+ "git_commit": "5c379ee442ff591687b20136907b39280ca9f724",
+ "cells": [
+  "b3/W_add_S/a0.02/traj",
+  "b3/W_add_S/a0.05/traj",
+  "b3/W_add_S/a0.1/traj",
+  "b3/W_add_S/a0.25/traj",
+  "b3/W_add_S/a0.5/traj",
+  "b3/M_add_S/a0.02/traj",
+  "b3/M_add_S/a0.05/traj",
+  "b3/M_add_S/a0.1/traj",
+  "b3/M_add_S/a0.25/traj",
+  "b3/M_add_S/a0.5/traj",
+  "b3/W_add_S/a0/traj",
+  "b3/M_add_S/a0/traj"
+ ],
+ "alpha0_cells": [
+  "b3/W_add_S/a0/traj",
+  "b3/M_add_S/a0/traj"
+ ],
+ "ref": [
+  "b3/p10_ref_k1_S"
+ ],
+ "dilution": {
+  "role": "exploratory control, outside H3's analysis set and the Holm family",
+  "shares_match_K": [
+   2,
+   4,
+   6
+  ],
+  "parents": [
+   "W",
+   "M"
+  ],
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "cells": [
+   "b3/dilution/W_add_S/share1of3",
+   "b3/dilution/W_add_S/share1of5",
+   "b3/dilution/W_add_S/share1of7",
+   "b3/dilution/M_add_S/share1of3",
+   "b3/dilution/M_add_S/share1of5",
+   "b3/dilution/M_add_S/share1of7"
+  ]
+ }
+}

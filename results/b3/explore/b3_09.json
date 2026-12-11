@@ -1,0 +1,154 @@
+{
+ "id": "B3-09",
+ "question": "Is the dilution slope -1?",
+ "family": "F-B3",
+ "estimand": "the same slope, against -1",
+ "r_units": false,
+ "main": {
+  "n": 6,
+  "values": [
+   0.16121181000429421,
+   -2.1225711649868435,
+   -0.5552752246596954,
+   -0.7884524532802153,
+   -1.0926089175541336,
+   -1.2859107594223989
+  ],
+  "null": -1.0,
+  "estimate": -0.9472677849831653,
+  "effect": 0.05273221501683467,
+  "median": -0.9405306854171744,
+  "df": 5,
+  "interval": {
+   "lo": -1.7498972157761048,
+   "hi": -0.14463835419022597,
+   "kind": "t",
+   "level": 0.95
+  },
+  "p": 0.8725063213454981,
+  "se": 0.31223648267718296,
+  "t": 0.16888550167071217,
+  "clusters": [
+   "M/seed0",
+   "M/seed1",
+   "M/seed2",
+   "W/seed0",
+   "W/seed1",
+   "W/seed2"
+  ],
+  "q": 0.8725063213454981,
+  "q_BY": 1.0
+ },
+ "b": {
+  "n": 6,
+  "values": [
+   0.16121181000429421,
+   -0.9927669655872259,
+   -0.5552752246596954,
+   3.415416292967963,
+   -1.0926089175541336,
+   -1.2859107594223989
+  ],
+  "null": -1.0,
+  "estimate": -0.0583222940418661,
+  "effect": 0.9416777059581339,
+  "median": -0.7740210951234606,
+  "df": 5,
+  "interval": {
+   "lo": -1.9245438346682775,
+   "hi": 1.8078992465845451,
+   "kind": "t",
+   "level": 0.95
+  },
+  "p": 0.25122414133815013,
+  "se": 0.7259918804197307,
+  "t": 1.2970912366316065,
+  "clusters": [
+   "M/seed0",
+   "M/seed1",
+   "M/seed2",
+   "W/seed0",
+   "W/seed1",
+   "W/seed2"
+  ],
+  "q": 0.3768362120072252,
+  "q_BY": 1.0
+ },
+ "diff": 0.8889454909412993,
+ "strength": "no evidence",
+ "checks": {
+  "n_clusters": 6,
+  "cap_fewer_than_4": false,
+  "all_clusters_same_sign": false,
+  "b_same_sign": true,
+  "b_interval_excludes_null": false,
+  "b_q_below_0_05": false
+ },
+ "excluded_runs": [
+  "b3/M_add_S/a0.02/traj/seed1",
+  "b3/M_add_S/a0.1/traj/seed0",
+  "b3/M_add_S/a0.1/traj/seed1",
+  "b3/M_add_S/a0/traj/seed0",
+  "b3/W_add_S/a0.25/traj/seed0",
+  "b3/dilution/M_add_S/share1of7/seed1",
+  "b3/dilution/W_add_S/share1of7/seed0"
+ ],
+ "added_after_results": false,
+ "seen_before_plan": true,
+ "label": "[descriptive, exploratory]",
+ "note": null,
+ "inputs_per_cluster": {
+  "main": {
+   "M/seed0": {
+    "n_shares": 3,
+    "n_nonpositive": 0
+   },
+   "M/seed1": {
+    "n_shares": 3,
+    "n_nonpositive": 0
+   },
+   "M/seed2": {
+    "n_shares": 3,
+    "n_nonpositive": 0
+   },
+   "W/seed0": {
+    "n_shares": 3,
+    "n_nonpositive": 0
+   },
+   "W/seed1": {
+    "n_shares": 3,
+    "n_nonpositive": 0
+   },
+   "W/seed2": {
+    "n_shares": 3,
+    "n_nonpositive": 0
+   }
+  },
+  "b": {
+   "M/seed0": {
+    "n_shares": 3,
+    "n_nonpositive": 0
+   },
+   "M/seed1": {
+    "n_shares": 2,
+    "n_nonpositive": 0
+   },
+   "M/seed2": {
+    "n_shares": 3,
+    "n_nonpositive": 0
+   },
+   "W/seed0": {
+    "n_shares": 2,
+    "n_nonpositive": 0
+   },
+   "W/seed1": {
+    "n_shares": 3,
+    "n_nonpositive": 0
+   },
+   "W/seed2": {
+    "n_shares": 3,
+    "n_nonpositive": 0
+   }
+  }
+ }
+}

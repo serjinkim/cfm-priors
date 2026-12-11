@@ -1,0 +1,29 @@
+{
+ "script": "scripts/explore_collapse_probe.py",
+ "ids": [
+  "CL6",
+  "CL8"
+ ],
+ "command": "snapshots",
+ "args": {
+  "cmd": "snapshots",
+  "runs": "$CPFN_DATA/runs/b1",
+  "gate": "$CPFN_DATA/runs/run0_k1_strong_L8",
+  "out": "$CPFN_DATA/explore/cl6_snap",
+  "allow_dirty": false
+ },
+ "git": {
+  "commit": "e2e6337fceb80f6ca4417406873a98f7be224625",
+  "dirty": false,
+  "allow_dirty": false
+ },
+ "caption_prefix": "[descriptive, exploratory]",
+ "outputs": [
+  {
+   "path": "snapshot_stats.csv.gz",
+   "size": 1049708,
+   "sha256": "248089170fa745813dc8f2ff04faa87e58d59ce6b5f136928021b838c0424a17"
+  }
+ ],
+ "n_rows": 14256
+}

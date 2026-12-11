@@ -1,0 +1,100 @@
+{
+ "block": "b4",
+ "archs": {
+  "L2_w128": {
+   "n_layer": 2,
+   "n_embd": 128,
+   "n_head": 4
+  },
+  "L4_w128": {
+   "n_layer": 4,
+   "n_embd": 128,
+   "n_head": 4
+  },
+  "L4_w256": {
+   "n_layer": 4,
+   "n_embd": 256,
+   "n_head": 4
+  }
+ },
+ "lrs": [
+  0.0003,
+  0.001,
+  0.003
+ ],
+ "S": 109375,
+ "lr_seeds": [
+  0
+ ],
+ "lr_cells": [
+  "b4/lr/L2_w128_lr0.0003",
+  "b4/lr/L2_w128_lr0.001",
+  "b4/lr/L2_w128_lr0.003",
+  "b4/lr/L4_w128_lr0.0003",
+  "b4/lr/L4_w128_lr0.001",
+  "b4/lr/L4_w128_lr0.003",
+  "b4/lr/L4_w256_lr0.0003",
+  "b4/lr/L4_w256_lr0.001",
+  "b4/lr/L4_w256_lr0.003",
+  "b4/lr/L8_w128_lr0.0003",
+  "b4/lr/L8_w128_lr0.003"
+ ],
+ "l8_check_cells": [
+  "b4/lr/L8_w128_lr0.0003",
+  "b4/lr/L8_w128_lr0.003"
+ ],
+ "git_commit": "590f1186efb36376521383b8316075d4660ad376",
+ "main": {
+  "pairs": [
+   {
+    "S": [
+     "W"
+    ],
+    "j": "S",
+    "role": "anchor"
+   },
+   {
+    "S": [
+     "M"
+    ],
+    "j": "S",
+    "role": "anchor"
+   }
+  ],
+  "lr": {
+   "L2_w128": 0.001,
+   "L4_w128": 0.001,
+   "L4_w256": 0.0003
+  },
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "cells": [
+   "b4/L2_w128/W",
+   "b4/L2_w128/W+S",
+   "b4/L2_w128/M",
+   "b4/L2_w128/M+S",
+   "b4/L4_w128/W",
+   "b4/L4_w128/W+S",
+   "b4/L4_w128/M",
+   "b4/L4_w128/M+S",
+   "b4/L4_w256/W",
+   "b4/L4_w256/W+S",
+   "b4/L4_w256/M",
+   "b4/L4_w256/M+S"
+  ]
+ },
+ "lr_ext": {
+  "lrs": {
+   "L4_w256": [
+    0.0001
+   ]
+  },
+  "cells": [
+   "b4/lr/L4_w256_lr0.0001"
+  ],
+  "rule": "one-rate extension after an edge pick"
+ }
+}

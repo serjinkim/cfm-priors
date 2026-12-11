@@ -1,0 +1,18 @@
+part,present
+"H2 TOST per measure (Pp, Qj, S), IUT",True
+H2 confirmatory and in Holm,True
+"H3 regression with the singleton offset, joint bootstrap",True
+"H3 is the registered statement (Qj.G_Pp_over_unit on the registered covariates, b_K > 0)",True
+"Holm over {H2, H3}, no H4",True
+the reading of each conclusion beside the collapse diagnostic,True
+sensitivity analysis without unstable runs,True
+"collapse diagnostic and sensitivity analyses (a), (b)",True
+"network outcome tail3 at steps 105,000, 107,500, 109,375 with final_on_curve",True
+"2,000 bootstrap resamples",True
+seeds 10 to 17 for every prior,True
+"seed mode independent, ci corrected",True
+"the analysis spec is configs/s2/analysis_spec.json, tracked and unmodified (SHA-256)",True
+the design is the registered subset of configs/b1/design.json,True
+every design pair analysed,True
+seed-replicate t on 7 df for H2's TOST and H3's b_K,True
+a clean tree: the analysis written without uncommitted changes and without --allow-dirty,True
