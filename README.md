@@ -1,7 +1,8 @@
 # When Does a Wider Prior Help a Causal PFN?
 
-Code and results for the paper *When Does a Wider Prior Help a Causal PFN?* (Serjin Kim and
-Weichen Nie, 2026), a class project for 9.520. Paper: *link to be added*.
+Class project for 9.520 (PhD Statistical Learning Theory). Code and results for the paper
+*When Does a Wider Prior Help a Causal PFN?* (Serjin Kim and Weichen Nie, 2026). Paper: *link to
+be added*.
 
 Causal prior-data fitted networks (PFNs) learn an estimator from simulated tasks. A wider
 simulation prior covers more mechanisms, but each mechanism then gets a smaller share of a fixed
